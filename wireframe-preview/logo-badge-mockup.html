@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CLW 圆形徽标效果图（p1 A.P.C. 字体 + p3 圆形双环 + SINCE 2015）</title>
+<link rel="stylesheet" href="../style.css" />
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9e3d9;
+    color: #1c1a17;
+    font-family: "Inter", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+    padding-bottom: 88px;
+  }
+
+  /* A.P.C. 无限接近字体：Helvetica Neue Bold / Arial Bold / Inter 700 */
+  .apc-word {
+    font-family: "Helvetica Neue", "Helvetica", "Arial", "Inter", sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+  .arc-txt {
+    font-family: "Helvetica Neue", "Inter", Arial, sans-serif;
+    font-weight: 500;
+    font-size: 8.6px;
+    letter-spacing: 3.2px;
+  }
+  .arc-txt-sm {
+    font-family: "Helvetica Neue", "Inter", Arial, sans-serif;
+    font-weight: 500;
+    font-size: 7.8px;
+    letter-spacing: 2.8px;
+  }
+
+  .wrap {
+    width: min(1160px, calc(100% - 48px));
+    margin: 32px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .head-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid #d1c9bc;
+    padding-bottom: 14px;
+  }
+  .head-bar h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 500;
+  }
+  .head-bar p {
+    margin: 0;
+    font-size: 13px;
+    color: #6b645a;
+  }
+
+  /* 1. 真实酒红页头实景效果图 */
+  .scene-card {
+    border: 1px solid #d5cec2;
+    overflow: hidden;
+    background: #faf8f4;
+  }
+  .scene-label {
+    background: #efeae0;
+    padding: 11px 22px;
+    font-size: 12.5px;
+    color: #4b463f;
+    border-bottom: 1px solid #dfd8cc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .scene-label strong { color: #1c1a17; font-size: 14px; }
+
+  .mock-burgundy-header {
+    background: #7c242d;
+    color: #faf7f2;
+    padding: 22px 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    gap: 16px;
+  }
+  .mock-lang {
+    position: absolute;
+    right: 40px;
+    top: 24px;
+    font-size: 12px;
+    letter-spacing: .12em;
+    opacity: .78;
+  }
+  .mock-nav {
+    display: flex;
+    gap: 36px;
+    font-size: 12.5px;
+    letter-spacing: .1em;
+  }
+  .mock-nav span { opacity: .88; }
+  .mock-nav .act { opacity: 1; border-bottom: 1.5px solid #faf7f2; padding-bottom: 4px; }
+
+  /* 2. 三种版本放大精修对比 */
+  .tri-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+  @media (max-width: 900px) { .tri-grid { grid-template-columns: 1fr; } }
+
+  .var-card {
+    background: #f7f3ec;
+    border: 1px solid #d5cec2;
+    display: flex;
+    flex-direction: column;
+  }
+  .var-head {
+    background: #efeae0;
+    padding: 11px 18px;
+    border-bottom: 1px solid #dfd8cc;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .var-stage {
+    padding: 36px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .var-stage-burgundy {
+    background: #7c242d;
+    padding: 32px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid rgba(255,255,255,.12);
+  }
+  .var-note {
+    padding: 12px 18px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #665f55;
+    background: #f3eee5;
+    border-top: 1px solid #e2dbd0;
+  }
+
+  /* 3. 多底色落地应用效果（深藏蓝页脚 + 纯白名片 + 浅米礼盒） */
+  .app-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+  @media (max-width: 900px) { .app-grid { grid-template-columns: 1fr; } }
+  .app-tile {
+    border: 1px solid #d5cec2;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 28px;
+  }
+  .app-cap {
+    font-size: 11.5px;
+    letter-spacing: .12em;
+    opacity: .72;
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="head-bar">
+    <h1>CLW 圆形双环徽标效果图（A.P.C. 字体 + SINCE 2015）</h1>
+    <p>已修正 p3 原图文字重叠与底弧倒置问题 · 上下弧均正向清晰易读</p>
+  </div>
+
+  <!-- 1. 真实酒红页头实景效果 -->
+  <div class="scene-card">
+    <div class="scene-label">
+      <strong>实景效果 · 放在当前酒红顶栏（#7C242D）中的实际观感</strong>
+      <span>推荐采用版本 B（精简呼吸版），在页头尺寸下最清晰高级</span>
+    </div>
+    <div class="mock-burgundy-header">
+      <span class="mock-lang">中 / EN</span>
+      <!-- Header size: 116×116 -->
+      <svg width="118" height="118" viewBox="0 0 180 180" fill="none" aria-label="CLW SINCE 2015">
+        <defs>
+          <path id="h-top" d="M 32,90 A 58,58 0 0,1 148,90" />
+          <path id="h-bot" d="M 27,92 A 63,63 0 0,0 153,92" />
+        </defs>
+        <circle cx="90" cy="90" r="84" stroke="#faf7f2" stroke-opacity="0.65" stroke-width="1.3"/>
+        <circle cx="90" cy="90" r="78" stroke="#faf7f2" stroke-opacity="0.28" stroke-width="0.8"/>
+        <text class="arc-txt" fill="#faf7f2" opacity="0.9">
+          <textPath href="#h-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE</textPath>
+        </text>
+        <text class="arc-txt" fill="#faf7f2" opacity="0.9">
+          <textPath href="#h-bot" startOffset="50%" text-anchor="middle">SINCE 2015</textPath>
+        </text>
+        <!-- 左右对称微圆点 -->
+        <circle cx="29" cy="90" r="1.5" fill="#faf7f2" opacity="0.65"/>
+        <circle cx="151" cy="90" r="1.5" fill="#faf7f2" opacity="0.65"/>
+        <!-- 中央 A.P.C. 风格 CLW -->
+        <text x="91" y="100" text-anchor="middle" class="apc-word" font-size="38" fill="#faf7f2">CLW</text>
+        <!-- 底部法式三色微标（深底提亮适配） -->
+        <rect x="73.5" y="112" width="11" height="3" fill="#4f78ad"/>
+        <rect x="84.5" y="112" width="11" height="3" fill="#faf7f2"/>
+        <rect x="95.5" y="112" width="11" height="3" fill="#d96b68"/>
+      </svg>
+      <div class="mock-nav">
+        <span>关于 ABOUT</span>
+        <span class="act">品牌 BRANDS</span>
+        <span>服务 SERVICES</span>
+        <span>展厅 SHOWROOM</span>
+        <span>联系 CONTACT</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. 三个微调版本对比（浅米底 + 酒红底同步展示） -->
+  <div class="tri-grid">
+
+    <!-- 版本 A：完整文字版（MAISON DE TABLE · FRANCE / SINCE 2015 · CHENGDU） -->
+    <div class="var-card">
+      <div class="var-head">版本 A · 完整双城版（FRANCE / CHENGDU）</div>
+      <div class="var-stage">
+        <svg width="176" height="176" viewBox="0 0 180 180" fill="none">
+          <defs>
+            <path id="a1-top" d="M 30,90 A 60,60 0 0,1 150,90" />
+            <path id="a1-bot" d="M 24,92 A 66,66 0 0,0 156,92" />
+          </defs>
+          <circle cx="90" cy="90" r="84" stroke="#1c1a17" stroke-opacity="0.58" stroke-width="1.2"/>
+          <circle cx="90" cy="90" r="78" stroke="#1c1a17" stroke-opacity="0.24" stroke-width="0.75"/>
+          <text class="arc-txt-sm" fill="#1c1a17" opacity="0.78">
+            <textPath href="#a1-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE · FRANCE</textPath>
+          </text>
+          <text class="arc-txt-sm" fill="#1c1a17" opacity="0.78">
+            <textPath href="#a1-bot" startOffset="50%" text-anchor="middle">SINCE 2015 · CHENGDU</textPath>
+          </text>
+          <text x="91" y="100" text-anchor="middle" class="apc-word" font-size="38" fill="#181715">CLW</text>
+          <rect x="73.5" y="112" width="11" height="3" fill="#233b5c"/>
+          <rect x="84.5" y="112" width="11" height="3" fill="#ffffff" stroke="#1c1a17" stroke-opacity="0.2" stroke-width="0.35"/>
+          <rect x="95.5" y="112" width="11" height="3" fill="#9b3d35"/>
+        </svg>
+      </div>
+      <div class="var-stage-burgundy">
+        <svg width="136" height="136" viewBox="0 0 180 180" fill="none">
+          <defs>
+            <path id="a2-top" d="M 30,90 A 60,60 0 0,1 150,90" />
+            <path id="a2-bot" d="M 24,92 A 66,66 0 0,0 156,92" />
+          </defs>
+          <circle cx="90" cy="90" r="84" stroke="#faf7f2" stroke-opacity="0.65" stroke-width="1.3"/>
+          <circle cx="90" cy="90" r="78" stroke="#faf7f2" stroke-opacity="0.28" stroke-width="0.8"/>
+          <text class="arc-txt-sm" fill="#faf7f2" opacity="0.9">
+            <textPath href="#a2-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE · FRANCE</textPath>
+          </text>
+          <text class="arc-txt-sm" fill="#faf7f2" opacity="0.9">
+            <textPath href="#a2-bot" startOffset="50%" text-anchor="middle">SINCE 2015 · CHENGDU</textPath>
+          </text>
+          <text x="91" y="100" text-anchor="middle" class="apc-word" font-size="38" fill="#faf7f2">CLW</text>
+          <rect x="73.5" y="112" width="11" height="3" fill="#4f78ad"/>
+          <rect x="84.5" y="112" width="11" height="3" fill="#faf7f2"/>
+          <rect x="95.5" y="112" width="11" height="3" fill="#d96b68"/>
+        </svg>
+      </div>
+      <div class="var-note">保留 p3 完整双城信息，将底弧改为正向 <strong>SINCE 2015 · CHENGDU</strong>，彻底解决重叠问题。</div>
+    </div>
+
+    <!-- 版本 B：精简高定版（MAISON DE TABLE / SINCE 2015，最推荐） -->
+    <div class="var-card" style="outline: 2px solid #7c242d; outline-offset: -2px;">
+      <div class="var-head" style="background:#7c242d; color:#faf7f2;">版本 B · 精简呼吸版（最推荐页头使用）</div>
+      <div class="var-stage">
+        <svg width="176" height="176" viewBox="0 0 180 180" fill="none">
+          <defs>
+            <path id="b1-top" d="M 32,90 A 58,58 0 0,1 148,90" />
+            <path id="b1-bot" d="M 27,92 A 63,63 0 0,0 153,92" />
+          </defs>
+          <circle cx="90" cy="90" r="84" stroke="#1c1a17" stroke-opacity="0.58" stroke-width="1.2"/>
+          <circle cx="90" cy="90" r="78" stroke="#1c1a17" stroke-opacity="0.24" stroke-width="0.75"/>
+          <text class="arc-txt" fill="#1c1a17" opacity="0.82">
+            <textPath href="#b1-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE</textPath>
+          </text>
+          <text class="arc-txt" fill="#1c1a17" opacity="0.82">
+            <textPath href="#b1-bot" startOffset="50%" text-anchor="middle">SINCE 2015</textPath>
+          </text>
+          <circle cx="29" cy="90" r="1.5" fill="#1c1a17" opacity="0.55"/>
+          <circle cx="151" cy="90" r="1.5" fill="#1c1a17" opacity="0.55"/>
+          <text x="91" y="100" text-anchor="middle" class="apc-word" font-size="38" fill="#181715">CLW</text>
+          <rect x="73.5" y="112" width="11" height="3" fill="#233b5c"/>
+          <rect x="84.5" y="112" width="11" height="3" fill="#ffffff" stroke="#1c1a17" stroke-opacity="0.2" stroke-width="0.35"/>
+          <rect x="95.5" y="112" width="11" height="3" fill="#9b3d35"/>
+        </svg>
+      </div>
+      <div class="var-stage-burgundy">
+        <svg width="136" height="136" viewBox="0 0 180 180" fill="none">
+          <defs>
+            <path id="b2-top" d="M 32,90 A 58,58 0 0,1 148,90" />
+            <path id="b2-bot" d="M 27,92 A 63,63 0 0,0 153,92" />
+          </defs>
+          <circle cx="90" cy="90" r="84" stroke="#faf7f2" stroke-opacity="0.65" stroke-width="1.3"/>
+          <circle cx="90" cy="90" r="78" stroke="#faf7f2" stroke-opacity="0.28" stroke-width="0.8"/>
+          <text class="arc-txt" fill="#faf7f2" opacity="0.9">
+            <textPath href="#b2-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE</textPath>
+          </text>
+          <text class="arc-txt" fill="#faf7f2" opacity="0.9">
+            <textPath href="#b2-bot" startOffset="50%" text-anchor="middle">SINCE 2015</textPath>
+          </text>
+          <circle cx="29" cy="90" r="1.5" fill="#faf7f2" opacity="0.65"/>
+          <circle cx="151" cy="90" r="1.5" fill="#faf7f2" opacity="0.65"/>
+          <text x="91" y="100" text-anchor="middle" class="apc-word" font-size="38" fill="#faf7f2">CLW</text>
+          <rect x="73.5" y="112" width="11" height="3" fill="#4f78ad"/>
+          <rect x="84.5" y="112" width="11" height="3" fill="#faf7f2"/>
+          <rect x="95.5" y="112" width="11" height="3" fill="#d96b68"/>
+        </svg>
+      </div>
+      <div class="var-note">顶弧 <strong>MAISON DE TABLE</strong> + 底弧 <strong>SINCE 2015</strong> + 左右对称微圆点，缩小到页头尺寸依然锐利通透。</div>
+    </div>
+
+    <!-- 版本 C：A.P.C. 点隔版（C.L.W.） -->
+    <div class="var-card">
+      <div class="var-head">版本 C · A.P.C. 点隔版（C.L.W.）</div>
+      <div class="var-stage">
+        <svg width="176" height="176" viewBox="0 0 180 180" fill="none">
+          <defs>
+            <path id="c1-top" d="M 32,90 A 58,58 0 0,1 148,90" />
+            <path id="c1-bot" d="M 27,92 A 63,63 0 0,0 153,92" />
+          </defs>
+          <circle cx="90" cy="90" r="84" stroke="#1c1a17" stroke-opacity="0.58" stroke-width="1.2"/>
+          <circle cx="90" cy="90" r="78" stroke="#1c1a17" stroke-opacity="0.24" stroke-width="0.75"/>
+          <text class="arc-txt" fill="#1c1a17" opacity="0.82">
+            <textPath href="#c1-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE</textPath>
+          </text>
+          <text class="arc-txt" fill="#1c1a17" opacity="0.82">
+            <textPath href="#c1-bot" startOffset="50%" text-anchor="middle">SINCE 2015</textPath>
+          </text>
+          <circle cx="29" cy="90" r="1.5" fill="#1c1a17" opacity="0.55"/>
+          <circle cx="151" cy="90" r="1.5" fill="#1c1a17" opacity="0.55"/>
+          <text x="91" y="99" text-anchor="middle" class="apc-word" font-size="33" style="letter-spacing:0.03em;" fill="#181715">C.L.W.</text>
+          <rect x="73.5" y="112" width="11" height="3" fill="#233b5c"/>
+          <rect x="84.5" y="112" width="11" height="3" fill="#ffffff" stroke="#1c1a17" stroke-opacity="0.2" stroke-width="0.35"/>
+          <rect x="95.5" y="112" width="11" height="3" fill="#9b3d35"/>
+        </svg>
+      </div>
+      <div class="var-stage-burgundy">
+        <svg width="136" height="136" viewBox="0 0 180 180" fill="none">
+          <defs>
+            <path id="c2-top" d="M 32,90 A 58,58 0 0,1 148,90" />
+            <path id="c2-bot" d="M 27,92 A 63,63 0 0,0 153,92" />
+          </defs>
+          <circle cx="90" cy="90" r="84" stroke="#faf7f2" stroke-opacity="0.65" stroke-width="1.3"/>
+          <circle cx="90" cy="90" r="78" stroke="#faf7f2" stroke-opacity="0.28" stroke-width="0.8"/>
+          <text class="arc-txt" fill="#faf7f2" opacity="0.9">
+            <textPath href="#c2-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE</textPath>
+          </text>
+          <text class="arc-txt" fill="#faf7f2" opacity="0.9">
+            <textPath href="#c2-bot" startOffset="50%" text-anchor="middle">SINCE 2015</textPath>
+          </text>
+          <circle cx="29" cy="90" r="1.5" fill="#faf7f2" opacity="0.65"/>
+          <circle cx="151" cy="90" r="1.5" fill="#faf7f2" opacity="0.65"/>
+          <text x="91" y="99" text-anchor="middle" class="apc-word" font-size="33" style="letter-spacing:0.03em;" fill="#faf7f2">C.L.W.</text>
+          <rect x="73.5" y="112" width="11" height="3" fill="#4f78ad"/>
+          <rect x="84.5" y="112" width="11" height="3" fill="#faf7f2"/>
+          <rect x="95.5" y="112" width="11" height="3" fill="#d96b68"/>
+        </svg>
+      </div>
+      <div class="var-note">直接复刻 <strong>A.P.C.</strong> 经典缩写点隔（<strong>C.L.W.</strong>），字形与节奏感最贴近 p1 原图。</div>
+    </div>
+
+  </div>
+
+  <!-- 3. 深藏蓝页脚 / 纯白名片 / 浅米包装 落地预览 -->
+  <div class="app-grid">
+    <div class="app-tile" style="background:#1b2e4b; color:#faf7f2;">
+      <svg width="116" height="116" viewBox="0 0 180 180" fill="none">
+        <defs>
+          <path id="f1-top" d="M 32,90 A 58,58 0 0,1 148,90" />
+          <path id="f1-bot" d="M 27,92 A 63,63 0 0,0 153,92" />
+        </defs>
+        <circle cx="90" cy="90" r="84" stroke="#faf7f2" stroke-opacity="0.58" stroke-width="1.3"/>
+        <circle cx="90" cy="90" r="78" stroke="#faf7f2" stroke-opacity="0.25" stroke-width="0.8"/>
+        <text class="arc-txt" fill="#faf7f2" opacity="0.88"><textPath href="#f1-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE</textPath></text>
+        <text class="arc-txt" fill="#faf7f2" opacity="0.88"><textPath href="#f1-bot" startOffset="50%" text-anchor="middle">SINCE 2015</textPath></text>
+        <circle cx="29" cy="90" r="1.5" fill="#faf7f2" opacity="0.6"/>
+        <circle cx="151" cy="90" r="1.5" fill="#faf7f2" opacity="0.6"/>
+        <text x="91" y="100" text-anchor="middle" class="apc-word" font-size="38" fill="#ffffff">CLW</text>
+        <rect x="73.5" y="112" width="11" height="3" fill="#5e87bd"/>
+        <rect x="84.5" y="112" width="11" height="3" fill="#ffffff"/>
+        <rect x="95.5" y="112" width="11" height="3" fill="#c9565c"/>
+      </svg>
+      <span class="app-cap">法式藏蓝页脚效果（#1B2E4B）</span>
+    </div>
+
+    <div class="app-tile" style="background:#ffffff; color:#181715;">
+      <svg width="116" height="116" viewBox="0 0 180 180" fill="none">
+        <defs>
+          <path id="f2-top" d="M 32,90 A 58,58 0 0,1 148,90" />
+          <path id="f2-bot" d="M 27,92 A 63,63 0 0,0 153,92" />
+        </defs>
+        <circle cx="90" cy="90" r="84" stroke="#181715" stroke-opacity="0.65" stroke-width="1.3"/>
+        <circle cx="90" cy="90" r="78" stroke="#181715" stroke-opacity="0.25" stroke-width="0.8"/>
+        <text class="arc-txt" fill="#181715" opacity="0.82"><textPath href="#f2-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE</textPath></text>
+        <text class="arc-txt" fill="#181715" opacity="0.82"><textPath href="#f2-bot" startOffset="50%" text-anchor="middle">SINCE 2015</textPath></text>
+        <circle cx="29" cy="90" r="1.5" fill="#181715" opacity="0.55"/>
+        <circle cx="151" cy="90" r="1.5" fill="#181715" opacity="0.55"/>
+        <text x="91" y="100" text-anchor="middle" class="apc-word" font-size="38" fill="#181715">CLW</text>
+        <rect x="73.5" y="112" width="11" height="3" fill="#233b5c"/>
+        <rect x="84.5" y="112" width="11" height="3" fill="#ffffff" stroke="#181715" stroke-opacity="0.2" stroke-width="0.4"/>
+        <rect x="95.5" y="112" width="11" height="3" fill="#9b3d35"/>
+      </svg>
+      <span class="app-cap">纯白名片 / 瓷器底款效果（#FFFFFF）</span>
+    </div>
+
+    <div class="app-tile" style="background:#f7f3ec; color:#181715;">
+      <svg width="116" height="116" viewBox="0 0 180 180" fill="none">
+        <defs>
+          <path id="f3-top" d="M 32,90 A 58,58 0 0,1 148,90" />
+          <path id="f3-bot" d="M 27,92 A 63,63 0 0,0 153,92" />
+        </defs>
+        <circle cx="90" cy="90" r="84" stroke="#181715" stroke-opacity="0.6" stroke-width="1.3"/>
+        <circle cx="90" cy="90" r="78" stroke="#181715" stroke-opacity="0.25" stroke-width="0.8"/>
+        <text class="arc-txt" fill="#181715" opacity="0.82"><textPath href="#f3-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE</textPath></text>
+        <text class="arc-txt" fill="#181715" opacity="0.82"><textPath href="#f3-bot" startOffset="50%" text-anchor="middle">SINCE 2015</textPath></text>
+        <circle cx="29" cy="90" r="1.5" fill="#181715" opacity="0.55"/>
+        <circle cx="151" cy="90" r="1.5" fill="#181715" opacity="0.55"/>
+        <text x="91" y="100" text-anchor="middle" class="apc-word" font-size="38" fill="#181715">CLW</text>
+        <rect x="73.5" y="112" width="11" height="3" fill="#233b5c"/>
+        <rect x="84.5" y="112" width="11" height="3" fill="#ffffff" stroke="#181715" stroke-opacity="0.2" stroke-width="0.4"/>
+        <rect x="95.5" y="112" width="11" height="3" fill="#9b3d35"/>
+      </svg>
+      <span class="app-cap">浅米礼盒 / 贴纸效果（#F7F3EC）</span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

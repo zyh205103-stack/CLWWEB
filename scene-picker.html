@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CLW 主卖产品场景图筛选清单（9大品牌 · 共114张）</title>
+<style>
+  :root {
+    --burgundy: #7C242D;
+    --navy: #1B2E4B;
+    --ivory: #FAF8F4;
+    --card: #FFFFFF;
+    --border: #E6E0D6;
+    --ink: #22201D;
+    --muted: #6E675F;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--ivory);
+    color: var(--ink);
+    padding-bottom: 96px;
+  }
+  header {
+    background: var(--burgundy);
+    color: #FAF7F2;
+    padding: 20px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+  header p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    opacity: 0.85;
+  }
+  .back-link {
+    color: #FAF7F2;
+    text-decoration: none;
+    border: 1px solid rgba(250,247,242,0.4);
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+  }
+  .back-link:hover { background: rgba(255,255,255,0.12); }
+
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(250, 248, 244, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .brand-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid var(--border);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all .15s;
+  }
+  .brand-tab:hover { border-color: var(--navy); color: var(--navy); }
+  .brand-tab .cnt {
+    background: #EFECE6;
+    color: var(--muted);
+    font-size: 11px;
+    padding: 1px 6px;
+    border-radius: 999px;
+  }
+  .brand-tab.has-sel {
+    border-color: var(--navy);
+    background: #EEF2F7;
+    color: var(--navy);
+  }
+  .brand-tab.has-sel .cnt {
+    background: var(--navy);
+    color: #fff;
+  }
+
+  .filters {
+    display: flex;
+    gap: 6px;
+  }
+  .filter-btn {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .filter-btn.active {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+
+  main {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 24px 28px;
+  }
+  .brand-section {
+    margin-bottom: 48px;
+    scroll-margin-top: 84px;
+  }
+  .brand-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--navy);
+    margin-bottom: 18px;
+  }
+  .brand-head h2 {
+    margin: 0;
+    font-size: 20px;
+    color: var(--navy);
+  }
+  .brand-head .prod {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 400;
+    margin-left: 10px;
+  }
+  .brand-head .meta {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: var(--card);
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform .15s, border-color .15s, box-shadow .15s;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(27,46,75,0.08);
+  }
+  .card.selected {
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(27,46,75,0.18);
+  }
+  .thumb-wrap {
+    position: relative;
+    aspect-ratio: 3 / 2;
+    background: #F1EEE8;
+    overflow: hidden;
+  }
+  .thumb-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .id-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(27,46,75,0.88);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 5px;
+    letter-spacing: 0.04em;
+  }
+  .check-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.92);
+    border: 2px solid #C8C0B4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: transparent;
+    transition: all .15s;
+  }
+  .card.selected .check-badge {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+  }
+  .zoom-btn {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(0,0,0,0.62);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 4px 8px;
+    font-size: 11px;
+    cursor: pointer;
+  }
+  .zoom-btn:hover { background: rgba(0,0,0,0.85); }
+
+  .card-info {
+    padding: 10px 12px;
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .info-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .dim {
+    color: var(--navy);
+    font-weight: 600;
+  }
+  .orient {
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    background: #F2EFE9;
+    color: var(--muted);
+  }
+  .orient.land { background: #E7F2EC; color: #1E6042; }
+  .fname {
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .bottom-bar {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 80;
+    background: var(--navy);
+    color: #FAF8F4;
+    padding: 14px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.18);
+  }
+  .bar-summary {
+    font-size: 14px;
+  }
+  .bar-summary strong {
+    font-size: 17px;
+    color: #F4D799;
+    margin: 0 4px;
+  }
+  .bar-actions {
+    display: flex;
+    gap: 10px;
+  }
+  .btn-copy {
+    background: #7C242D;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 9px 18px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .btn-copy:hover { background: #962C37; }
+  .btn-clear {
+    background: transparent;
+    color: rgba(250,248,244,0.85);
+    border: 1px solid rgba(250,248,244,0.35);
+    padding: 9px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .btn-clear:hover { background: rgba(255,255,255,0.1); }
+
+  /* Lightbox */
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    background: rgba(15,18,24,0.86);
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .lightbox.open { display: flex; }
+  .lb-inner {
+    max-width: 92vw;
+    max-height: 90vh;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .lb-inner img {
+    max-width: 88vw;
+    max-height: 74vh;
+    object-fit: contain;
+    background: #1a1a1a;
+  }
+  .lb-foot {
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    font-size: 13px;
+  }
+  .lb-close {
+    background: var(--navy);
+    color: #fff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .toast {
+    position: fixed;
+    bottom: 78px;
+    right: 28px;
+    background: #1E6042;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .2s;
+    z-index: 150;
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>CLW 主卖产品场景图筛选清单（二级页面配图专用）</h1>
+    <p>按首页 9 大品牌排序，共精选 114 张高清实拍场景图（已自动过滤纯白底图）· 点击卡片勾选，完成后点右下角「一键复制已选清单」发给我即可</p>
+  </div>
+  <a class="back-link" href="./layout-fiskars.html">← 返回首页预览</a>
+</header>
+
+<div class="sticky-nav">
+  <div class="brand-tabs" id="brandTabs"></div>
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">全部 (114)</button>
+    <button class="filter-btn" data-filter="land">仅看横图</button>
+    <button class="filter-btn" data-filter="selected">仅看已选</button>
+  </div>
+</div>
+
+<main id="app"></main>
+
+<div class="bottom-bar">
+  <div class="bar-summary">已勾选 <strong id="selTotal">0</strong> 张场景图 <span id="selDetail" style="opacity:.8;font-size:12px;margin-left:8px;"></span></div>
+  <div class="bar-actions">
+    <button class="btn-clear" id="btnClear">清空勾选</button>
+    <button class="btn-copy" id="btnCopy">一键复制已选清单</button>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <div class="lb-inner">
+    <img id="lbImg" src="" alt="" />
+    <div class="lb-foot">
+      <div id="lbMeta"></div>
+      <button class="lb-close" id="lbClose">关闭</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast">已复制已选编号清单，直接粘贴发给我即可！</div>
+
+<script>
+const BRANDS = [{"slug": "sabre", "code": "SABRE", "name": "Sabre Paris", "product": "2026 冰雪圣诞主题（01-14）+ 经典小酒馆 Bistrot 系列（15-25）", "items": [{"id": "SABRE-01", "thumb": "./img/scene-picker/sabre-v4-01.jpg?v=4", "w": 3584, "h": 3584, "orient": "方图", "folder": "Carré", "name": "bouleneige.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\bouleneige.jpg"}, {"id": "SABRE-02", "thumb": "./img/scene-picker/sabre-v4-02.jpg?v=4", "w": 3584, "h": 3584, "orient": "方图", "folder": "Carré", "name": "vertneige.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\vertneige.jpg"}, {"id": "SABRE-03", "thumb": "./img/scene-picker/sabre-v4-03.jpg?v=4", "w": 3584, "h": 4800, "orient": "竖图", "folder": "NOEL 26", "name": "Boite4pcs.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Boite4pcs.jpg"}, {"id": "SABRE-04", "thumb": "./img/scene-picker/sabre-v4-04.jpg?v=4", "w": 3584, "h": 3584, "orient": "方图", "folder": "Carré", "name": "iconeboule.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\iconeboule.jpg"}, {"id": "SABRE-05", "thumb": "./img/scene-picker/sabre-v4-05.jpg?v=4", "w": 3810, "h": 3809, "orient": "方图", "folder": "Carré", "name": "beurreneige.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\beurreneige.jpg"}, {"id": "SABRE-06", "thumb": "./img/scene-picker/sabre-v4-06.jpg?v=4", "w": 3584, "h": 3584, "orient": "方图", "folder": "Carré", "name": "cuillèreneige.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\cuillèreneige.jpg"}, {"id": "SABRE-07", "thumb": "./img/scene-picker/sabre-v4-07.jpg?v=4", "w": 3584, "h": 3584, "orient": "方图", "folder": "Carré", "name": "cuillérebis.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\cuillérebis.jpg"}, {"id": "SABRE-08", "thumb": "./img/scene-picker/sabre-v4-08.jpg?v=4", "w": 3884, "h": 3884, "orient": "方图", "folder": "Carré", "name": "dune.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\dune.jpg"}, {"id": "SABRE-09", "thumb": "./img/scene-picker/sabre-v4-09.jpg?v=4", "w": 4800, "h": 4800, "orient": "方图", "folder": "Carré", "name": "laine.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\laine.jpg"}, {"id": "SABRE-10", "thumb": "./img/scene-picker/sabre-v4-10.jpg?v=4", "w": 4800, "h": 4800, "orient": "方图", "folder": "Carré", "name": "beurreteckgant.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\beurreteckgant.jpg"}, {"id": "SABRE-11", "thumb": "./img/scene-picker/sabre-v4-11.jpg?v=4", "w": 3584, "h": 3584, "orient": "方图", "folder": "Carré", "name": "saladeneige.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\saladeneige.jpg"}, {"id": "SABRE-12", "thumb": "./img/scene-picker/sabre-v4-12.jpg?v=4", "w": 3584, "h": 3584, "orient": "方图", "folder": "Carré", "name": "Panda.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\Carré\\Panda.jpg"}, {"id": "SABRE-13", "thumb": "./img/scene-picker/sabre-v4-13.jpg?v=4", "w": 3584, "h": 4800, "orient": "竖图", "folder": "NOEL 26", "name": "boite.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\boite.jpg"}, {"id": "SABRE-14", "thumb": "./img/scene-picker/sabre-v4-14.jpg?v=4", "w": 3584, "h": 4800, "orient": "竖图", "folder": "NOEL 26", "name": "boitetarti.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\1-法国｜sabre2021\\厂家官方图片\\2026年9月28日双11&圣诞图片\\NOEL 26\\NOEL 26\\boitetarti.jpg"}, {"id": "SABRE-15", "thumb": "./img/scene-picker/sabre-01.jpg?v=6", "w": 3936, "h": 2216, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆四色经典·木工台钳大片", "fullPath": "小酒馆系列 / SABRE-CL-AVRIL22-03848.jpg"}, {"id": "SABRE-16", "thumb": "./img/scene-picker/sabre-02.jpg?v=6", "w": 3280, "h": 2624, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆橄榄绿四件套·原木桌面", "fullPath": "小酒馆系列 / SABRE-CL-84.jpg"}, {"id": "SABRE-17", "thumb": "./img/scene-picker/sabre-03.jpg?v=6", "w": 1600, "h": 1200, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆天蓝四件套·法式托盘", "fullPath": "小酒馆系列 / bistrot-blue-tray.jpg"}, {"id": "SABRE-18", "thumb": "./img/scene-picker/sabre-04.jpg?v=6", "w": 1600, "h": 1200, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆橄榄绿·蓝白格纹餐巾", "fullPath": "小酒馆系列 / bistrot-olive-gingham.jpg"}, {"id": "SABRE-19", "thumb": "./img/scene-picker/sabre-05.jpg?v=6", "w": 1600, "h": 1200, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆象牙白·亚麻餐巾场景", "fullPath": "小酒馆系列 / bistrot-ivory-linen.jpg"}, {"id": "SABRE-20", "thumb": "./img/scene-picker/sabre-06.jpg?v=6", "w": 1600, "h": 1200, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆雾霾蓝·复古木托盘", "fullPath": "小酒馆系列 / bistrot-blue-wood.jpg"}, {"id": "SABRE-21", "thumb": "./img/scene-picker/sabre-08.jpg?v=6", "w": 1600, "h": 1200, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆象牙白四件套·陶土餐布", "fullPath": "小酒馆系列 / bistrot-ivory-terracotta.jpg"}, {"id": "SABRE-22", "thumb": "./img/scene-picker/sabre-09.jpg?v=6", "w": 1600, "h": 1200, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆象牙白四件套·蓝格纹布", "fullPath": "小酒馆系列 / bistrot-ivory-bluecheck.jpg"}, {"id": "SABRE-23", "thumb": "./img/scene-picker/sabre-10.jpg?v=6", "w": 1600, "h": 1200, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆薄荷绿四件套·石纹台面", "fullPath": "小酒馆系列 / bistrot-mint-marble.jpg"}, {"id": "SABRE-24", "thumb": "./img/scene-picker/sabre-11.jpg?v=6", "w": 1600, "h": 1200, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆玳瑁琥珀四件套·复古木板", "fullPath": "小酒馆系列 / bistrot-tortoise-wood.jpg"}, {"id": "SABRE-25", "thumb": "./img/scene-picker/sabre-12.jpg?v=6", "w": 1600, "h": 1200, "orient": "横图", "folder": "小酒馆 Bistrot 系列", "name": "小酒馆森林绿四件套·餐桌实拍", "fullPath": "小酒馆系列 / bistrot-olive-linen.jpg"}]}, {"slug": "studiom", "code": "STUDIOM", "name": "Studio M'", "product": "早鸟系列（Early Bird 青鸟盘 / 汤碗）", "items": [{"id": "STUDIOM-01", "thumb": "./img/scene-picker/studiom-01.jpg?v=3", "w": 640, "h": 640, "orient": "方图", "folder": "海外ins&乐天", "name": "f68683779811e2e4bc10b893e424f359.png", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\海外ins&乐天\\f68683779811e2e4bc10b893e424f359.png"}, {"id": "STUDIOM-02", "thumb": "./img/scene-picker/studiom-02.jpg?v=3", "w": 1050, "h": 550, "orient": "横图", "folder": "20cm", "name": "108204_1.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\官方图\\早鸟盘\\20cm\\108204_1.jpg"}, {"id": "STUDIOM-03", "thumb": "./img/scene-picker/studiom-03.jpg?v=3", "w": 1150, "h": 590, "orient": "横图", "folder": "早鸟盘", "name": "title1.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\官方图\\早鸟盘\\title1.jpg"}, {"id": "STUDIOM-04", "thumb": "./img/scene-picker/studiom-04.jpg?v=3", "w": 1125, "h": 876, "orient": "横图", "folder": "早鸟盘", "name": "ef863c5f2f6ecb34896a569a6ceb884.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\官方图\\早鸟盘\\ef863c5f2f6ecb34896a569a6ceb884.jpg"}, {"id": "STUDIOM-05", "thumb": "./img/scene-picker/studiom-05.jpg?v=3", "w": 1050, "h": 550, "orient": "横图", "folder": "23cm", "name": "108203_1.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\官方图\\早鸟盘\\23cm\\108203_1.jpg"}, {"id": "STUDIOM-06", "thumb": "./img/scene-picker/studiom-06.jpg?v=3", "w": 1125, "h": 1409, "orient": "竖图", "folder": "早鸟盘", "name": "354eeac6aac6fd79b1c9548bad01d83.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\官方图\\早鸟盘\\354eeac6aac6fd79b1c9548bad01d83.jpg"}, {"id": "STUDIOM-07", "thumb": "./img/scene-picker/studiom-07.jpg?v=3", "w": 780, "h": 780, "orient": "方图", "folder": "15cm", "name": "0130093110_5a6fbccecb461.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\官方图\\早鸟盘\\15cm\\0130093110_5a6fbccecb461.jpg"}, {"id": "STUDIOM-08", "thumb": "./img/scene-picker/studiom-09.jpg?v=3", "w": 780, "h": 780, "orient": "方图", "folder": "19cm", "name": "0130091150_5a6fb846b3e4b.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\官方图\\早鸟盘\\19cm\\0130091150_5a6fb846b3e4b.jpg"}, {"id": "STUDIOM-09", "thumb": "./img/scene-picker/studiom-10.jpg?v=3", "w": 600, "h": 600, "orient": "方图", "folder": "20cm", "name": "0720104732_5b513f341a36b.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\官方图\\早鸟盘\\20cm\\0720104732_5b513f341a36b.jpg"}, {"id": "STUDIOM-10", "thumb": "./img/scene-picker/studiom-11.jpg?v=3", "w": 780, "h": 780, "orient": "方图", "folder": "15cm", "name": "0130093110_5a6fbcceda2d0.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-日本｜Studio M\\官方图\\早鸟盘\\15cm\\0130093110_5a6fbcceda2d0.jpg"}]}, {"slug": "pillivuyt", "code": "PILLIVUYT", "name": "Pillivuyt", "product": "经典百褶白色瓷器（Plissé 系列）", "items": [{"id": "PILLIVUYT-01", "thumb": "./img/scene-picker/pillivuyt-01.jpg?v=3", "w": 823, "h": 571, "orient": "横图", "folder": "海外官方ins图", "name": "AMBIANCE_PLISSE_8.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜Pillivuyt2024\\海外官方ins图\\AMBIANCE_PLISSE_8.jpg"}, {"id": "PILLIVUYT-02", "thumb": "./img/scene-picker/pillivuyt-02.jpg?v=3", "w": 823, "h": 823, "orient": "方图", "folder": "海外官方ins图", "name": "174212BL-2_a237feef-112e-4ca6-8ddb-13962962c143.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜Pillivuyt2024\\海外官方ins图\\174212BL-2_a237feef-112e-4ca6-8ddb-13962962c143.jpg"}, {"id": "PILLIVUYT-03", "thumb": "./img/scene-picker/pillivuyt-04.jpg?v=3", "w": 823, "h": 823, "orient": "方图", "folder": "海外官方ins图", "name": "AMBIANCEPLISSE_9.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜Pillivuyt2024\\海外官方ins图\\AMBIANCEPLISSE_9.jpg"}, {"id": "PILLIVUYT-04", "thumb": "./img/scene-picker/pillivuyt-06.jpg?v=3", "w": 823, "h": 823, "orient": "方图", "folder": "海外官方ins图", "name": "Saladier-Porcelaine-Plisse-174215BL-3.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜Pillivuyt2024\\海外官方ins图\\Saladier-Porcelaine-Plisse-174215BL-3.jpg"}, {"id": "PILLIVUYT-05", "thumb": "./img/scene-picker/pillivuyt-07.jpg?v=3", "w": 823, "h": 823, "orient": "方图", "folder": "海外官方ins图", "name": "174218BL_174214_174212.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜Pillivuyt2024\\海外官方ins图\\174218BL_174214_174212.jpg"}, {"id": "PILLIVUYT-06", "thumb": "./img/scene-picker/pillivuyt-09.jpg?v=3", "w": 823, "h": 823, "orient": "方图", "folder": "海外官方ins图", "name": "174218BL-2.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜Pillivuyt2024\\海外官方ins图\\174218BL-2.jpg"}, {"id": "PILLIVUYT-07", "thumb": "./img/scene-picker/pillivuyt-11.jpg?v=3", "w": 823, "h": 823, "orient": "方图", "folder": "海外官方ins图", "name": "Ass-Plate-Porcelaine-Plisse-214222BL-3_fb729381-9abe-46b5-86ff-4a2f736ddaa2.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜Pillivuyt2024\\海外官方ins图\\Ass-Plate-Porcelaine-Plisse-214222BL-3_fb729381-9abe-46b5-86ff-4a2f736ddaa2.jpg"}, {"id": "PILLIVUYT-08", "thumb": "./img/scene-picker/pillivuyt-12.jpg?v=3", "w": 823, "h": 823, "orient": "方图", "folder": "海外官方ins图", "name": "174214.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜Pillivuyt2024\\海外官方ins图\\174214.jpg"}]}, {"slug": "opinel", "code": "OPINEL", "name": "Opinel", "product": "经典木柄折叠刀 & 暖色调法式餐刀/野餐实拍", "items": [{"id": "OPINEL-01", "thumb": "./img/scene-picker/opinel-v5-01.jpg?v=5", "w": 4480, "h": 6720, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "08 olivier automne 2022 HD.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\08 olivier automne 2022 HD.jpg"}, {"id": "OPINEL-02", "thumb": "./img/scene-picker/opinel-v5-02.jpg?v=5", "w": 1080, "h": 1350, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "11e1b2da5310bab52753d803b4a43a5.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\11e1b2da5310bab52753d803b4a43a5.jpg"}, {"id": "OPINEL-03", "thumb": "./img/scene-picker/opinel-v5-03.jpg?v=5", "w": 1440, "h": 1796, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "d737984c2d7586479b75b02786fc7de.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\d737984c2d7586479b75b02786fc7de.jpg"}, {"id": "OPINEL-04", "thumb": "./img/scene-picker/opinel-v5-04.jpg?v=5", "w": 4480, "h": 6720, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "222.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\222.jpg"}, {"id": "OPINEL-05", "thumb": "./img/scene-picker/opinel-v5-05.jpg?v=5", "w": 1920, "h": 1920, "orient": "方图", "folder": "2-法国｜opinel2023", "name": "a6e8b1ea2522668761387565fea612f.png", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\a6e8b1ea2522668761387565fea612f.png"}, {"id": "OPINEL-06", "thumb": "./img/scene-picker/opinel-v5-06.jpg?v=5", "w": 1920, "h": 1920, "orient": "方图", "folder": "2-法国｜opinel2023", "name": "a6c9e305a4971abcd3246e03d646b6c.png", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\a6c9e305a4971abcd3246e03d646b6c.png"}, {"id": "OPINEL-07", "thumb": "./img/scene-picker/opinel-v5-07.jpg?v=5", "w": 3840, "h": 5760, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "bon_appetit┬®thvallier01-1.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\bon_appetit┬®thvallier01-1.jpg"}, {"id": "OPINEL-08", "thumb": "./img/scene-picker/opinel-v5-08.jpg?v=5", "w": 1080, "h": 1350, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "4.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\4.jpg"}, {"id": "OPINEL-09", "thumb": "./img/scene-picker/opinel-v5-09.jpg?v=5", "w": 1080, "h": 1350, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "5.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\5.jpg"}, {"id": "OPINEL-10", "thumb": "./img/scene-picker/opinel-v5-10.jpg?v=5", "w": 1080, "h": 1350, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "4df97561d4ce99ed968ebd59a1f869b2.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\4df97561d4ce99ed968ebd59a1f869b2.jpg"}, {"id": "OPINEL-11", "thumb": "./img/scene-picker/opinel-v5-11.jpg?v=5", "w": 1080, "h": 1350, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "2799bbf71f5a7b67bb54a32c896c4fe.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\2799bbf71f5a7b67bb54a32c896c4fe.jpg"}, {"id": "OPINEL-12", "thumb": "./img/scene-picker/opinel-v5-12.jpg?v=5", "w": 6720, "h": 4480, "orient": "横图", "folder": "2-法国｜opinel2023", "name": "opinel┬®thvallier2-14.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\opinel┬®thvallier2-14.jpg"}, {"id": "OPINEL-13", "thumb": "./img/scene-picker/opinel-v5-13.jpg?v=5", "w": 4480, "h": 6720, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "opinel┬®thvallier-28.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\opinel┬®thvallier-28.jpg"}, {"id": "OPINEL-14", "thumb": "./img/scene-picker/opinel-v5-14.jpg?v=5", "w": 4480, "h": 6720, "orient": "竖图", "folder": "2-法国｜opinel2023", "name": "opinel┬®thvallier2-48.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜opinel2023\\opinel┬®thvallier2-48.jpg"}]}, {"slug": "moutet", "code": "MOUTET", "name": "Tissage Moutet", "product": "埃菲尔铁塔 & 暖色调法式织花茶巾/围裙", "items": [{"id": "MOUTET-01", "thumb": "./img/scene-picker/moutet-v5-01.jpg?v=5", "w": 960, "h": 960, "orient": "方图", "folder": "海外官方ins图", "name": "LA-PARISIENNE-02.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\海外官方ins图\\LA-PARISIENNE-02.jpg"}, {"id": "MOUTET-02", "thumb": "./img/scene-picker/moutet-v5-02.jpg?v=5", "w": 960, "h": 960, "orient": "方图", "folder": "海外官方ins图", "name": "PARIS-TISSAGE-MOUTET (1).jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\海外官方ins图\\PARIS-TISSAGE-MOUTET (1).jpg"}, {"id": "MOUTET-03", "thumb": "./img/scene-picker/moutet-v5-03.jpg?v=5", "w": 4000, "h": 5684, "orient": "竖图", "folder": "自拍图", "name": "DSC06783.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\自拍图\\DSC06783.jpg"}, {"id": "MOUTET-04", "thumb": "./img/scene-picker/moutet-v5-04.jpg?v=5", "w": 600, "h": 600, "orient": "方图", "folder": "海外官方ins图", "name": "PARA-TAPAS-1-600x600.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\海外官方ins图\\PARA-TAPAS-1-600x600.jpg"}, {"id": "MOUTET-05", "thumb": "./img/scene-picker/moutet-v5-05.jpg?v=5", "w": 4000, "h": 5334, "orient": "竖图", "folder": "自拍图", "name": "DSC06718.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\自拍图\\DSC06718.jpg"}, {"id": "MOUTET-06", "thumb": "./img/scene-picker/moutet-v5-06.jpg?v=5", "w": 4000, "h": 5334, "orient": "竖图", "folder": "自拍图", "name": "DSC06820.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\自拍图\\DSC06820.jpg"}, {"id": "MOUTET-07", "thumb": "./img/scene-picker/moutet-v5-07.jpg?v=5", "w": 1080, "h": 1080, "orient": "方图", "folder": "海外官方ins图", "name": "cc747b03e5cf9fd7a42bdf508b093e4.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\海外官方ins图\\cc747b03e5cf9fd7a42bdf508b093e4.jpg"}, {"id": "MOUTET-08", "thumb": "./img/scene-picker/moutet-v5-08.jpg?v=5", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06733.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\自拍图\\DSC06733.jpg"}, {"id": "MOUTET-09", "thumb": "./img/scene-picker/moutet-v5-09.jpg?v=5", "w": 1080, "h": 1080, "orient": "方图", "folder": "海外官方ins图", "name": "097ff449fa9da82d076d9cc02d7be0d.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\海外官方ins图\\097ff449fa9da82d076d9cc02d7be0d.jpg"}, {"id": "MOUTET-10", "thumb": "./img/scene-picker/moutet-v5-10.jpg?v=5", "w": 800, "h": 800, "orient": "方图", "folder": "海外官方ins图", "name": "8012.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\海外官方ins图\\8012.jpg"}, {"id": "MOUTET-11", "thumb": "./img/scene-picker/moutet-v5-11.jpg?v=5", "w": 3750, "h": 5625, "orient": "竖图", "folder": "自拍图", "name": "DSC06798.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\自拍图\\DSC06798.jpg"}, {"id": "MOUTET-12", "thumb": "./img/scene-picker/moutet-v5-12.jpg?v=5", "w": 3572, "h": 5358, "orient": "竖图", "folder": "自拍图", "name": "971db2ee20fb9098ee7cda3871280c0.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\自拍图\\971db2ee20fb9098ee7cda3871280c0.jpg"}, {"id": "MOUTET-13", "thumb": "./img/scene-picker/moutet-v5-13.jpg?v=5", "w": 3825, "h": 5738, "orient": "竖图", "folder": "自拍图", "name": "DSC06777.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\自拍图\\DSC06777.jpg"}, {"id": "MOUTET-14", "thumb": "./img/scene-picker/moutet-v5-14.jpg?v=5", "w": 1080, "h": 1080, "orient": "方图", "folder": "海外官方ins图", "name": "380cc85c5422386b8ef032e716f7d70.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Moutet餐布2025\\海外官方ins图\\380cc85c5422386b8ef032e716f7d70.jpg"}]}, {"slug": "filt", "code": "FILT", "name": "FILT 1860", "product": "经典编织网袋（暖色调阳光场景精选）", "items": [{"id": "FILT-01", "thumb": "./img/scene-picker/filt-v4-01.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06825.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06825.jpg"}, {"id": "FILT-02", "thumb": "./img/scene-picker/filt-v4-02.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06803.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06803.jpg"}, {"id": "FILT-03", "thumb": "./img/scene-picker/filt-v4-03.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06965.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06965.jpg"}, {"id": "FILT-04", "thumb": "./img/scene-picker/filt-v4-04.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06871.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06871.jpg"}, {"id": "FILT-05", "thumb": "./img/scene-picker/filt-v4-05.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06848.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06848.jpg"}, {"id": "FILT-06", "thumb": "./img/scene-picker/filt-v4-06.jpg?v=4", "w": 3773, "h": 5031, "orient": "竖图", "folder": "自拍图", "name": "DSC06835.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06835.jpg"}, {"id": "FILT-07", "thumb": "./img/scene-picker/filt-v4-07.jpg?v=4", "w": 3926, "h": 5234, "orient": "竖图", "folder": "自拍图", "name": "DSC06816.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06816.jpg"}, {"id": "FILT-08", "thumb": "./img/scene-picker/filt-v4-08.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06834.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06834.jpg"}, {"id": "FILT-09", "thumb": "./img/scene-picker/filt-v4-09.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06857.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06857.jpg"}, {"id": "FILT-10", "thumb": "./img/scene-picker/filt-v4-10.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06882.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06882.jpg"}, {"id": "FILT-11", "thumb": "./img/scene-picker/filt-v4-11.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06966.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06966.jpg"}, {"id": "FILT-12", "thumb": "./img/scene-picker/filt-v4-12.jpg?v=4", "w": 4000, "h": 5334, "orient": "竖图", "folder": "自拍图", "name": "DSC06841.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06841.jpg"}, {"id": "FILT-13", "thumb": "./img/scene-picker/filt-v4-13.jpg?v=4", "w": 800, "h": 800, "orient": "方图", "folder": "海外官方ins图", "name": "filet-a-provisions-grande-poignee (7).jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\海外官方ins图\\filet-a-provisions-grande-poignee (7).jpg"}, {"id": "FILT-14", "thumb": "./img/scene-picker/filt-v4-14.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC06831.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Filt网兜2025\\自拍图\\DSC06831.jpg"}]}, {"slug": "lagaline", "code": "LAGALINE", "name": "La Galine", "product": "法国手工蘑菇刀叉托（Champignons）", "items": [{"id": "LAGALINE-01", "thumb": "./img/scene-picker/lagaline-01.jpg?v=3", "w": 2000, "h": 2500, "orient": "竖图", "folder": "海外官方ins图", "name": "91f89c210034dd9fa93dac3d71954c7.png", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜La Galine筷架2025\\海外官方ins图\\91f89c210034dd9fa93dac3d71954c7.png"}, {"id": "LAGALINE-02", "thumb": "./img/scene-picker/lagaline-02.jpg?v=3", "w": 1080, "h": 1080, "orient": "方图", "folder": "海外官方ins图", "name": "Girolles Peintes.#champignons #mushrooms #portecouteauxchampignons#kniferests #objetdeco #artsdelatable.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜La Galine筷架2025\\海外官方ins图\\Girolles Peintes.#champignons #mushrooms #portecouteauxchampignons#kniferests #objetdeco #artsdelatable.jpg"}, {"id": "LAGALINE-03", "thumb": "./img/scene-picker/lagaline-03.jpg?v=3", "w": 1080, "h": 1080, "orient": "方图", "folder": "海外官方ins图", "name": "Girolles Blanches#champignons #objetdeco #mushrooms #kniferests #objetdeco #artsdelatable.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜La Galine筷架2025\\海外官方ins图\\Girolles Blanches#champignons #objetdeco #mushrooms #kniferests #objetdeco #artsdelatable.jpg"}, {"id": "LAGALINE-04", "thumb": "./img/scene-picker/lagaline-04.jpg?v=3", "w": 1080, "h": 1080, "orient": "方图", "folder": "海外官方ins图", "name": "Seasonal and available in the best resellers.#mushrooms#champignons.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜La Galine筷架2025\\海外官方ins图\\Seasonal and available in the best resellers.#mushrooms#champignons.jpg"}, {"id": "LAGALINE-05", "thumb": "./img/scene-picker/lagaline-05.jpg?v=3", "w": 1080, "h": 1080, "orient": "方图", "folder": "海外官方ins图", "name": "Champignons Blancs#champignons #mushrooms #portecouteauxchampignons#mushroomkniferests#objetdeco #artsdelatable.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜La Galine筷架2025\\海外官方ins图\\Champignons Blancs#champignons #mushrooms #portecouteauxchampignons#mushroomkniferests#objetdeco #artsdelatable.jpg"}, {"id": "LAGALINE-06", "thumb": "./img/scene-picker/lagaline-06.jpg?v=3", "w": 1059, "h": 1040, "orient": "方图", "folder": "海外官方ins图", "name": "New packing for our Mushrooms..jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜La Galine筷架2025\\海外官方ins图\\New packing for our Mushrooms..jpg"}, {"id": "LAGALINE-07", "thumb": "./img/scene-picker/lagaline-08.jpg?v=3", "w": 1059, "h": 1040, "orient": "方图", "folder": "海外官方ins图", "name": "New packing for our Mushrooms. (1).jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜La Galine筷架2025\\海外官方ins图\\New packing for our Mushrooms. (1).jpg"}]}, {"slug": "roger", "code": "ROGER", "name": "Roger Orfèvre", "product": "不锈钢银色 & 法式多彩编织椭圆面包篮", "items": [{"id": "ROGER-01", "thumb": "./img/scene-picker/roger-v4-01.jpg?v=4", "w": 4000, "h": 4000, "orient": "方图", "folder": "自拍图", "name": "DSC04310.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04310.jpg"}, {"id": "ROGER-02", "thumb": "./img/scene-picker/roger-v4-02.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC04396.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04396.jpg"}, {"id": "ROGER-03", "thumb": "./img/scene-picker/roger-v4-03.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC04393.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04393.jpg"}, {"id": "ROGER-04", "thumb": "./img/scene-picker/roger-v4-04.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC04388.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04388.jpg"}, {"id": "ROGER-05", "thumb": "./img/scene-picker/roger-v4-05.jpg?v=4", "w": 4000, "h": 5496, "orient": "竖图", "folder": "自拍图", "name": "DSC04406.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04406.jpg"}, {"id": "ROGER-06", "thumb": "./img/scene-picker/roger-v4-06.jpg?v=4", "w": 6000, "h": 4000, "orient": "横图", "folder": "自拍图", "name": "DSC04402.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04402.jpg"}, {"id": "ROGER-07", "thumb": "./img/scene-picker/roger-v4-07.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC04386.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04386.jpg"}, {"id": "ROGER-08", "thumb": "./img/scene-picker/roger-v4-08.jpg?v=4", "w": 4000, "h": 5664, "orient": "竖图", "folder": "自拍图", "name": "DSC04383.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04383.jpg"}, {"id": "ROGER-09", "thumb": "./img/scene-picker/roger-v4-09.jpg?v=4", "w": 4000, "h": 5792, "orient": "竖图", "folder": "自拍图", "name": "DSC04379.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04379.jpg"}, {"id": "ROGER-10", "thumb": "./img/scene-picker/roger-v4-10.jpg?v=4", "w": 4000, "h": 4948, "orient": "竖图", "folder": "自拍图", "name": "DSC01539.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC01539.jpg"}, {"id": "ROGER-11", "thumb": "./img/scene-picker/roger-v4-11.jpg?v=4", "w": 4000, "h": 5628, "orient": "竖图", "folder": "自拍图", "name": "DSC04669.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04669.jpg"}, {"id": "ROGER-12", "thumb": "./img/scene-picker/roger-v4-12.jpg?v=4", "w": 4000, "h": 6000, "orient": "竖图", "folder": "自拍图", "name": "DSC04683.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04683.jpg"}, {"id": "ROGER-13", "thumb": "./img/scene-picker/roger-v4-13.jpg?v=4", "w": 4000, "h": 4000, "orient": "方图", "folder": "自拍图", "name": "DSC04694.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04694.jpg"}, {"id": "ROGER-14", "thumb": "./img/scene-picker/roger-v4-14.jpg?v=4", "w": 4000, "h": 4000, "orient": "方图", "folder": "自拍图", "name": "DSC01601.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC01601.jpg"}, {"id": "ROGER-15", "thumb": "./img/scene-picker/roger-v4-15.jpg?v=4", "w": 4000, "h": 4000, "orient": "方图", "folder": "自拍图", "name": "DSC04304.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC04304.jpg"}, {"id": "ROGER-16", "thumb": "./img/scene-picker/roger-v4-16.jpg?v=4", "w": 4000, "h": 5392, "orient": "竖图", "folder": "自拍图", "name": "DSC01587.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\2-法国｜Roger Orfevre2025\\自拍图\\DSC01587.jpg"}]}, {"slug": "cuivre", "code": "CUIVRE", "name": "Cuivres de France", "product": "法国传统红铜果酱锅 / 铜锅具（Baumalu）", "items": [{"id": "CUIVRE-01", "thumb": "./img/scene-picker/cuivre-04.jpg?v=3", "w": 1920, "h": 800, "orient": "横图", "folder": "海外官方ins图", "name": "slider-baumalu-2.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜铜锅baumalu2023\\海外官方ins图\\slider-baumalu-2.jpg"}, {"id": "CUIVRE-02", "thumb": "./img/scene-picker/cuivre-05.jpg?v=3", "w": 800, "h": 1200, "orient": "竖图", "folder": "海外官方ins图", "name": "bassine-a-confiture-scaled-1.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜铜锅baumalu2023\\海外官方ins图\\bassine-a-confiture-scaled-1.jpg"}, {"id": "CUIVRE-03", "thumb": "./img/scene-picker/cuivre-09.jpg?v=3", "w": 800, "h": 800, "orient": "方图", "folder": "海外官方ins图", "name": "4164e4105360cac13c8912e571b0ab9.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜铜锅baumalu2023\\海外官方ins图\\4164e4105360cac13c8912e571b0ab9.jpg"}, {"id": "CUIVRE-04", "thumb": "./img/scene-picker/cuivre-10.jpg?v=3", "w": 1080, "h": 1080, "orient": "方图", "folder": "海外官方ins图", "name": "bc146d83771a745573c49e3a18fd3e5.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜铜锅baumalu2023\\海外官方ins图\\bc146d83771a745573c49e3a18fd3e5.jpg"}, {"id": "CUIVRE-05", "thumb": "./img/scene-picker/cuivre-11.jpg?v=3", "w": 1080, "h": 1080, "orient": "方图", "folder": "海外官方ins图", "name": "77910eb60287232f03a89d911b0d7d3.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜铜锅baumalu2023\\海外官方ins图\\77910eb60287232f03a89d911b0d7d3.jpg"}, {"id": "CUIVRE-06", "thumb": "./img/scene-picker/cuivre-12.jpg?v=3", "w": 1440, "h": 1440, "orient": "方图", "folder": "海外官方ins图", "name": "8cfb408cf928026859337dd65e935fb.jpg", "fullPath": "Z:\\Home\\1HOME-品牌图片分类\\非核心品牌\\法国｜铜锅baumalu2023\\海外官方ins图\\8cfb408cf928026859337dd65e935fb.jpg"}]}];
+const STORE_KEY = "clw_scene_picker_v6";
+let selected = new Set(JSON.parse(localStorage.getItem(STORE_KEY) || "[]"));
+let currentFilter = "all";
+
+function save() {
+  localStorage.setItem(STORE_KEY, JSON.stringify([...selected]));
+}
+
+function render() {
+  const tabs = document.getElementById("brandTabs");
+  const app = document.getElementById("app");
+  tabs.innerHTML = "";
+  app.innerHTML = "";
+
+  BRANDS.forEach(b => {
+    const bSelCount = b.items.filter(i => selected.has(i.id)).length;
+    const tab = document.createElement("a");
+    tab.className = "brand-tab" + (bSelCount > 0 ? " has-sel" : "");
+    tab.href = "#sec-" + b.slug;
+    tab.innerHTML = `${b.name} <span class="cnt">${bSelCount}/${b.items.length}</span>`;
+    tabs.appendChild(tab);
+
+    const visibleItems = b.items.filter(item => {
+      if (currentFilter === "land") return item.orient === "横图";
+      if (currentFilter === "selected") return selected.has(item.id);
+      return true;
+    });
+
+    const sec = document.createElement("section");
+    sec.className = "brand-section";
+    sec.id = "sec-" + b.slug;
+    sec.innerHTML = `
+      <div class="brand-head">
+        <h2>${b.name} <span class="prod">主卖：${b.product}</span></h2>
+        <div class="meta">本品牌已选 ${bSelCount} / ${b.items.length} 张</div>
+      </div>
+      <div class="grid"></div>
+    `;
+    const grid = sec.querySelector(".grid");
+    if (visibleItems.length === 0) {
+      grid.innerHTML = `<div style="color:#888;font-size:13px;padding:12px 0;">当前筛选条件下暂无图片</div>`;
+    } else {
+      visibleItems.forEach(item => {
+        const isSel = selected.has(item.id);
+        const card = document.createElement("div");
+        card.className = "card" + (isSel ? " selected" : "");
+        card.innerHTML = `
+          <div class="thumb-wrap">
+            <img src="${item.thumb}" alt="${item.id}" loading="lazy" />
+            <span class="id-badge">${item.id}</span>
+            <span class="check-badge">✓</span>
+            <button class="zoom-btn" type="button">原图比例</button>
+          </div>
+          <div class="card-info">
+            <div class="info-top">
+              <span class="dim">${item.w} × ${item.h}</span>
+              <span class="orient ${item.orient === '横图' ? 'land' : ''}">${item.orient}</span>
+            </div>
+            <div class="fname" title="${item.fullPath}">${item.folder} / ${item.name}</div>
+          </div>
+        `;
+        card.addEventListener("click", (e) => {
+          if (e.target.closest(".zoom-btn")) {
+            e.stopPropagation();
+            openLightbox(item);
+            return;
+          }
+          if (selected.has(item.id)) selected.delete(item.id);
+          else selected.add(item.id);
+          save();
+          render();
+        });
+        grid.appendChild(card);
+      });
+    }
+    app.appendChild(sec);
+  });
+
+  document.getElementById("selTotal").textContent = selected.size;
+  const parts = [];
+  BRANDS.forEach(b => {
+    const ids = b.items.filter(i => selected.has(i.id)).map(i => i.id);
+    if (ids.length) parts.push(`${b.name}:${ids.length}张`);
+  });
+  document.getElementById("selDetail").textContent = parts.join(" · ");
+}
+
+function openLightbox(item) {
+  document.getElementById("lbImg").src = item.thumb;
+  document.getElementById("lbMeta").textContent = `${item.id}  |  ${item.w}×${item.h}（${item.orient}）  |  ${item.fullPath}`;
+  document.getElementById("lightbox").classList.add("open");
+}
+document.getElementById("lbClose").onclick = () => document.getElementById("lightbox").classList.remove("open");
+document.getElementById("lightbox").onclick = (e) => {
+  if (e.target.id === "lightbox") document.getElementById("lightbox").classList.remove("open");
+};
+
+document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentFilter = btn.dataset.filter;
+    render();
+  };
+});
+
+document.getElementById("btnClear").onclick = () => {
+  selected.clear();
+  save();
+  render();
+};
+
+document.getElementById("btnCopy").onclick = async () => {
+  if (selected.size === 0) {
+    alert("请先点击图片勾选要放入二级页面的场景图！");
+    return;
+  }
+  const lines = ["二级页面场景图筛选结果："];
+  BRANDS.forEach(b => {
+    const ids = b.items.filter(i => selected.has(i.id)).map(i => i.id);
+    if (ids.length) lines.push(`- ${b.name}：${ids.join(", ")}`);
+  });
+  const text = lines.join("\n");
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+  }
+  const t = document.getElementById("toast");
+  t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 2600);
+};
+
+render();
+</script>
+</body>
+</html>

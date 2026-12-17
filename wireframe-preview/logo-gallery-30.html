@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CLW Logo · 30 款欧洲大牌风格加粗艺术提案</title>
+<link rel="stylesheet" href="../style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500;1,6..96,600&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Serif+Display:ital@0;1&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Prata&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --stage-bg: #f7f3ec;
+    --stage-ink: #1b1916;
+    --stage-sub: #6c655b;
+    --stage-line: rgba(27, 25, 22, 0.28);
+    --stage-soft: rgba(27, 25, 22, 0.14);
+  }
+  body.theme-dark {
+    --stage-bg: #1d4549;
+    --stage-ink: #f7f3ec;
+    --stage-sub: rgba(247, 243, 236, 0.72);
+    --stage-line: rgba(247, 243, 236, 0.42);
+    --stage-soft: rgba(247, 243, 236, 0.18);
+  }
+  body.theme-white {
+    --stage-bg: #ffffff;
+    --stage-ink: #171614;
+    --stage-sub: #6e685f;
+    --stage-line: rgba(23, 22, 20, 0.25);
+    --stage-soft: rgba(23, 22, 20, 0.12);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9e3d9;
+    color: #1c1a17;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(247, 243, 236, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #d8d0c3;
+    padding: 16px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
+  .topbar h1 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: .02em;
+  }
+  .topbar-sub {
+    font-size: 12px;
+    color: #6b645a;
+    margin-left: 10px;
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill {
+    border: 1px solid #c7bfb2;
+    background: #ffffff;
+    color: #1c1a17;
+    font-size: 12px;
+    padding: 7px 13px;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all .18s ease;
+  }
+  .pill:hover { border-color: #1c1a17; }
+  .pill.active {
+    background: #1c1a17;
+    color: #ffffff;
+    border-color: #1c1a17;
+  }
+
+  .wrap {
+    width: min(1320px, calc(100% - 48px));
+    margin: 32px auto 96px;
+  }
+
+  .group-head {
+    margin: 44px 0 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d1c9bc;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .group-head:first-child { margin-top: 8px; }
+  .group-head h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: .04em;
+  }
+  .group-head span {
+    font-size: 12px;
+    color: #6d665c;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+  @media (max-width: 1040px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 660px) { .grid { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--stage-bg);
+    border: 1px solid #d8d1c5;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .2s ease, transform .2s ease;
+  }
+  .card:hover {
+    box-shadow: 0 10px 28px rgba(27, 25, 22, 0.08);
+    transform: translateY(-2px);
+  }
+  .card.is-picked {
+    outline: 2px solid #9c3d34;
+    outline-offset: -2px;
+  }
+  .card.hidden { display: none; }
+
+  .card-top {
+    padding: 10px 16px;
+    background: #efeae0;
+    border-bottom: 1px solid #dfd8cc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #3f3b35;
+  }
+  .card-no {
+    font-weight: 600;
+    letter-spacing: .06em;
+    color: #1c1a17;
+  }
+  .card-ref {
+    opacity: .75;
+    margin-left: 6px;
+  }
+  .pick-btn {
+    border: 1px solid #c7bfb2;
+    background: #fff;
+    color: #4f4a43;
+    font-size: 11px;
+    padding: 3px 9px;
+    cursor: pointer;
+    border-radius: 2px;
+  }
+  .card.is-picked .pick-btn {
+    background: #9c3d34;
+    color: #fff;
+    border-color: #9c3d34;
+  }
+
+  .stage {
+    min-height: 196px;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--stage-ink);
+    position: relative;
+  }
+  .card-note {
+    padding: 10px 16px 12px;
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: #6b645a;
+    background: #f3eee5;
+    border-top: 1px solid #e3dcd0;
+  }
+
+  /* 共用加粗艺术字标体系（明显比原版 Instrument Serif 400 更有分量与雕塑感） */
+  .sub {
+    font-family: "Inter", sans-serif;
+    font-size: 9.5px;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    color: var(--stage-sub);
+    margin-top: 10px;
+    text-align: center;
+  }
+  .f-bodoni { font-family: "Bodoni Moda", "Didot", Georgia, serif; font-weight: 600; }
+  .f-bodoni-7 { font-family: "Bodoni Moda", "Didot", Georgia, serif; font-weight: 700; }
+  .f-playfair { font-family: "Playfair Display", Georgia, serif; font-weight: 600; }
+  .f-playfair-7 { font-family: "Playfair Display", Georgia, serif; font-weight: 700; }
+  .f-cormorant { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 700; }
+  .f-cinzel { font-family: "Cinzel", Georgia, serif; font-weight: 600; }
+  .f-dm { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; }
+  .f-fraunces { font-family: "Fraunces", Georgia, serif; font-weight: 600; }
+  .f-prata { font-family: "Prata", Georgia, serif; font-weight: 400; -webkit-text-stroke: 0.35px currentColor; }
+  .f-inst-bold { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; -webkit-text-stroke: 0.65px currentColor; }
+
+  .word {
+    font-size: 46px;
+    line-height: 1;
+    letter-spacing: .16em;
+    padding-left: .16em;
+    color: var(--stage-ink);
+  }
+  .word-italic { font-style: italic; letter-spacing: .1em; padding-left: .06em; }
+
+  /* 特殊样式 */
+  .diptyque-oval {
+    border: 1.4px solid var(--stage-ink);
+    border-radius: 52% 48% 50% 50% / 44% 46% 54% 56%;
+    padding: 18px 36px 16px;
+    display: flex; flex-direction: column; align-items: center;
+    position: relative;
+  }
+  .diptyque-oval::after {
+    content: ""; position: absolute; inset: 4px;
+    border: 0.6px solid var(--stage-line);
+    border-radius: inherit;
+  }
+
+  .buly-frame {
+    border: 1.5px solid var(--stage-ink);
+    padding: 14px 30px 12px;
+    position: relative;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .buly-frame::before {
+    content: ""; position: absolute; inset: 4px;
+    border: 0.7px solid var(--stage-line);
+  }
+
+  .baccarat-dot {
+    width: 34px; height: 34px; border-radius: 50%;
+    background: #9c3830; color: #fcfaf5;
+    font-family: "Bodoni Moda", Georgia, serif; font-weight: 600;
+    font-size: 19px; display: inline-flex; align-items: center; justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .claus-box {
+    border-top: 1.5px solid var(--stage-ink);
+    border-bottom: 1.5px solid var(--stage-ink);
+    padding: 12px 26px 10px;
+    position: relative;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .claus-box::before, .claus-box::after {
+    content: ""; position: absolute; left: 0; right: 0; height: 0.7px; background: var(--stage-line);
+  }
+  .claus-box::before { top: 3px; }
+  .claus-box::after { bottom: 3px; }
+
+  .poincon-wrap { position: relative; display: inline-block; }
+  .poincon {
+    position: absolute; top: 4px; right: -22px;
+    display: inline-flex; width: 16px; height: 5px;
+    box-shadow: 0 0 0 0.5px var(--stage-line);
+  }
+  .poincon i { flex: 1; display: block; font-style: normal; }
+  .tc-b { background: #223857; }
+  .tc-w { background: #fcfaf6; }
+  .tc-r { background: #9c3d34; }
+
+  .v-thread {
+    display: flex; flex-direction: column; width: 2.5px; height: 40px;
+  }
+  .v-thread i { flex: 1; display: block; font-style: normal; }
+
+  .topbar-strip {
+    position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div>
+    <h1>CLW Logo · 30 款欧洲大牌风格加粗艺术提案</h1>
+    <span class="topbar-sub">已针对原字体偏细问题全面增粗并提升衬线艺术张力 · 点击右上角「收藏」可筛选给老板终选</span>
+  </div>
+  <div class="controls">
+    <button class="pill active" onclick="setTheme('cream', this)">浅米色底 #f7f3ec</button>
+    <button class="pill" onclick="setTheme('dark', this)">深青绿页脚 #1d4549</button>
+    <button class="pill" onclick="setTheme('white', this)">纯白名片底 #fff</button>
+    <button class="pill" id="filterBtn" onclick="toggleFilter()">仅看已收藏 (0)</button>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <!-- ==================== 第一组 ==================== -->
+  <div class="group-head">
+    <h2>第一组 · 法国百年瓷窑与银器世家（01–05）</h2>
+    <span>对标 Christofle · Bernardaud · Gien · Haviland · Mauviel 1830</span>
+  </div>
+  <div class="grid">
+
+    <!-- 01 -->
+    <div class="card" data-id="01">
+      <div class="card-top"><div><span class="card-no">01</span><span class="card-ref">对标 Christofle 昆庭</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="26" height="18" viewBox="0 0 28 20" fill="none" style="margin-bottom:8px;">
+          <path d="M5 15 L8 6 L14 11 L20 6 L23 15 Z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <circle cx="8" cy="4.5" r="1.2" fill="currentColor"/><circle cx="14" cy="3" r="1.4" fill="currentColor"/><circle cx="20" cy="4.5" r="1.2" fill="currentColor"/>
+          <line x1="6" y1="17.5" x2="22" y2="17.5" stroke="currentColor" stroke-width="1.1"/>
+        </svg>
+        <div class="word f-bodoni-7">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">Bodoni 高对比加粗衬线 + 极简银器皇冠印记，法式百年餐桌正统高级感。</div>
+    </div>
+
+    <!-- 02 -->
+    <div class="card" data-id="02">
+      <div class="card-top"><div><span class="card-no">02</span><span class="card-ref">对标 Bernardaud 柏图</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-cinzel" style="font-size:42px; letter-spacing:.26em; padding-left:.26em;">CLW</div>
+        <div style="width:36px; height:1.2px; background:var(--stage-line); margin:12px 0 10px;"></div>
+        <div class="sub" style="margin-top:0;">PARIS — CHENGDU · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">Cinzel 碑刻衬线增粗版，宽字距大留白，自带法国利摩日皇家名瓷气场。</div>
+    </div>
+
+    <!-- 03 -->
+    <div class="card" data-id="03">
+      <div class="card-top"><div><span class="card-no">03</span><span class="card-ref">对标 Mauviel 1830 莫维尔</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="214" height="92" viewBox="0 0 214 92" fill="none">
+          <ellipse cx="107" cy="46" rx="100" ry="38" stroke="currentColor" stroke-opacity="0.65" stroke-width="1.3"/>
+          <ellipse cx="107" cy="46" rx="94" ry="32.5" stroke="currentColor" stroke-opacity="0.28" stroke-width="0.8"/>
+          <text x="107" y="54" text-anchor="middle" font-family="'Bodoni Moda', Georgia, serif" font-weight="700" font-size="36" letter-spacing="7" fill="currentColor">CLW</text>
+          <text x="107" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.2" letter-spacing="2.8" fill="currentColor" opacity="0.7">MAISON DE TABLE · 2015</text>
+        </svg>
+      </div>
+      <div class="card-note">经典法式工坊双椭圆铜器底款，加粗 Bodoni 主字，适合印在礼盒、器物底标与页头。</div>
+    </div>
+
+    <!-- 04 -->
+    <div class="card" data-id="04">
+      <div class="card-top"><div><span class="card-no">04</span><span class="card-ref">对标 Gien 吉恩彩陶</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-playfair-7 word-italic" style="font-size:50px;">CLW</div>
+        <div class="sub" style="letter-spacing:.28em;">FAÏENCE & ART DE LA TABLE</div>
+      </div>
+      <div class="card-note">Playfair Display 700 艺术斜体，笔锋带手绘雕塑弧度，温润且富有法式生活艺术气息。</div>
+    </div>
+
+    <!-- 05 -->
+    <div class="card" data-id="05">
+      <div class="card-top"><div><span class="card-no">05</span><span class="card-ref">对标 Haviland 哈维兰</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="160" height="22" viewBox="0 0 160 22" fill="none" style="margin-bottom:4px;">
+          <path d="M24 14 Q 52 4, 72 12" stroke="currentColor" stroke-opacity="0.55" stroke-width="1"/>
+          <path d="M136 14 Q 108 4, 88 12" stroke="currentColor" stroke-opacity="0.55" stroke-width="1"/>
+          <polygon points="80,5 84,11 80,17 76,11" fill="currentColor" opacity="0.75"/>
+        </svg>
+        <div class="word f-cormorant" style="font-size:52px; letter-spacing:.18em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">Cormorant Garamond 700 粗体配对称月桂弧线，古典优雅，非常适配瓷器与银器矩阵。</div>
+    </div>
+
+  </div>
+
+  <!-- ==================== 第二组 ==================== -->
+  <div class="group-head">
+    <h2>第二组 · 巴黎高定与艺术香氛世家（06–10）</h2>
+    <span>对标 Diptyque · Buly 1803 · Astier de Villatte · MFK · Guerlain</span>
+  </div>
+  <div class="grid">
+
+    <!-- 06 -->
+    <div class="card" data-id="06">
+      <div class="card-top"><div><span class="card-no">06</span><span class="card-ref">对标 Diptyque 蒂普提克</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="diptyque-oval">
+          <div class="word f-fraunces" style="font-size:40px; letter-spacing:.14em;">CLW</div>
+          <div class="sub" style="margin-top:6px; font-size:8.5px; letter-spacing:.2em;">MAISON DE TABLE</div>
+        </div>
+      </div>
+      <div class="card-note">不规则法式艺术椭圆标 + Fraunces 雕塑感粗衬线，辨识度极高、艺术氛围浓厚。</div>
+    </div>
+
+    <!-- 07 -->
+    <div class="card" data-id="07">
+      <div class="card-top"><div><span class="card-no">07</span><span class="card-ref">对标 Buly 1803 布利药房</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="buly-frame">
+          <div class="sub" style="margin:0 0 6px; font-size:8px;">MAISON FONDÉE EN 2015</div>
+          <div class="word f-dm" style="font-size:44px; letter-spacing:.2em;">CLW</div>
+          <div class="sub" style="margin-top:6px; font-size:8.5px;">ARTS DE LA TABLE</div>
+        </div>
+      </div>
+      <div class="card-note">19 世纪巴黎双线雕版边框 + DM Serif Display 浑厚高对比衬线，复古法式精品店气质。</div>
+    </div>
+
+    <!-- 08 -->
+    <div class="card" data-id="08">
+      <div class="card-top"><div><span class="card-no">08</span><span class="card-ref">对标 MFK 交织纹章</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="54" height="44" viewBox="0 0 64 52" fill="none" style="margin-bottom:6px;">
+          <rect x="6" y="4" width="52" height="44" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.7"/>
+          <text x="32" y="34" text-anchor="middle" font-family="'Bodoni Moda', Georgia, serif" font-weight="700" font-size="22" letter-spacing="1" fill="currentColor">CLW</text>
+          <line x1="14" y1="40" x2="50" y2="40" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.5"/>
+        </svg>
+        <div class="word f-playfair" style="font-size:34px; letter-spacing:.24em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">上方方章 Monogram + 下方加粗衬线主标，可独立拆出方形印章做网站 Favicon / 微信头像。</div>
+    </div>
+
+    <!-- 09 -->
+    <div class="card" data-id="09">
+      <div class="card-top"><div><span class="card-no">09</span><span class="card-ref">对标 Astier de Villatte</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-cormorant word-italic" style="font-size:52px; letter-spacing:.06em;">C·L·W</div>
+        <div class="sub">PARIS · CHENGDU · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">法式手工白陶世家风：粗斜体字母间嵌圆点 `C·L·W`，松弛又极具画廊艺术感。</div>
+    </div>
+
+    <!-- 10 -->
+    <div class="card" data-id="10">
+      <div class="card-top"><div><span class="card-no">10</span><span class="card-ref">对标 Guerlain 娇兰</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" style="margin-bottom:6px;">
+          <circle cx="18" cy="18" r="5" stroke="currentColor" stroke-width="1.2"/>
+          <g stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+            <line x1="18" y1="3" x2="18" y2="9"/><line x1="18" y1="27" x2="18" y2="33"/>
+            <line x1="3" y1="18" x2="9" y2="18"/><line x1="27" y1="18" x2="33" y2="18"/>
+            <line x1="7.5" y1="7.5" x2="11.5" y2="11.5"/><line x1="24.5" y1="24.5" x2="28.5" y2="28.5"/>
+            <line x1="28.5" y1="7.5" x2="24.5" y2="11.5"/><line x1="11.5" y1="24.5" x2="7.5" y2="28.5"/>
+          </g>
+        </svg>
+        <div class="word f-bodoni" style="font-size:44px; letter-spacing:.22em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">巴黎太阳芒纹章 + Bodoni 600 加粗字标，自带经典法式世家的辉煌仪式感。</div>
+    </div>
+
+  </div>
+
+  <!-- ==================== 第三组 ==================== -->
+  <div class="group-head">
+    <h2>第三组 · 葡萄牙陶瓷与现代餐桌艺术（11–15）</h2>
+    <span>对标 Vista Alegre · Bordallo Pinheiro · Cutipol · Claus Porto · Topázio</span>
+  </div>
+  <div class="grid">
+
+    <!-- 11 -->
+    <div class="card" data-id="11">
+      <div class="card-top"><div><span class="card-no">11</span><span class="card-ref">对标 Vista Alegre 葡萄牙国宝瓷</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="72" height="54" viewBox="0 0 80 60" fill="none" style="margin-bottom:4px;">
+          <path d="M26 14 L31 6 L40 11 L49 6 L54 14 Z" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="40" cy="36" r="18" stroke="currentColor" stroke-width="1.1" stroke-opacity="0.55"/>
+          <text x="40" y="42" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-weight="700" font-size="16" fill="currentColor">CLW</text>
+        </svg>
+        <div class="word f-playfair-7" style="font-size:32px; letter-spacing:.22em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · 2015</div>
+      </div>
+      <div class="card-note">葡萄牙国宝瓷器同款「皇冠圆形花体纹章 + 粗衬线字标」，华丽而不失端庄。</div>
+    </div>
+
+    <!-- 12 -->
+    <div class="card" data-id="12">
+      <div class="card-top"><div><span class="card-no">12</span><span class="card-ref">对标 Claus Porto 克劳斯波尔图</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="claus-box">
+          <div class="word f-fraunces" style="font-size:44px; letter-spacing:.18em;">CLW</div>
+          <div class="sub" style="margin-top:6px;">MAISON DE TABLE · DEPUIS 2015</div>
+        </div>
+      </div>
+      <div class="card-note">葡萄牙新艺术运动（Art Nouveau）双横线框 + Fraunces 艺术粗衬线，质感厚实复古。</div>
+    </div>
+
+    <!-- 13 -->
+    <div class="card" data-id="13">
+      <div class="card-top"><div><span class="card-no">13</span><span class="card-ref">对标 Cutipol 库蒂波尔</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-prata" style="font-size:48px; letter-spacing:.2em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">Prata 雕塑感高对比衬线微增粗：笔画锋利如葡萄牙手工刀叉，极简却充满张力。</div>
+    </div>
+
+    <!-- 14 -->
+    <div class="card" data-id="14">
+      <div class="card-top"><div><span class="card-no">14</span><span class="card-ref">对标 Bordallo Pinheiro</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-bodoni-7 word-italic" style="font-size:54px; letter-spacing:.08em;">CLW</div>
+        <div style="display:flex; align-items:center; gap:10px; margin-top:8px;">
+          <span style="width:22px; height:1px; background:var(--stage-line);"></span>
+          <span class="sub" style="margin:0;">ART DE LA TABLE · 2015</span>
+          <span style="width:22px; height:1px; background:var(--stage-line);"></span>
+        </div>
+      </div>
+      <div class="card-note">葡萄牙艺术陶瓷大师签名风：大号加粗 Bodoni 斜体配两侧细线，极具艺术画册封面感。</div>
+    </div>
+
+    <!-- 15 -->
+    <div class="card" data-id="15">
+      <div class="card-top"><div><span class="card-no">15</span><span class="card-ref">对标葡萄牙青花瓷 Azulejo</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none" style="margin-bottom:8px;">
+          <rect x="6" y="6" width="28" height="28" transform="rotate(45 20 20)" stroke="#24426b" stroke-width="1.3"/>
+          <rect x="11" y="11" width="18" height="18" transform="rotate(45 20 20)" stroke="#24426b" stroke-width="0.8" stroke-opacity="0.5"/>
+          <circle cx="20" cy="20" r="3" fill="#24426b"/>
+        </svg>
+        <div class="word f-cinzel" style="font-size:40px; letter-spacing:.22em; color:#24426b;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">葡萄牙手绘青花瓷砖菱格几何纹章 + 釉下青蓝粗衬线，与浅米色底纹相得益彰。</div>
+    </div>
+
+  </div>
+
+  <!-- ==================== 第四组 ==================== -->
+  <div class="group-head">
+    <h2>第四组 · 欧洲皇家名瓷与极简符号（16–20）</h2>
+    <span>对标 Royal Copenhagen · Meissen · Ginori 1735 · Baccarat · Wedgwood</span>
+  </div>
+  <div class="grid">
+
+    <!-- 16 -->
+    <div class="card" data-id="16">
+      <div class="card-top"><div><span class="card-no">16</span><span class="card-ref">对标 Royal Copenhagen</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-playfair-7" style="font-size:46px; letter-spacing:.18em;">CLW</div>
+        <svg width="64" height="16" viewBox="0 0 70 18" fill="none" style="margin:8px 0 4px;">
+          <path d="M5 4 Q 16 1, 26 4 T 46 4 T 65 4" stroke="#24426b" stroke-width="1.3" fill="none"/>
+          <path d="M9 9 Q 20 6, 30 9 T 50 9 T 61 9" stroke="#24426b" stroke-width="1.3" fill="none" opacity="0.65"/>
+          <path d="M14 14 Q 24 11, 35 14 T 56 14" stroke="#24426b" stroke-width="1.3" fill="none" opacity="0.4"/>
+        </svg>
+        <div class="sub" style="margin-top:4px;">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">借鉴皇家哥本哈根三道手绘青花波纹，象征连接中法海洋与世界餐桌，加粗衬线稳重大气。</div>
+    </div>
+
+    <!-- 17 -->
+    <div class="card" data-id="17">
+      <div class="card-top"><div><span class="card-no">17</span><span class="card-ref">对标 Baccarat 巴卡拉</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <span class="baccarat-dot">C</span>
+        <div class="word f-bodoni-7" style="font-size:40px; letter-spacing:.24em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">巴卡拉标志性复古波尔多红圆章 `C` + 加粗 Bodoni 主标，在浅米色底上视觉聚焦极强。</div>
+    </div>
+
+    <!-- 18 -->
+    <div class="card" data-id="18">
+      <div class="card-top"><div><span class="card-no">18</span><span class="card-ref">对标 Ginori 1735 基诺里</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-dm" style="font-size:50px; letter-spacing:.14em;">CLW <span style="font-size:20px; letter-spacing:.16em; vertical-align:middle; opacity:.65;">2015</span></div>
+        <div class="sub">MAISON DE TABLE · CHENGDU</div>
+      </div>
+      <div class="card-note">将年份 `2015` 融入主标同行，仿意大利百年瓷器 Ginori 1735 排版，自带历史厚重感。</div>
+    </div>
+
+    <!-- 19 -->
+    <div class="card" data-id="19">
+      <div class="card-top"><div><span class="card-no">19</span><span class="card-ref">对标 Meissen 梅森名瓷</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="40" height="28" viewBox="0 0 44 30" fill="none" style="margin-bottom:6px;">
+          <line x1="8" y1="25" x2="36" y2="5" stroke="#223857" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="36" y1="25" x2="8" y2="5" stroke="#223857" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="22" cy="15" r="2.2" fill="var(--stage-bg)" stroke="#223857" stroke-width="1.2"/>
+        </svg>
+        <div class="word f-cormorant" style="font-size:48px; letter-spacing:.2em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">借鉴梅森双剑的极简交叉餐具符号（釉蓝色），搭配粗体衬线，极具欧洲名瓷底标感。</div>
+    </div>
+
+    <!-- 20 -->
+    <div class="card" data-id="20">
+      <div class="card-top"><div><span class="card-no">20</span><span class="card-ref">对标 Wedgwood 玮致活</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-cinzel" style="font-size:46px; letter-spacing:.22em; font-weight:700;">CLW</div>
+        <div class="sub" style="letter-spacing:.32em; margin-top:12px;">EST. 2015 · MAISON DE TABLE</div>
+      </div>
+      <div class="card-note">Cinzel 700 粗体全大写 + 超宽字距年份副标，英法皇室骨瓷级稳重气场，极易识别。</div>
+    </div>
+
+  </div>
+
+  <!-- ==================== 第五组 ==================== -->
+  <div class="group-head">
+    <h2>第五组 · 艺术高对比衬线与雕塑字体（21–25）</h2>
+    <span>专门解决「字体太细不够艺术」，纯字体美学对标 Hermès · Fornasetti · Rosenthal</span>
+  </div>
+  <div class="grid">
+
+    <!-- 21 -->
+    <div class="card" data-id="21">
+      <div class="card-top"><div><span class="card-no">21</span><span class="card-ref">原字体加粗雕塑版</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-inst-bold" style="font-size:56px; letter-spacing:.18em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">保留你原本最熟悉的 Instrument Serif 窄高骨架，整体光学增粗 + 放大，最稳妥升级。</div>
+    </div>
+
+    <!-- 22 -->
+    <div class="card" data-id="22">
+      <div class="card-top"><div><span class="card-no">22</span><span class="card-ref">巴黎高定 Didone 高反差</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-bodoni-7" style="font-size:56px; letter-spacing:.14em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">像 Vogue Paris / Harper's Bazaar 刊头的粗细极致对比，优雅、凌厉、艺术感拉满。</div>
+    </div>
+
+    <!-- 23 -->
+    <div class="card" data-id="23">
+      <div class="card-top"><div><span class="card-no">23</span><span class="card-ref">雕塑柔弧粗衬线</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-fraunces" style="font-size:52px; letter-spacing:.15em; font-weight:700;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">Fraunces 700 柔和圆润的艺术衬线，像手工陶瓷釉面的温润手感，亲和又高级。</div>
+    </div>
+
+    <!-- 24 -->
+    <div class="card" data-id="24">
+      <div class="card-top"><div><span class="card-no">24</span><span class="card-ref">交错重叠艺术字标</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="168" height="70" viewBox="0 0 180 76" fill="none">
+          <text x="52" y="56" text-anchor="middle" font-family="'Bodoni Moda', Georgia, serif" font-weight="700" font-size="56" fill="currentColor">C</text>
+          <text x="89" y="56" text-anchor="middle" font-family="'Bodoni Moda', Georgia, serif" font-style="italic" font-weight="600" font-size="56" fill="currentColor" opacity="0.82">L</text>
+          <text x="128" y="56" text-anchor="middle" font-family="'Bodoni Moda', Georgia, serif" font-weight="700" font-size="56" fill="currentColor">W</text>
+        </svg>
+        <div class="sub" style="margin-top:2px;">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">正体 `C` + 斜体 `L` + 正体 `W` 紧凑咬合，打破普通打字感，真正具备专属设计感。</div>
+    </div>
+
+    <!-- 25 -->
+    <div class="card" data-id="25">
+      <div class="card-top"><div><span class="card-no">25</span><span class="card-ref">法式双行建筑刊头</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-dm" style="font-size:54px; letter-spacing:.18em;">CLW</div>
+        <div style="display:flex; align-items:center; gap:12px; margin-top:10px;">
+          <span class="sub" style="margin:0;">MAISON DE TABLE</span>
+          <span style="width:4px; height:4px; border-radius:50%; background:var(--stage-ink); opacity:.45;"></span>
+          <span class="sub" style="margin:0;">DEPUIS 2015</span>
+        </div>
+      </div>
+      <div class="card-note">DM Serif Display 极厚实的雕刻衬线，墨色饱满、气场压得住大图首页。</div>
+    </div>
+
+  </div>
+
+  <!-- ==================== 第六组 ==================== -->
+  <div class="group-head">
+    <h2>第六组 · 加粗艺术字 + 极克制法式三色暗藏款（26–30）</h2>
+    <span>把老板要的「增粗艺术感」与你要的「法式三色协调」合二为一</span>
+  </div>
+  <div class="grid">
+
+    <!-- 26 -->
+    <div class="card" data-id="26">
+      <div class="card-top"><div><span class="card-no">26</span><span class="card-ref">增粗 Bodoni + 右上角珐琅印记</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="poincon-wrap">
+          <span class="word f-bodoni-7" style="font-size:52px;">CLW</span>
+          <span class="poincon"><i class="tc-b"></i><i class="tc-w"></i><i class="tc-r"></i></span>
+        </div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">最推荐落地款：粗体高对比 `CLW` + 珠宝级 16×5px 法式三色印记，高级克制。</div>
+    </div>
+
+    <!-- 27 -->
+    <div class="card" data-id="27">
+      <div class="card-top"><div><span class="card-no">27</span><span class="card-ref">增粗横排画廊刊头 + 三色竖丝线</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div style="display:inline-flex; align-items:center; gap:18px;">
+          <span class="word f-dm" style="font-size:48px; letter-spacing:.12em; padding-left:0;">CLW</span>
+          <span class="v-thread"><i class="tc-b"></i><i style="background:#d8d0c3;"></i><i class="tc-r"></i></span>
+          <span style="display:flex; flex-direction:column; gap:5px; font-size:9.5px; letter-spacing:.2em; color:var(--stage-sub);">
+            <b style="color:var(--stage-ink); font-weight:600;">MAISON DE TABLE</b>
+            <span>DEPUIS 2015</span>
+          </span>
+        </div>
+      </div>
+      <div class="card-note">现代巴黎买手馆刊头风格，DM Serif 粗衬线配 2.5px 三色细竖线，极耐看。</div>
+    </div>
+
+    <!-- 28 -->
+    <div class="card" data-id="28">
+      <div class="card-top"><div><span class="card-no">28</span><span class="card-ref">增粗艺术斜体 + 餐具三竖线</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="42" height="22" viewBox="0 0 42 22" fill="none" style="margin-bottom:8px;">
+          <line x1="12" y1="3" x2="12" y2="19" stroke="#223857" stroke-width="1.8" stroke-linecap="round"/>
+          <line x1="21" y1="1" x2="21" y2="21" stroke="#b9ae9c" stroke-width="1.8" stroke-linecap="round"/>
+          <line x1="30" y1="3" x2="30" y2="19" stroke="#9c3d34" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <div class="word f-playfair-7 word-italic" style="font-size:48px;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">抽象刀叉匙三竖线隐喻法国三色 + 粗斜体 `CLW`，既有故事性又极度优雅。</div>
+    </div>
+
+    <!-- 29 -->
+    <div class="card" data-id="29">
+      <div class="card-top"><div><span class="card-no">29</span><span class="card-ref">增粗椭圆瓷窑底款 + 三色冠印</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="214" height="90" viewBox="0 0 214 90" fill="none">
+          <ellipse cx="107" cy="48" rx="98" ry="34" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.1"/>
+          <ellipse cx="107" cy="48" rx="92" ry="29" stroke="currentColor" stroke-opacity="0.2" stroke-width="0.7"/>
+          <rect x="94" y="10" width="26" height="8" fill="var(--stage-bg)"/>
+          <rect x="97" y="11.5" width="6" height="5" fill="#223857"/>
+          <rect x="104" y="11.5" width="6" height="5" fill="#fcfaf6" stroke="currentColor" stroke-opacity="0.25" stroke-width="0.4"/>
+          <rect x="111" y="11.5" width="6" height="5" fill="#9c3d34"/>
+          <text x="107" y="55" text-anchor="middle" font-family="'Bodoni Moda', Georgia, serif" font-weight="700" font-size="36" letter-spacing="7" fill="currentColor">CLW</text>
+          <text x="107" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="7" letter-spacing="2.6" fill="currentColor" opacity="0.65">MAISON DE TABLE · 2015</text>
+        </svg>
+      </div>
+      <div class="card-note">融合法国瓷窑底款、加粗 Bodoni 字体与顶部微缩三色窑印，细节经得起放大。</div>
+    </div>
+
+    <!-- 30 -->
+    <div class="card" data-id="30">
+      <div class="card-top"><div><span class="card-no">30</span><span class="card-ref">页顶 3px 法式丝边 + 增粗雕塑主标</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="topbar-strip"><i class="tc-b"></i><i style="background:var(--stage-bg);"></i><i class="tc-r"></i></div>
+        <div class="word f-fraunces" style="font-size:52px; font-weight:700; letter-spacing:.16em;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">Logo 本身纯粹饱满有艺术张力，法国三色化作网页最顶端的 3px 丝带细边，绝不违和。</div>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+  let filterOnlyPicked = false;
+
+  function setTheme(name, btn) {
+    document.body.classList.remove('theme-dark', 'theme-white');
+    if (name === 'dark') document.body.classList.add('theme-dark');
+    if (name === 'white') document.body.classList.add('theme-white');
+    document.querySelectorAll('.controls .pill:not(#filterBtn)').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+
+  function updatePickCount() {
+    const count = document.querySelectorAll('.card.is-picked').length;
+    document.getElementById('filterBtn').textContent = (filterOnlyPicked ? '显示全部 30 款' : '仅看已收藏') + ` (${count})`;
+  }
+
+  function togglePick(btn) {
+    const card = btn.closest('.card');
+    card.classList.toggle('is-picked');
+    btn.textContent = card.classList.contains('is-picked') ? '已收藏 ★' : '收藏';
+    updatePickCount();
+    if (filterOnlyPicked) applyFilter();
+  }
+
+  function applyFilter() {
+    document.querySelectorAll('.card').forEach(c => {
+      if (filterOnlyPicked && !c.classList.contains('is-picked')) c.classList.add('hidden');
+      else c.classList.remove('hidden');
+    });
+  }
+
+  function toggleFilter() {
+    filterOnlyPicked = !filterOnlyPicked;
+    document.getElementById('filterBtn').classList.toggle('active', filterOnlyPicked);
+    applyFilter();
+    updatePickCount();
+  }
+</script>
+</body>
+</html>

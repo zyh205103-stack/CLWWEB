@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <path id="blue-top" d="M 62,120 A 58,58 0 0,1 178,120" />
+    <path id="blue-bot" d="M 57,122 A 63,63 0 0,0 183,122" />
+  </defs>
+  <rect width="240" height="240" fill="#1b2e4b" />
+  <circle cx="120" cy="120" r="84" stroke="#ffffff" stroke-opacity="0.62" stroke-width="1.35" />
+  <circle cx="120" cy="120" r="78" stroke="#ffffff" stroke-opacity="0.26" stroke-width="0.8" />
+  <text font-family="'Helvetica Neue', Helvetica, Arial, Inter, sans-serif" font-weight="500" font-size="8.6" letter-spacing="3.2" fill="#ffffff" opacity="0.88">
+    <textPath href="#blue-top" startOffset="50%" text-anchor="middle">MAISON DE TABLE</textPath>
+  </text>
+  <text font-family="'Helvetica Neue', Helvetica, Arial, Inter, sans-serif" font-weight="500" font-size="8.6" letter-spacing="3.2" fill="#ffffff" opacity="0.88">
+    <textPath href="#blue-bot" startOffset="50%" text-anchor="middle">DEPUIS 2015</textPath>
+  </text>
+  <text x="121" y="130" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, Inter, sans-serif" font-weight="700" font-size="38" letter-spacing="2.4" fill="#ffffff">CLW</text>
+  <rect x="103.5" y="142" width="11" height="3.2" fill="#5e87bd" />
+  <rect x="114.5" y="142" width="11" height="3.2" fill="#ffffff" />
+  <rect x="125.5" y="142" width="11" height="3.2" fill="#c9565c" />
+</svg>

@@ -1,0 +1,22 @@
+/* type-tight.css — display-level tracking / leading, loaded after style.css */
+h1, .hero h1, .page-hero h1 {
+  letter-spacing: -0.045em;
+  line-height: 0.9;
+  word-spacing: -0.03em;
+}
+h2, .section-title, .h2-light, .h1-light, .contact-aside .section-title {
+  letter-spacing: -0.035em;
+  line-height: 1.0;
+  word-spacing: -0.03em;
+}
+.stat-num { letter-spacing: -0.04em; }
+.brand-card h3, .brand-name, .brand-row-copy h2 { letter-spacing: -0.03em; line-height: 1.0; }
+h3 { letter-spacing: -0.02em; }
+@media (max-width: 720px) {
+  h1, .hero h1, .page-hero h1 { letter-spacing: -0.04em; }
+  h2, .section-title { letter-spacing: -0.035em; }
+}
+/* CJK needs more negative tracking to read as compact */
+h1:lang(zh), .hero h1:lang(zh), .page-hero h1:lang(zh) { letter-spacing: -0.055em; line-height: 0.92; }
+h2:lang(zh), .section-title:lang(zh), .h1-light:lang(zh), .h2-light:lang(zh) { letter-spacing: -0.045em; line-height: 1.0; }
+h3:lang(zh) { letter-spacing: -0.03em; }

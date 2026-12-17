@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <path id="wh-top" d="M 62,120 A 58,58 0 0,1 178,120" />
+    <path id="wh-bot" d="M 58,121 A 62,62 0 0,0 182,121" />
+  </defs>
+  <rect width="240" height="240" fill="#ffffff" />
+  <circle cx="120" cy="120" r="84" stroke="#181715" stroke-opacity="0.68" stroke-width="1.35" />
+  <circle cx="120" cy="120" r="78" stroke="#181715" stroke-opacity="0.26" stroke-width="0.8" />
+  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="500" font-size="8.4" letter-spacing="3.0" fill="#181715" opacity="0.90">
+    <textPath href="#wh-top" startOffset="50%" text-anchor="middle">ARTS DE LA TABLE</textPath>
+  </text>
+  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="500" font-size="6.4" letter-spacing="2.6" fill="#181715" opacity="0.86">
+    <textPath href="#wh-bot" startOffset="50%" text-anchor="middle">DEPUIS 2015</textPath>
+  </text>
+  <text x="121" y="130" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="38" letter-spacing="2.4" fill="#181715">CLW</text>
+  <rect x="103.5" y="142" width="11" height="3.2" fill="#233b5c" />
+  <rect x="114.5" y="142" width="11" height="3.2" fill="#ffffff" stroke="#181715" stroke-opacity="0.22" stroke-width="0.45" />
+  <rect x="125.5" y="142" width="11" height="3.2" fill="#9b3d35" />
+</svg>

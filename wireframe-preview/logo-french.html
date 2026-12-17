@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CLW Logo · 10 款纯正法式元素高定提案</title>
+<link rel="stylesheet" href="../style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,600;0,6..96,700;1,6..96,600&family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --stage-bg: #f7f3ec;
+    --stage-ink: #1b1916;
+    --stage-sub: #6c655b;
+    --stage-line: rgba(27, 25, 22, 0.3);
+    --fr-blue: #233b5c;
+    --fr-white: #fcfaf5;
+    --fr-red: #9b3d35;
+    --fr-gold: #a68c5b;
+  }
+  body.theme-dark {
+    --stage-bg: #1d4549;
+    --stage-ink: #f7f3ec;
+    --stage-sub: rgba(247, 243, 236, 0.72);
+    --stage-line: rgba(247, 243, 236, 0.42);
+    --fr-blue: #6e94c4;
+    --fr-white: #f7f3ec;
+    --fr-red: #d47266;
+    --fr-gold: #d2b98a;
+  }
+  body.theme-white {
+    --stage-bg: #ffffff;
+    --stage-ink: #171614;
+    --stage-sub: #6e685f;
+    --stage-line: rgba(23, 22, 20, 0.25);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #e9e3d9;
+    color: #1c1a17;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(247, 243, 236, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #d8d0c3;
+    padding: 16px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
+  .topbar h1 { margin: 0; font-size: 18px; font-weight: 500; }
+  .topbar-sub { font-size: 12px; color: #6b645a; margin-left: 10px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill {
+    border: 1px solid #c7bfb2; background: #fff; color: #1c1a17;
+    font-size: 12px; padding: 7px 13px; cursor: pointer; border-radius: 2px;
+  }
+  .pill.active { background: #1c1a17; color: #fff; border-color: #1c1a17; }
+
+  .wrap {
+    width: min(1240px, calc(100% - 48px));
+    margin: 34px auto 96px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px;
+  }
+  @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--stage-bg);
+    border: 1px solid #d8d1c5;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .2s ease, transform .2s ease;
+  }
+  .card:hover { box-shadow: 0 10px 28px rgba(27, 25, 22, 0.08); transform: translateY(-2px); }
+  .card.is-picked { outline: 2px solid #9b3d35; outline-offset: -2px; }
+  .card.hidden { display: none; }
+
+  .card-top {
+    padding: 11px 18px;
+    background: #efeae0;
+    border-bottom: 1px solid #dfd8cc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12.5px;
+    color: #3f3b35;
+  }
+  .card-no { font-weight: 600; letter-spacing: .06em; color: #1c1a17; }
+  .card-ref { opacity: .8; margin-left: 8px; }
+  .pick-btn {
+    border: 1px solid #c7bfb2; background: #fff; color: #4f4a43;
+    font-size: 11px; padding: 3px 10px; cursor: pointer; border-radius: 2px;
+  }
+  .card.is-picked .pick-btn { background: #9b3d35; color: #fff; border-color: #9b3d35; }
+
+  .stage {
+    min-height: 250px;
+    padding: 34px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--stage-ink);
+    position: relative;
+  }
+  .card-note {
+    padding: 12px 18px 14px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #6b645a;
+    background: #f3eee5;
+    border-top: 1px solid #e3dcd0;
+  }
+
+  .sub {
+    font-family: "Inter", sans-serif;
+    font-size: 9.5px;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    color: var(--stage-sub);
+    margin-top: 10px;
+    text-align: center;
+  }
+  .f-bodoni { font-family: "Bodoni Moda", "Didot", Georgia, serif; font-weight: 700; }
+  .f-playfair { font-family: "Playfair Display", Georgia, serif; font-weight: 700; }
+  .f-cinzel { font-family: "Cinzel", Georgia, serif; font-weight: 700; }
+  .f-cormorant { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 700; }
+
+  .word {
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: .16em;
+    padding-left: .16em;
+    color: var(--stage-ink);
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div>
+    <h1>CLW Logo · 10 款纯正法式元素高定提案</h1>
+    <span class="topbar-sub">融入鸢尾花、拿破仑蜜蜂、埃菲尔尖顶、奥斯曼拱门、巴黎月桂环、法式丝带徽章等纯正法兰西符号</span>
+  </div>
+  <div class="controls">
+    <button class="pill active" onclick="setTheme('cream', this)">浅米色底 #f7f3ec</button>
+    <button class="pill" onclick="setTheme('dark', this)">深青绿页脚 #1d4549</button>
+    <button class="pill" onclick="setTheme('white', this)">纯白名片底 #fff</button>
+    <button class="pill" id="filterBtn" onclick="toggleFilter()">仅看已收藏 (0)</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="grid">
+
+    <!-- F01: 法国皇室鸢尾花 Fleur-de-lis + 三色丝带 -->
+    <div class="card" data-id="F01">
+      <div class="card-top"><div><span class="card-no">F01</span><span class="card-ref">法兰西鸢尾花 Fleur-de-lis + 三色丝带</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="44" height="48" viewBox="0 0 48 52" fill="none" style="margin-bottom:8px;">
+          <!-- 精致鸢尾花 -->
+          <path d="M24 4 C27 11, 28 19, 24 29 C20 19, 21 11, 24 4 Z" fill="currentColor"/>
+          <path d="M22 28 C16 20, 9 18, 7 23 C6 26, 10 29, 14 27 C12 24, 15 22, 19 29 Z" fill="currentColor"/>
+          <path d="M26 28 C32 20, 39 18, 41 23 C42 26, 38 29, 34 27 C36 24, 33 22, 29 29 Z" fill="currentColor"/>
+          <path d="M24 34 L21 44 L24 47 L27 44 Z" fill="currentColor"/>
+          <path d="M18 34 C15 39, 12 41, 10 39 C13 38, 15 36, 17 33 Z" fill="currentColor"/>
+          <path d="M30 34 C33 39, 36 41, 38 39 C35 38, 33 36, 31 33 Z" fill="currentColor"/>
+          <!-- 束腰三色织带 -->
+          <rect x="13.5" y="29.5" width="7" height="3.2" fill="var(--fr-blue)"/>
+          <rect x="20.5" y="29.5" width="7" height="3.2" fill="var(--fr-white)" stroke="currentColor" stroke-opacity="0.2" stroke-width="0.4"/>
+          <rect x="27.5" y="29.5" width="7" height="3.2" fill="var(--fr-red)"/>
+        </svg>
+        <div class="word f-bodoni">CLW</div>
+        <div class="sub">MAISON DE TABLE · PARIS — CHENGDU</div>
+      </div>
+      <div class="card-note">法国最具代表性的皇室鸢尾花（Fleur-de-lis），把法式三色自然藏在鸢尾花的「束腰丝带」上，典雅又有明确法国辨识度。</div>
+    </div>
+
+    <!-- F02: 巴黎奥斯曼拱门 + 埃菲尔极简建筑轮廓 -->
+    <div class="card" data-id="F02">
+      <div class="card-top"><div><span class="card-no">F02</span><span class="card-ref">巴黎奥斯曼拱门 + 埃菲尔尖顶纹章</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="160" height="126" viewBox="0 0 160 128" fill="none">
+          <!-- 巴黎拱门框 -->
+          <path d="M26 116 L26 60 A54 54 0 0 1 134 60 L134 116 Z" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.5"/>
+          <path d="M32 111 L32 60 A48 48 0 0 1 128 60 L128 111 Z" stroke="currentColor" stroke-width="0.6" stroke-opacity="0.24"/>
+          <!-- 极简埃菲尔铁塔细线 -->
+          <path d="M80 18 L80 24 M77 24 L83 24 M78 24 C76 34, 72 42, 66 49 M82 24 C84 34, 88 42, 94 49 M71 39 L89 39 M73 49 A7 7 0 0 1 87 49" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+          <!-- 三色底边细线 -->
+          <rect x="52" y="55" width="18.5" height="2" fill="var(--fr-blue)"/>
+          <rect x="70.5" y="55" width="19" height="2" fill="var(--fr-white)" stroke="currentColor" stroke-opacity="0.18" stroke-width="0.3"/>
+          <rect x="89.5" y="55" width="18.5" height="2" fill="var(--fr-red)"/>
+          <!-- CLW 主字 -->
+          <text x="80" y="92" text-anchor="middle" font-family="'Bodoni Moda', Georgia, serif" font-weight="700" font-size="34" letter-spacing="5" fill="currentColor">CLW</text>
+          <text x="80" y="106" text-anchor="middle" font-family="Inter, sans-serif" font-size="6.6" letter-spacing="2.4" fill="currentColor" opacity="0.65">DEPUIS 2015 · FRANCE</text>
+        </svg>
+      </div>
+      <div class="card-note">巴黎奥斯曼拱门框住极简线条埃菲尔尖顶与 `CLW`，中间一条极细法式三色分隔线，建筑感与法国基因一眼立住。</div>
+    </div>
+
+    <!-- F03: 法国拿破仑蜜蜂徽章（致敬 Guerlain / Christofle） -->
+    <div class="card" data-id="F03">
+      <div class="card-top"><div><span class="card-no">F03</span><span class="card-ref">法兰西皇室金蜂徽章（致敬娇兰 / 昆庭）</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="48" height="40" viewBox="0 0 52 44" fill="none" style="margin-bottom:8px;">
+          <!-- 极简法式蜜蜂线条 -->
+          <ellipse cx="26" cy="24" rx="4.2" ry="8.5" fill="currentColor"/>
+          <circle cx="26" cy="13" r="2.6" fill="currentColor"/>
+          <path d="M24 10.5 Q21 6 18 6 M28 10.5 Q31 6 34 6" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+          <!-- 双翼 -->
+          <path d="M22 18 C13 12, 6 16, 10 22 C13 26, 19 24, 22 22" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <path d="M30 18 C39 12, 46 16, 42 22 C39 26, 33 24, 30 22" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <path d="M22 23 C15 24, 12 29, 16 32 C19 33, 21 30, 22 28" stroke="currentColor" stroke-width="1" fill="none"/>
+          <path d="M30 23 C37 24, 40 29, 36 32 C33 33, 31 30, 30 28" stroke="currentColor" stroke-width="1" fill="none"/>
+          <!-- 底部三色细纹 -->
+          <line x1="16" y1="39" x2="22.5" y2="39" stroke="var(--fr-blue)" stroke-width="2"/>
+          <line x1="22.5" y1="39" x2="29.5" y2="39" stroke="var(--fr-gold)" stroke-width="2"/>
+          <line x1="29.5" y1="39" x2="36" y2="39" stroke="var(--fr-red)" stroke-width="2"/>
+        </svg>
+        <div class="word f-playfair">CLW</div>
+        <div class="sub">MAISON FRANÇAISE DE TABLE · 2015</div>
+      </div>
+      <div class="card-note">蜜蜂是拿破仑与法国皇室最经典的吉祥纹章（娇兰、昆庭等百年世家核心符号），象征匠心与丰饶餐桌。</div>
+    </div>
+
+    <!-- F04: 法国月桂枝花环 + 交叉刀叉餐桌纹章 -->
+    <div class="card" data-id="F04">
+      <div class="card-top"><div><span class="card-no">F04</span><span class="card-ref">法式月桂花环 + 餐桌刀叉纹章</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="118" height="72" viewBox="0 0 120 74" fill="none" style="margin-bottom:4px;">
+          <!-- 左右月桂弧枝 -->
+          <path d="M46 62 C22 54, 18 28, 34 12" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.7" fill="none"/>
+          <path d="M74 62 C98 54, 102 28, 86 12" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.7" fill="none"/>
+          <!-- 叶片点缀 -->
+          <g fill="currentColor" opacity="0.65">
+            <ellipse cx="26" cy="46" rx="4" ry="1.8" transform="rotate(-35 26 46)"/>
+            <ellipse cx="22" cy="34" rx="4" ry="1.8" transform="rotate(-10 22 34)"/>
+            <ellipse cx="26" cy="22" rx="4" ry="1.8" transform="rotate(20 26 22)"/>
+            <ellipse cx="94" cy="46" rx="4" ry="1.8" transform="rotate(35 94 46)"/>
+            <ellipse cx="98" cy="34" rx="4" ry="1.8" transform="rotate(10 98 34)"/>
+            <ellipse cx="94" cy="22" rx="4" ry="1.8" transform="rotate(-20 94 22)"/>
+          </g>
+          <!-- 中央交叉法式刀叉 -->
+          <line x1="46" y1="50" x2="74" y2="20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="74" y1="50" x2="46" y2="20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M43 17 L46 21 M46 15 L48 19 M49 17 L48 21" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+          <path d="M72 18 C75 16, 77 18, 75 21" stroke="currentColor" stroke-width="1.2" fill="currentColor"/>
+          <!-- 底部三色蝴蝶结丝带 -->
+          <rect x="49" y="61" width="7.3" height="3.2" fill="var(--fr-blue)"/>
+          <rect x="56.3" y="61" width="7.4" height="3.2" fill="var(--fr-white)" stroke="currentColor" stroke-opacity="0.2" stroke-width="0.4"/>
+          <rect x="63.7" y="61" width="7.3" height="3.2" fill="var(--fr-red)"/>
+        </svg>
+        <div class="word f-bodoni" style="font-size:44px;">CLW</div>
+        <div class="sub">ART DE LA TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">法国餐桌艺术（Art de la Table）专属纹章：交叉刀叉 + 月桂花环 + 底部三色系带，故事感极强。</div>
+    </div>
+
+    <!-- F05: 巴黎圆章蜡封邮戳（PARIS · FRANCE 环形标） -->
+    <div class="card" data-id="F05">
+      <div class="card-top"><div><span class="card-no">F05</span><span class="card-ref">巴黎百年圆形火漆印章（可印瓷器底款）</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="154" height="154" viewBox="0 0 160 160" fill="none">
+          <defs>
+            <path id="topArc" d="M 28,80 A 52,52 0 1,1 132,80"/>
+            <path id="botArc" d="M 132,80 A 52,52 0 1,1 28,80"/>
+          </defs>
+          <circle cx="80" cy="80" r="74" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/>
+          <circle cx="80" cy="80" r="68" stroke="currentColor" stroke-opacity="0.2" stroke-width="0.7"/>
+          <text font-family="Inter, sans-serif" font-size="8.2" letter-spacing="3.5" fill="currentColor" opacity="0.72">
+            <textPath href="#topArc" startOffset="50%" text-anchor="middle">MAISON DE TABLE · FRANCE</textPath>
+          </text>
+          <text font-family="Inter, sans-serif" font-size="8" letter-spacing="3.5" fill="currentColor" opacity="0.72">
+            <textPath href="#botArc" startOffset="50%" text-anchor="middle">DEPUIS 2015 · CHENGDU</textPath>
+          </text>
+          <!-- 中央 CLW + 上下三色小标 -->
+          <text x="80" y="90" text-anchor="middle" font-family="'Bodoni Moda', Georgia, serif" font-weight="700" font-size="38" letter-spacing="5" fill="currentColor">CLW</text>
+          <rect x="64" y="100" width="10.6" height="2.6" fill="var(--fr-blue)"/>
+          <rect x="74.6" y="100" width="10.8" height="2.6" fill="var(--fr-white)" stroke="currentColor" stroke-opacity="0.2" stroke-width="0.35"/>
+          <rect x="85.4" y="100" width="10.6" height="2.6" fill="var(--fr-red)"/>
+        </svg>
+      </div>
+      <div class="card-note">法国百年老店经典的圆形火漆/瓷窑印章，环绕 `MAISON DE TABLE · FRANCE`，直接可用作包装贴纸、礼盒火漆与官网主标。</div>
+    </div>
+
+    <!-- F06: 巴黎三色帽章 Cocarde + 优雅斜体 CLW -->
+    <div class="card" data-id="F06">
+      <div class="card-top"><div><span class="card-no">F06</span><span class="card-ref">法式三色圆徽章 Cocarde（复古同心圆）</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="34" height="34" viewBox="0 0 36 36" fill="none" style="margin-bottom:10px;">
+          <circle cx="18" cy="18" r="15" fill="var(--fr-red)" opacity="0.88"/>
+          <circle cx="18" cy="18" r="10.2" fill="var(--fr-white)"/>
+          <circle cx="18" cy="18" r="5.5" fill="var(--fr-blue)"/>
+        </svg>
+        <div class="word f-playfair" style="font-style:italic; font-size:50px;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">法国最具历史底蕴的「三色同心圆徽章 Cocarde」（法式优雅与工匠荣誉象征），比横条国旗艺术十倍，配粗斜体 `CLW` 极具法式浪漫。</div>
+    </div>
+
+    <!-- F07: 巴黎香榭丽舍丝带飘逸字标 -->
+    <div class="card" data-id="F07">
+      <div class="card-top"><div><span class="card-no">F07</span><span class="card-ref">法式飘逸三色缎带 + 粗衬线 CLW</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-cormorant" style="font-size:56px; letter-spacing:.2em;">CLW</div>
+        <svg width="168" height="18" viewBox="0 0 180 20" fill="none" style="margin:6px 0 4px;">
+          <path d="M12 10 Q 38 4, 64 10" stroke="var(--fr-blue)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+          <path d="M64 10 Q 90 16, 116 10" stroke="var(--fr-gold)" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.75"/>
+          <path d="M116 10 Q 142 4, 168 10" stroke="var(--fr-red)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div class="sub" style="margin-top:4px;">L'ART DE LA TABLE À LA FRANÇAISE</div>
+      </div>
+      <div class="card-note">把三色国旗化作一条柔美流动的法式缎带波浪（蓝 / 暖香槟金 / 波尔多红），打破生硬直线，灵动又优雅。</div>
+    </div>
+
+    <!-- F08: 法式酒杯与麦穗餐桌徽记 -->
+    <div class="card" data-id="F08">
+      <div class="card-top"><div><span class="card-no">F08</span><span class="card-ref">法式水晶高脚杯 + 鸢尾微星</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="44" height="54" viewBox="0 0 44 56" fill="none" style="margin-bottom:6px;">
+          <!-- 极简高脚杯 -->
+          <path d="M13 10 L31 10 L29.5 23 C28.8 29, 25.8 32, 22 32 C18.2 32, 15.2 29, 14.5 23 Z" stroke="currentColor" stroke-width="1.3"/>
+          <line x1="22" y1="32" x2="22" y2="48" stroke="currentColor" stroke-width="1.3"/>
+          <line x1="15" y1="48" x2="29" y2="48" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          <!-- 杯中微红波尔多酒液 -->
+          <path d="M15.6 21 L28.4 21 C27.8 27, 25.2 30, 22 30 C18.8 30, 16.2 27, 15.6 21 Z" fill="var(--fr-red)" opacity="0.75"/>
+          <!-- 杯上方蓝色巴黎微星 -->
+          <circle cx="22" cy="4" r="1.6" fill="var(--fr-blue)"/>
+        </svg>
+        <div class="word f-bodoni" style="font-size:44px;">CLW</div>
+        <div class="sub">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">极简法式波尔多高脚杯图形标（红酒微红 + 顶部蓝星 + 米白杯身暗藏三色），一眼就懂「法式餐桌生活方式」。</div>
+    </div>
+
+    <!-- F09: 法兰西盾徽 Shield + CLW 交织体 -->
+    <div class="card" data-id="F09">
+      <div class="card-top"><div><span class="card-no">F09</span><span class="card-ref">法式盾形家族徽章（Heritage Crest）</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <svg width="86" height="96" viewBox="0 0 92 104" fill="none" style="margin-bottom:6px;">
+          <path d="M12 14 L80 14 L80 54 C80 76, 62 90, 46 96 C30 90, 12 76, 12 54 Z" stroke="currentColor" stroke-width="1.4" fill="none"/>
+          <path d="M17 19 L75 19 L75 53 C75 72, 60 84, 46 90 C32 84, 17 72, 17 53 Z" stroke="currentColor" stroke-width="0.6" stroke-opacity="0.3" fill="none"/>
+          <!-- 顶部三色旗头 -->
+          <rect x="17" y="19" width="19.3" height="6" fill="var(--fr-blue)"/>
+          <rect x="36.3" y="19" width="19.4" height="6" fill="var(--fr-white)"/>
+          <rect x="55.7" y="19" width="19.3" height="6" fill="var(--fr-red)"/>
+          <text x="46" y="61" text-anchor="middle" font-family="'Cinzel', Georgia, serif" font-weight="700" font-size="22" letter-spacing="2" fill="currentColor">CLW</text>
+          <text x="46" y="76" text-anchor="middle" font-family="Inter, sans-serif" font-size="6.8" letter-spacing="2" fill="currentColor" opacity="0.65">2015</text>
+        </svg>
+        <div class="sub" style="margin-top:4px;">MAISON DE TABLE · PARIS — CHENGDU</div>
+      </div>
+      <div class="card-note">欧洲世家盾徽造型，把低饱和三色置于盾徽顶冠，稳重、尊贵、极具欧洲百年家族品牌代理商的信任感。</div>
+    </div>
+
+    <!-- F10: 巴黎塞纳河石桥三拱 + 增粗主标 -->
+    <div class="card" data-id="F10">
+      <div class="card-top"><div><span class="card-no">F10</span><span class="card-ref">「中法之桥」巴黎塞纳河三拱桥</span></div><button class="pick-btn" onclick="togglePick(this)">收藏</button></div>
+      <div class="stage">
+        <div class="word f-bodoni" style="font-size:50px;">CLW</div>
+        <svg width="132" height="24" viewBox="0 0 140 26" fill="none" style="margin:8px 0 4px;">
+          <!-- 桥面三色细线 -->
+          <line x1="8" y1="5" x2="52" y2="5" stroke="var(--fr-blue)" stroke-width="1.8"/>
+          <line x1="52" y1="5" x2="88" y2="5" stroke="var(--fr-gold)" stroke-width="1.5" opacity="0.6"/>
+          <line x1="88" y1="5" x2="132" y2="5" stroke="var(--fr-red)" stroke-width="1.8"/>
+          <!-- 塞纳河三连拱 -->
+          <path d="M12 20 A18 14 0 0 1 48 20 M52 20 A18 14 0 0 1 88 20 M92 20 A18 14 0 0 1 128 20" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.6" fill="none"/>
+        </svg>
+        <div class="sub" style="margin-top:4px;">MAISON DE TABLE · DEPUIS 2015</div>
+      </div>
+      <div class="card-note">直接呼应 CLW 官网文案「在制作者与使用者之间建立一座桥」：巴黎塞纳河经典三拱桥 + 桥面三色丝线，寓意与颜值双绝。</div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  let filterOnlyPicked = false;
+  function setTheme(name, btn) {
+    document.body.classList.remove('theme-dark', 'theme-white');
+    if (name === 'dark') document.body.classList.add('theme-dark');
+    if (name === 'white') document.body.classList.add('theme-white');
+    document.querySelectorAll('.controls .pill:not(#filterBtn)').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+  function updatePickCount() {
+    const count = document.querySelectorAll('.card.is-picked').length;
+    document.getElementById('filterBtn').textContent = (filterOnlyPicked ? '显示全部 10 款' : '仅看已收藏') + ` (${count})`;
+  }
+  function togglePick(btn) {
+    const card = btn.closest('.card');
+    card.classList.toggle('is-picked');
+    btn.textContent = card.classList.contains('is-picked') ? '已收藏 ★' : '收藏';
+    updatePickCount();
+    if (filterOnlyPicked) applyFilter();
+  }
+  function applyFilter() {
+    document.querySelectorAll('.card').forEach(c => {
+      if (filterOnlyPicked && !c.classList.contains('is-picked')) c.classList.add('hidden');
+      else c.classList.remove('hidden');
+    });
+  }
+  function toggleFilter() {
+    filterOnlyPicked = !filterOnlyPicked;
+    document.getElementById('filterBtn').classList.toggle('active', filterOnlyPicked);
+    applyFilter();
+    updatePickCount();
+  }
+</script>
+</body>
+</html>

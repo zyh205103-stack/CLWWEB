@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CLW Logo · 巴黎高定级实际落地方案（M~R）</title>
+<link rel="stylesheet" href="../style.css" />
+<link rel="stylesheet" href="../type-tight.css" />
+<style>
+  body {
+    background: #eae4da;
+    padding: 40px 0 88px;
+  }
+  .wrap {
+    width: min(1080px, calc(100% - 48px));
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  .page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    border-bottom: 1px solid #d5cec2;
+    padding-bottom: 16px;
+  }
+  .page-head h1 {
+    font-size: 26px;
+    margin: 0;
+    font-weight: 400;
+  }
+  .page-head p {
+    margin: 0;
+    font-size: 13px;
+    opacity: .68;
+  }
+
+  .card {
+    background: #f7f3ec;
+    border: 1px solid #ddd6ca;
+    overflow: hidden;
+  }
+  .card-meta {
+    background: #efeae0;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid #e0d9cd;
+    font-size: 13px;
+  }
+  .card-meta strong {
+    font-weight: 500;
+    font-size: 15px;
+  }
+  .card-meta span {
+    opacity: .74;
+  }
+
+  .mock-header {
+    background: #f7f3ec;
+    padding: 40px 24px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    position: relative;
+  }
+  .mock-nav {
+    display: flex;
+    gap: 30px;
+    font-size: 12px;
+    letter-spacing: .12em;
+    opacity: .68;
+  }
+
+  .w-serif {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-size: 46px;
+    letter-spacing: .18em;
+    line-height: 1;
+    color: #1c1a17;
+    padding-left: .18em;
+  }
+  .sub-cap {
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    color: #6d665c;
+    margin-top: 10px;
+  }
+
+  /* M: 巴黎百年工坊交织纹章 */
+  .opt-m {
+    display: flex; flex-direction: column; align-items: center;
+  }
+
+  /* N: 法国皇家瓷窑椭圆底款 */
+  .opt-n {
+    display: flex; flex-direction: column; align-items: center;
+  }
+
+  /* O: 极简餐具抽象三竖线 */
+  .opt-o {
+    display: flex; flex-direction: column; align-items: center;
+  }
+
+  /* P: 右上角珠宝级法式印记 Poinçon（替代 ™ 位置） */
+  .opt-p {
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .opt-p-word {
+    position: relative;
+    display: inline-block;
+  }
+  .poincon {
+    position: absolute;
+    top: 4px;
+    right: -20px;
+    display: inline-flex;
+    width: 15px;
+    height: 5px;
+    border-radius: 0.5px;
+    overflow: hidden;
+    box-shadow: 0 0 0 0.5px rgba(28, 26, 23, .16);
+  }
+  .poincon i { flex: 1; display: block; font-style: normal; }
+  .poincon .b { background: #223857; }
+  .poincon .m { background: #fcfaf6; }
+  .poincon .r { background: #9c3d34; }
+
+  /* Q: 现代巴黎画廊横排刊头 + 竖向极细三色丝线 */
+  .opt-q {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .opt-q .v-thread {
+    display: flex;
+    flex-direction: column;
+    width: 2px;
+    height: 36px;
+    border-radius: 1px;
+    overflow: hidden;
+  }
+  .opt-q .v-thread i { flex: 1; display: block; font-style: normal; }
+  .opt-q .v-thread .b { background: #223857; }
+  .opt-q .v-thread .m { background: #d8d0c3; }
+  .opt-q .v-thread .r { background: #9c3d34; }
+  .opt-q .q-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: #5e5850;
+  }
+  .opt-q .q-meta b {
+    font-weight: 500;
+    color: #1c1a17;
+    letter-spacing: .24em;
+  }
+
+  /* R: 全站顶部 2px 法式丝边 + 纯净高定无装饰 Logo（真实顶奢官网做法） */
+  .opt-r-topbar {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2.5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .opt-r-topbar .b { background: #243b5a; }
+  .opt-r-topbar .m { background: #f7f3ec; }
+  .opt-r-topbar .r { background: #9c3e35; }
+  .opt-r {
+    display: flex; flex-direction: column; align-items: center;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>CLW Logo · 6 套巴黎高定级真实落地方案（M ~ R）</h1>
+      <p>克制、去「贴国旗」感，参考法国瓷器窑口 / 珠宝印记 / 巴黎画廊刊头真实做法</p>
+    </div>
+
+    <!-- 方案 P（最像真实奢侈品） -->
+    <div class="card">
+      <div class="card-meta">
+        <strong>方案 P · 珠宝级右上角法式印记 Poinçon（强烈推荐 · 最像顶奢）</strong>
+        <span>CLW 保持 100% 纯净黑衬线，仅在 W 右上角（™ 位置）点一枚 15×5px 微缩珐琅三色印记</span>
+      </div>
+      <div class="mock-header">
+        <div class="opt-p">
+          <div class="opt-p-word">
+            <span class="w-serif">CLW</span>
+            <span class="poincon" aria-hidden="true"><i class="b"></i><i class="m"></i><i class="r"></i></span>
+          </div>
+          <span class="sub-cap">MAISON DE TABLE · DEPUIS 2015</span>
+        </div>
+        <div class="mock-nav"><span>关于 ABOUT</span><span>品牌 BRANDS</span><span>服务 SERVICES</span><span>展厅 SHOWROOM</span><span>联系 CONTACT</span></div>
+      </div>
+    </div>
+
+    <!-- 方案 Q（巴黎现代画廊刊头） -->
+    <div class="card">
+      <div class="card-meta">
+        <strong>方案 Q · 巴黎画廊横排刊头 + 竖向极细三色丝线（强烈推荐 · 现代建筑感）</strong>
+        <span>左 CLW、右双行法文副标，中间以一根 2px 极细三色竖线分隔，利落高级</span>
+      </div>
+      <div class="mock-header">
+        <div class="opt-q">
+          <span class="w-serif" style="padding-left:0;">CLW</span>
+          <span class="v-thread" aria-hidden="true"><i class="b"></i><i class="m"></i><i class="r"></i></span>
+          <span class="q-meta">
+            <b>MAISON DE TABLE</b>
+            <span>DEPUIS 2015 · CHENGDU</span>
+          </span>
+        </div>
+        <div class="mock-nav"><span>关于 ABOUT</span><span>品牌 BRANDS</span><span>服务 SERVICES</span><span>展厅 SHOWROOM</span><span>联系 CONTACT</span></div>
+      </div>
+    </div>
+
+    <!-- 方案 R（整站顶边法式丝线） -->
+    <div class="card">
+      <div class="card-meta">
+        <strong>方案 R · 网页顶边 2.5px 法式丝线 + 纯净原版 Logo（真实法国高端官网经典手法）</strong>
+        <span>Logo 本身零干扰保持最高级纯净度，把低饱和法式三色做成页面最顶端的 2.5px 细边</span>
+      </div>
+      <div class="mock-header">
+        <div class="opt-r-topbar" aria-hidden="true"><i class="b"></i><i class="m"></i><i class="r"></i></div>
+        <div class="opt-r">
+          <span class="w-serif">CLW</span>
+          <span class="sub-cap">MAISON DE TABLE · DEPUIS 2015</span>
+        </div>
+        <div class="mock-nav"><span>关于 ABOUT</span><span>品牌 BRANDS</span><span>服务 SERVICES</span><span>展厅 SHOWROOM</span><span>联系 CONTACT</span></div>
+      </div>
+    </div>
+
+    <!-- 方案 N（法国皇家瓷窑椭圆底款） -->
+    <div class="card">
+      <div class="card-meta">
+        <strong>方案 N · 法国瓷窑椭圆底款 Backstamp（古典工艺感）</strong>
+        <span>灵感来自 Pillivuyt / Sèvres 法国瓷器窑口底标：极细双椭圆框 + 顶部 3 枚微缩珐琅竖刻</span>
+      </div>
+      <div class="mock-header">
+        <div class="opt-n">
+          <svg width="210" height="84" viewBox="0 0 210 84" fill="none" aria-label="CLW">
+            <ellipse cx="105" cy="44" rx="96" ry="34" stroke="#1c1a17" stroke-opacity="0.28" stroke-width="0.9"/>
+            <ellipse cx="105" cy="44" rx="91" ry="29.5" stroke="#1c1a17" stroke-opacity="0.14" stroke-width="0.7"/>
+            <!-- 顶部窑口三色微印 -->
+            <rect x="93" y="6" width="24" height="8" fill="#f7f3ec"/>
+            <rect x="96" y="7.5" width="5.5" height="5" fill="#223857"/>
+            <rect x="102.2" y="7.5" width="5.5" height="5" fill="#fcfaf6" stroke="#1c1a17" stroke-opacity="0.2" stroke-width="0.4"/>
+            <rect x="108.5" y="7.5" width="5.5" height="5" fill="#9c3d34"/>
+            <text x="105" y="51" text-anchor="middle" font-family="'Instrument Serif', Georgia, serif" font-size="34" letter-spacing="7" fill="#1c1a17">CLW</text>
+            <text x="105" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.2" letter-spacing="2.6" fill="#6d665c">MAISON DE TABLE · 2015</text>
+          </svg>
+        </div>
+        <div class="mock-nav"><span>关于 ABOUT</span><span>品牌 BRANDS</span><span>服务 SERVICES</span><span>展厅 SHOWROOM</span><span>联系 CONTACT</span></div>
+      </div>
+    </div>
+
+    <!-- 方案 O（抽象餐具三竖线） -->
+    <div class="card">
+      <div class="card-meta">
+        <strong>方案 O · 「法式餐具」抽象三竖线徽记（隐喻三色 · 极简设计感）</strong>
+        <span>将刀/叉/匙抽象为三根纤细竖线，分别赋予巴黎蓝 / 暖象牙金 / 波尔多红，远看是餐具，细看是三色</span>
+      </div>
+      <div class="mock-header">
+        <div class="opt-o">
+          <svg width="42" height="22" viewBox="0 0 42 22" fill="none" style="margin-bottom:8px;" aria-hidden="true">
+            <line x1="12" y1="3" x2="12" y2="19" stroke="#223857" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="21" y1="1" x2="21" y2="21" stroke="#b9ae9c" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="30" y1="3" x2="30" y2="19" stroke="#9c3d34" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span class="w-serif">CLW</span>
+          <span class="sub-cap">MAISON DE TABLE · DEPUIS 2015</span>
+        </div>
+        <div class="mock-nav"><span>关于 ABOUT</span><span>品牌 BRANDS</span><span>服务 SERVICES</span><span>展厅 SHOWROOM</span><span>联系 CONTACT</span></div>
+      </div>
+    </div>
+
+    <!-- 方案 M（交织单线纹章） -->
+    <div class="card">
+      <div class="card-meta">
+        <strong>方案 M · 巴黎工坊菱形纹章 + 极细三色横纹（传承感）</strong>
+        <span>极细 0.9px 菱形纹章置于 CLW 上方，内置法式三色微带，类似法国银器/家居老牌</span>
+      </div>
+      <div class="mock-header">
+        <div class="opt-m">
+          <svg width="36" height="24" viewBox="0 0 36 24" fill="none" style="margin-bottom:8px;" aria-hidden="true">
+            <polygon points="18,1.5 34,12 18,22.5 2,12" stroke="#1c1a17" stroke-opacity="0.38" stroke-width="0.9" fill="#faf7f1"/>
+            <rect x="10.5" y="10.8" width="5" height="2.4" fill="#223857"/>
+            <rect x="15.5" y="10.8" width="5" height="2.4" fill="#ffffff" stroke="#1c1a17" stroke-opacity="0.18" stroke-width="0.35"/>
+            <rect x="20.5" y="10.8" width="5" height="2.4" fill="#9c3d34"/>
+          </svg>
+          <span class="w-serif">CLW</span>
+          <span class="sub-cap">MAISON DE TABLE · DEPUIS 2015</span>
+        </div>
+        <div class="mock-nav"><span>关于 ABOUT</span><span>品牌 BRANDS</span><span>服务 SERVICES</span><span>展厅 SHOWROOM</span><span>联系 CONTACT</span></div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
