@@ -107,15 +107,3 @@
 | **展会精选图（用户初筛）** | `C:\Users\zyh\Desktop\exhibition zhu\` | 22 张，注意避开第 2 节黑名单 |
 | **展会原图全库** | `Z:\Home\1HOME-品牌图片分类\展会照片--汇总\sabre展会照片\` | 进博会、成都 SKP、广州展、杭州展等原图 |
 | **小红书已清洗素材** | `Z:\Home\官网搭建\CLW网站搭建材料\clw rednote\sabre\` | 已去关注按钮/状态栏/角标，可直接用于 Social 模块 |
-
----
-
-## 6. Git 存档与 Netlify 自动部署规范
-
-- **部署方式**：项目已接入 **GitHub + Netlify 自动部署**，无需再打包 `.zip`。
-- **Git 可执行路径**：`C:\配置文件\Git\cmd\git.exe`
-- **分支与远程**：`main` / `origin`
-- **指令约定**：
-  - 用户说 **「存档」**：使用上述 `git.exe` 执行 `add` + `commit`（仅本地提交）。
-  - 用户说 **「更新线上预览」**：使用上述 `git.exe` 执行 `add` + `commit` + `push origin main`（触发 Netlify 线上自动更新）。
-
