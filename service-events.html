@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Events & Exhibition 展览与品牌活动 — CLW</title>
-<meta name="description" content="CLW 展览与品牌活动纪实，收录上海进博会 Sabre Paris 展位及成都、广州法式生活艺术展现场。" />
+<meta name="description" content="Sabre Paris 系列展陈与 CLW 展览活动记录。" />
 <meta property="og:title" content="展览与活动 · 服务 — CLW" />
-<meta property="og:description" content="CLW 展览与品牌活动纪实，收录上海进博会 Sabre Paris 展位及成都、广州法式生活艺术展现场。" />
+<meta property="og:description" content="Sabre Paris 系列展陈与 CLW 展览活动记录。" />
 <meta property="og:image" content="img/services/events/sabre-steel-wide.jpg" />
 <link rel="stylesheet" href="style.css" />
 <link rel="stylesheet" href="type-tight.css" />
@@ -405,25 +405,18 @@
 #main .ev :is(h1,h2){font:400 clamp(26px,2.4vw,42px)/1.35 "Songti SC",SimSun,serif;letter-spacing:.045em;color:inherit}
 .ev small{font:normal 16px/1.45 Georgia,serif;letter-spacing:.01em;display:block;color:#713143}
 .ev h1 small{font:normal clamp(36px,6.7vw,112px)/1 "Times New Roman",serif;letter-spacing:-.05em;margin-bottom:14px}
-.ev .lead{display:grid;grid-template-columns:1fr 2fr;gap:5%;align-items:center;margin:4vw 0 6vw;border-top:1px solid #cabfb4;padding-top:3vw}
-.ev .lead h2 small{font-style:italic;font-size:clamp(20px,2vw,31px);margin:10px 0 22px}
-.ev .lead p{margin-top:22px;max-width:22em}
-.ev .label{font:14px Georgia,serif;letter-spacing:.12em;color:#713143;margin-bottom:24px}
-.ev .records{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2vw}
-.ev .records>div:first-child{grid-column:span 2}
-.ev .records h2{border-top:1px solid #cabfb4;padding:22px 0 30px}
-.ev .records h2 small{margin-top:5px}
-.ev .pair{display:grid;grid-template-columns:1fr 1fr;gap:2vw}
-#main .ev .records img{aspect-ratio:1;background:#edeae5}
-.ev figcaption{padding-top:16px;font-size:17px}
-.ev figcaption small{font-size:14px;margin-top:4px}
-@media(max-width:800px){
-.ev .lead,.ev .records,.ev .pair{grid-template-columns:1fr;gap:28px}
-.ev .lead{margin:32px 0 56px;padding-top:24px}
-.ev .records>div:first-child{grid-column:auto}
-.ev .lead p{max-width:none}
-.ev .records{gap:48px}
-.ev .label{margin-bottom:12px}
+.ev .group{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.2vw,20px);margin-top:clamp(36px,5vw,78px)}
+.ev .group.trio{grid-template-columns:repeat(3,1fr);margin-top:clamp(8px,1.2vw,20px)}
+.ev .events-list{display:grid;grid-template-columns:1fr 1.6fr;gap:5%;border-top:1px solid #cabfb4;margin-top:clamp(50px,7vw,110px);padding-top:36px}
+.ev .events-list small{margin-top:6px}
+.ev .events-list article{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0;border-bottom:1px solid #dcd5cd}
+.ev .events-list article:first-child{padding-top:0}
+.ev .events-list span{white-space:nowrap}
+@media(max-width:760px){
+.ev .group,.ev .group.trio,.ev .events-list{grid-template-columns:1fr;gap:16px}
+.ev .group.trio{margin-top:16px}
+.ev .events-list article{display:block}
+.ev .events-list span{display:block;margin-top:6px}
 }
 </style>
 
@@ -466,22 +459,20 @@
 </div>
 <figcaption>Sabre Paris · 系列展陈<small lang="en">Collection Display</small></figcaption>
 </figure>
-<section class="lead">
-<div><div class="label">ADV &nbsp; / &nbsp; CHENGDU 2025</div>
-<h2>法式生活艺术展<small lang="fr">Art de Vivre à la française</small></h2>
-<p>成都 SKP · 2025</p>
-<p>Sabre Paris 彩柄餐具与法国餐厨织物同台展出。</p></div>
-<figure><img src="img/services/events/clw-skp-front.jpg" alt="2025 成都 SKP 法式生活艺术展，Sabre Paris 餐具与织物展台正面" loading="lazy"></figure>
-</section>
-<div class="records">
-<div><h2>中国国际进口博览会<small>China International Import Expo</small></h2>
-<div class="pair">
-<figure><img src="img/services/events/clw-ciie22.jpg" alt="2022 上海进博会 Sabre Paris 展位正面" loading="lazy"><figcaption>上海 · 2022<small>Sabre Paris</small></figcaption></figure>
-<figure><img src="img/services/events/clw-ciie23.jpg" alt="2023 上海进博会 Sabre Paris 展位与彩柄餐具陈列" loading="lazy"><figcaption>上海 · 2023<small>Sabre Paris</small></figcaption></figure>
-</div></div>
-<div><h2>法式生活艺术展<small lang="fr">Art de Vivre à la française</small></h2>
-<figure><img src="img/services/events/clw-adv-gz.jpg" alt="广州晓庐法式生活艺术展长桌全景" loading="lazy"><figcaption>广州 · 晓庐<small>ADV · Guangzhou</small></figcaption></figure>
-</div></div>
+<div class="group">
+<img src="img/services/events/sabre-06470.jpg" loading="lazy" alt="白色托盘中的浅色与木纹柄餐具">
+<img src="img/services/events/sabre-06474.jpg" loading="lazy" alt="白色与橙色托盘中并列的拼色餐具">
+</div>
+<div class="group trio">
+<img src="img/services/events/sabre-06386.jpg" loading="lazy" alt="不锈钢展墙上的蓝色与红色柄餐具">
+<img src="img/services/events/sabre-06465.jpg" loading="lazy" alt="蓝色展台上两组不锈钢餐具筒">
+<img src="img/services/events/sabre-06485.jpg" loading="lazy" alt="不锈钢收纳格中的彩色波点手柄">
+</div>
+<section class="events-list"><h2>展览与活动记录<small>Selected Events</small></h2><div>
+<article><p>法式生活艺术展<small lang="fr">Art de Vivre à la française</small></p><span>成都 SKP · 2025</span></article>
+<article><p>中国国际进口博览会<small>China International Import Expo</small></p><span>上海 · 2022 / 2023</span></article>
+<article><p>法式生活艺术展<small lang="fr">Art de Vivre à la française</small></p><span>广州 · 晓庐</span></article>
+</div></section>
 </div></div>
 <nav class="brand-nav">
   <a class="brand-nav-item" href="services.html"><span>返回全部 / All Services</span><strong>← 全部服务</strong></a>
