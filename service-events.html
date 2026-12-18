@@ -7,7 +7,7 @@
 <meta name="description" content="CLW 展览与品牌活动纪实，收录上海进博会 Sabre Paris 展位及成都、广州法式生活艺术展现场。" />
 <meta property="og:title" content="展览与活动 · 服务 — CLW" />
 <meta property="og:description" content="CLW 展览与品牌活动纪实，收录上海进博会 Sabre Paris 展位及成都、广州法式生活艺术展现场。" />
-<meta property="og:image" content="img/services/events/clw-skp-front.jpg" />
+<meta property="og:image" content="img/services/events/sabre-steel-wide.jpg" />
 <link rel="stylesheet" href="style.css" />
 <link rel="stylesheet" href="type-tight.css" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -395,6 +395,12 @@
 .ev *{box-sizing:border-box;min-width:0}
 .ev :is(figure,h1,h2,p){margin:0;padding:0}
 #main .ev img{display:block;width:100%;height:auto;object-fit:contain}
+.ev .steel{margin:clamp(24px,3vw,48px) 0 0}
+.ev .steel-pair{display:grid;grid-template-columns:9fr 4fr;gap:clamp(8px,1.2vw,20px);align-items:center}
+.ev .steel-pair img{min-width:0}
+.ev .steel figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:14px}
+.ev .steel figcaption small{margin:0}
+@media(max-width:650px){.ev .steel-pair{grid-template-columns:1fr}.ev .steel-pair img:last-child{max-width:68%;justify-self:center}}
 .ev .archive{width:min(90%,1440px);margin:auto}
 #main .ev :is(h1,h2){font:400 clamp(26px,2.4vw,42px)/1.35 "Songti SC",SimSun,serif;letter-spacing:.045em;color:inherit}
 .ev small{font:normal 16px/1.45 Georgia,serif;letter-spacing:.01em;display:block;color:#713143}
@@ -453,12 +459,19 @@
 <main id="main">
 <div class="ev"><div class="archive">
 <h1><small lang="en">Events &amp; Exhibition</small>展览与品牌活动</h1>
+<figure class="steel">
+<div class="steel-pair">
+<img src="img/services/events/sabre-steel-wide.jpg" alt="Sabre Paris 彩柄餐具与不锈钢展墙全景" width="2160" height="1440" fetchpriority="high">
+<img src="img/services/events/sabre-steel-detail.jpg" alt="不锈钢展板上的九组成套刀叉匙" width="1080" height="1620">
+</div>
+<figcaption>Sabre Paris · 系列展陈<small lang="en">Collection Display</small></figcaption>
+</figure>
 <section class="lead">
 <div><div class="label">ADV &nbsp; / &nbsp; CHENGDU 2025</div>
 <h2>法式生活艺术展<small lang="fr">Art de Vivre à la française</small></h2>
 <p>成都 SKP · 2025</p>
 <p>Sabre Paris 彩柄餐具与法国餐厨织物同台展出。</p></div>
-<figure><img src="img/services/events/clw-skp-front.jpg" alt="2025 成都 SKP 法式生活艺术展，Sabre Paris 餐具与织物展台正面" fetchpriority="high"></figure>
+<figure><img src="img/services/events/clw-skp-front.jpg" alt="2025 成都 SKP 法式生活艺术展，Sabre Paris 餐具与织物展台正面" loading="lazy"></figure>
 </section>
 <div class="records">
 <div><h2>中国国际进口博览会<small>China International Import Expo</small></h2>
