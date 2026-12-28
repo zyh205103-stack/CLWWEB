@@ -370,7 +370,7 @@
   .site-header .nav {
     margin-top: 14px !important;
     display: grid !important;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
     width: min(720px, 100%) !important;
     gap: 12px !important;
     justify-items: center !important;
@@ -389,7 +389,12 @@
   }
 </style>
 
-<style>.team-grid .team-photo{position:relative;overflow:hidden;background:#f6f4ee}.team-grid .team-photo img{position:absolute;max-width:none;width:473.37%;height:auto;left:var(--x);top:var(--y)}.team-grid .team-photo img.max-portrait{width:139%;left:-14%;top:-3%;filter:brightness(1.016)}</style><style>#main .team-grid--page{column-gap:2%;row-gap:clamp(18px,2vw,32px)}#main .team-card figcaption{display:block;text-align:left;padding-top:7px;font:500 clamp(12px,1.12vw,18px)/1.35 Arial,sans-serif;color:#192d46}@media(max-width:680px){#main .team-grid--page{column-gap:12px}}</style><style>.copy-title{display:block;font-size:clamp(24px,5vw,68px);line-height:1.26;letter-spacing:0;white-space:nowrap}.h1-light .copy-title{font-size:clamp(24px,3.6vw,48px)}.stat .stat-num{display:block;font-size:clamp(22px,2.6vw,40px);line-height:1.25}.stat-desc,.hero-lede,.split-text,.about-copy,.contact-side,.page-hero-note{line-height:1.8;text-wrap:pretty;word-break:auto-phrase}@media(max-width:600px){.copy-title{font-size:min(8vw,36px)}}</style></head>
+<style>.team-grid .team-photo{position:relative;overflow:hidden;background:#f6f4ee}.team-grid .team-photo img{position:absolute;max-width:none;width:100%;height:auto}.team-grid .team-photo img.max-portrait{width:139%;left:-14%;top:-3%;filter:brightness(1.016)}</style><style>#main .team-grid--page{column-gap:2%;row-gap:clamp(18px,2vw,32px)}#main .team-card{display:flex;flex-direction:column}
+#main .team-card .team-photo{flex:none;width:100%}
+#main .team-card figcaption{display:block;flex:1;margin:0;background:#f1e4d6;color:#722732;text-align:center;padding:16px clamp(12px,1.2vw,22px) 20px;font:600 17px/1.5 Arial,sans-serif}
+#main .team-card figcaption .staff-role{display:inline-block;margin:0;color:inherit;font:400 14px/1.6 sans-serif}
+#main .staff-bio{display:block;margin-top:9px;color:#483a34;font:400 14px/1.8 sans-serif;text-wrap:pretty}
+@media(max-width:680px){#main .team-card figcaption{font-size:15px;padding:11px 9px 14px}#main .staff-role,#main .staff-bio{font-size:13px}#main .staff-bio{line-height:1.65}}@media(max-width:680px){#main .team-grid--page{column-gap:12px}}</style><style>.copy-title{display:block;font-size:clamp(24px,5vw,68px);line-height:1.26;letter-spacing:0;white-space:nowrap}.h1-light .copy-title{font-size:clamp(24px,3.6vw,48px)}.stat .stat-num{display:block;font-size:clamp(22px,2.6vw,40px);line-height:1.25}.stat-desc,.hero-lede,.split-text,.about-copy,.contact-side,.page-hero-note{line-height:1.8;text-wrap:pretty;word-break:auto-phrase}@media(max-width:600px){.copy-title{font-size:min(8vw,36px)}}</style><style>.team-grid .team-photo img.staff-new{width:var(--size);left:50%;transform:translateX(-50%);top:var(--offset);height:auto}</style><style>@media(min-width:1024px){#main .team-grid--page{grid-template-columns:repeat(4,minmax(0,1fr))}}</style></head>
 <body>
 <a class="skip" href="#main">跳到正文 / Skip to content</a>
 
@@ -399,8 +404,7 @@
     <nav class="nav">
       <a href="about.html" class="is-active"><span class="zh">关于</span><span class="en">About</span></a>
       <a href="index.html#brands"><span class="zh">品牌</span><span class="en">Brands</span></a>
-      <a href="services.html"><span class="zh">服务</span><span class="en">Services</span></a>
-      <a href="showroom.html"><span class="zh">展厅</span><span class="en">Showroom</span></a>
+      <a href="index.html#services"><span class="zh">服务</span><span class="en">Services</span></a>
       <a href="contact.html"><span class="zh">联系</span><span class="en">Contact</span></a>
     </nav>
     <div class="header-tools">
@@ -410,8 +414,7 @@
         <div class="mnav-panel">
         <a href="about.html"><span class="zh">关于</span><span class="en">About</span></a>
         <a href="index.html#brands"><span class="zh">品牌</span><span class="en">Brands</span></a>
-        <a href="services.html"><span class="zh">服务</span><span class="en">Services</span></a>
-        <a href="showroom.html"><span class="zh">展厅</span><span class="en">Showroom</span></a>
+        <a href="index.html#services"><span class="zh">服务</span><span class="en">Services</span></a>
         <a href="contact.html"><span class="zh">联系</span><span class="en">Contact</span></a>
         </div>
       </details>
@@ -481,53 +484,59 @@
     <div class="section-note">我们在成都一起工作，负责品牌选品、渠道合作、线上零售和展厅接待。</div>
     <div class="team-grid team-grid--page">
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-21.7456%;--y:-8.8757%" alt="邹艳容" loading="lazy" /></div>
-          <figcaption>Isabel Zou</figcaption>
+          <div class="team-photo"><img class="staff-new" src="img/team/isabel-zou.webp" style="--size:120%;--offset:-1%" alt="邹艳容" loading="lazy" /></div>
+          <figcaption>Isabel Zou <span class="staff-role">- IT 销售</span><span class="staff-bio">2021年加入，负责国内销售，深耕网络设备领域。熟悉市场拓展、客户运营与订单转化，也统筹仓储、库存和进出口协助，习惯把每一段流程跟到底，让合作更扎实。</span></figcaption>
         </figure>
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-131.8047%;--y:-8.8757%" alt="罗冰冰" loading="lazy" /></div>
-          <figcaption>Bingbing Luo</figcaption>
+          <div class="team-photo"><img class="staff-new" src="img/team/bingbing-luo.webp" style="--size:99%;--offset:2%" alt="罗冰冰" loading="lazy" /></div>
+          <figcaption>Bingbing Luo <span class="staff-role">- 电商设计</span><span class="staff-bio">从事视觉设计多年，关注餐桌美学与家居质感。习惯从材质和使用场景出发组织画面，排版干净、色彩克制，让器物本身成为主角，也让画面更耐看。</span></figcaption>
         </figure>
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-241.8639%;--y:-8.8757%" alt="代雅兵" loading="lazy" /></div>
+          <div class="team-photo"><img class="staff-new" src="img/team/yabing-dai.webp" style="--size:98%;--offset:3%" alt="代雅兵" loading="lazy" /></div>
           <figcaption>Yabing Dai</figcaption>
         </figure>
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-241.8639%;--y:-244.142%" alt="钟婷" loading="lazy" /></div>
-          <figcaption>Tina Zhong</figcaption>
+          <div class="team-photo"><img class="staff-new" src="img/team/tina-zhong.webp" style="--size:116%;--offset:3%" alt="钟婷" loading="lazy" /></div>
+          <figcaption>Tina Zhong <span class="staff-role">- 渠道销售</span><span class="staff-bio">负责渠道销售，从拓新、意向转化到报价、履约与售后，习惯把一次合作跟到落地。也参与展会、团购代发和海外品牌选品、订货、清关，让每一次交付都更稳、更长久。</span></figcaption>
         </figure>
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-21.7456%;--y:-126.5089%" alt="吴娅妮" loading="lazy" /></div>
-          <figcaption>Nini Wu</figcaption>
+          <div class="team-photo"><img class="staff-new" src="img/team/nini-wu.webp" style="--size:109%;--offset:3%" alt="吴娅妮" loading="lazy" /></div>
+          <figcaption>Nini Wu <span class="staff-role">- 电商客服</span><span class="staff-bio">在电商行业十余年，做过售前咨询、履约跟进与售后处理。习惯先听见对方的着急，再解决问题，也希望通过一次次沟通，让顾客感受到被理解、被认真对待。</span></figcaption>
         </figure>
+        
         <figure class="team-card">
           <div class="team-photo"><img class="max-portrait" src="img/team/max-portrait.png" alt="Max" loading="lazy" /></div>
-          <figcaption>Max</figcaption>
+          <figcaption>Max <span class="staff-role">- 创始人</span></figcaption>
         </figure>
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-21.7456%;--y:-244.1420%" alt="代征兰" loading="lazy" /></div>
-          <figcaption>Daisy Dai</figcaption>
+          <div class="team-photo"><img class="staff-new" src="img/team/daisy-dai.webp" style="--size:110%;--offset:3%" alt="代征兰" loading="lazy" /></div>
+          <figcaption>Daisy Dai <span class="staff-role">- 渠道销售</span><span class="staff-bio">负责代理品牌渠道运营与客户关系，熟悉客户开发、对账结算、售后支持，也统筹团购、代发、展会和订货、定价、到岸核算。习惯用数据把事情说清楚，让供应与体验都更稳定。</span></figcaption>
         </figure>
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-351.9231%;--y:-126.5089%" alt="刘婷" loading="lazy" /></div>
+          <div class="team-photo"><img class="staff-new" src="img/team/ting-liu.webp" style="--size:110%;--offset:3%" alt="刘婷" loading="lazy" /></div>
           <figcaption>Ting Liu</figcaption>
         </figure>
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-241.8639%;--y:-126.5089%" alt="李亚莉" loading="lazy" /></div>
-          <figcaption>Alice Li</figcaption>
+          <div class="team-photo"><img class="staff-new" src="img/team/alice-li.webp" style="--size:105%;--offset:3%" alt="李亚莉" loading="lazy" /></div>
+          <figcaption>Alice Li <span class="staff-role">- IT 销售</span><span class="staff-bio">2021年加入团队，负责IT销售。喜欢和海外客户沟通，也享受开拓新市场的过程。始终相信热爱不是口号，而是愿意多问一句、多走一步，把事情做得更远。</span></figcaption>
+        </figure>
+        
+        <figure class="team-card">
+          <div class="team-photo"><img class="staff-new" src="img/team/lulu-lu.webp" style="--size:125%;--offset:0%" alt="陆世琴" loading="lazy" /></div>
+          <figcaption>Lulu Lu <span class="staff-role">- 流媒体运营</span><span class="staff-bio">负责进口品牌的流媒体运营，熟悉内容种草、店铺管理及达人和自播渠道。相信好内容不是硬推，而是让人先产生兴趣，再用内容、服务和体验，把品牌慢慢做起来。</span></figcaption>
         </figure>
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-131.8047%;--y:-244.142%" alt="陆世琴" loading="lazy" /></div>
-          <figcaption>Lulu Lu</figcaption>
+          <div class="team-photo"><img class="staff-new" src="img/team/yang-wang.webp" style="--size:100%;--offset:1%" alt="王洋" loading="lazy" /></div>
+          <figcaption>Yang Wang <span class="staff-role">- 电商运营</span><span class="staff-bio">有十三年电商平台运营经验，熟悉从 0 到 1 起店和老店盘活。擅长付费投放与店铺增长，也更在意一家店能不能持续增长，把每一步做扎实，让增长可以重复。</span></figcaption>
         </figure>
         <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-351.9231%;--y:-8.8757%" alt="王洋" loading="lazy" /></div>
-          <figcaption>Yang Wang</figcaption>
+          <div class="team-photo"><img class="staff-new" src="img/team/liang-long.webp" style="--size:115%;--offset:4%" alt="龙亮" loading="lazy" /></div>
+          <figcaption>Liang Long <span class="staff-role">- 旗舰店店长</span><span class="staff-bio">深耕电商十一年，熟悉部门各环节与平台玩法。喜欢研究新规则、新工具，也愿意把经验拆开和团队分享。不同类目有不同节奏，保持好奇，才能一直跟得上。</span></figcaption>
         </figure>
-        <figure class="team-card">
-          <div class="team-photo"><img src="img/team/gallery.png" style="--x:-351.9231%;--y:-244.142%" alt="龙亮" loading="lazy" /></div>
-          <figcaption>Liang Long</figcaption>
-        </figure>
+        <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:101%;--offset:4%" src="img/team/jiajia.png" alt="佳佳" loading="lazy" /></div><figcaption>Jiajia</figcaption></figure>
+        <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:121%;--offset:-1%" src="img/team/tang-dingxiang.png" alt="唐鼎翔" loading="lazy" /></div><figcaption>Dingxiang Tang</figcaption></figure>
+        <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:111%;--offset:-1%" src="img/team/yang-jiao.png" alt="杨娇" loading="lazy" /></div><figcaption>Jiao Yang</figcaption></figure>
+        <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:96%;--offset:5%" src="img/team/xiaoyuan.png" alt="小原" loading="lazy" /></div><figcaption>Xiaoyuan</figcaption></figure>
     </div>
   </div>
 </section>
@@ -571,7 +580,7 @@
           <ul class="fk-footer-nav-list">
             <li><a href="about.html">关于 About</a></li>
             <li><a href="index.html#brands">品牌 Brands</a></li>
-            <li><a href="services.html">服务 Services</a></li>
+            <li><a href="index.html#services">服务 Services</a></li>
             <li><a href="showroom.html">展厅 Showroom</a></li>
             <li><a href="contact.html">联系 Contact</a></li>
           </ul>
