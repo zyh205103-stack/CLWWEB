@@ -139,7 +139,7 @@ h1 .en, h2 .en, h3 .en { display: none; }
   min-height: 60px; padding: 10px 14px; background: var(--panel);
   transition: background .25s;
 }
-.brand-tile:hover .brand-tile-bar { background: var(--panel-hover); }
+
 .brand-tile-bar .brand-logo { height: 22px; max-width: 130px; margin: 0; opacity: .9; }
 .brand-tile-bar .brand-wordmark { margin: 0; font-size: .66rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); }
 .brand-tile-bar i { font-style: normal; font-size: .85rem; color: var(--ink-2); }
@@ -654,7 +654,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 /* tints apply anywhere */
 .b-sabre, .b-studiom, .b-moutet, .b-opinel, .b-filt, .b-lagaline,
 .b-roger, .b-pillivuyt, .b-cuivre { }
-.brand-tile-bar { background: var(--tint, var(--tint-default)); transition: filter .25s; }
+.brand-tile .brand-tile-bar { background: #eadac7; transition: filter .25s; }
 .brand-tile:hover .brand-tile-bar { filter: brightness(.96); }
 
 /* ---------------------------------------------------------- 字距收紧 / tighter display type */

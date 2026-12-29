@@ -370,7 +370,7 @@
   .site-header .nav {
     margin-top: 14px !important;
     display: grid !important;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
     width: min(720px, 100%) !important;
     gap: 12px !important;
     justify-items: center !important;
@@ -402,7 +402,37 @@
 #main .trade-note p{margin:0 0 14px;line-height:1.95}
 @media(max-width:1050px){#main .service-list{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){#main .trade-note,#main .service-list{grid-template-columns:1fr}}
-</style><style>.copy-title{display:block;font-size:clamp(24px,5vw,68px);line-height:1.26;letter-spacing:0;white-space:nowrap}.h1-light .copy-title{font-size:clamp(24px,3.6vw,48px)}.stat .stat-num{display:block;font-size:clamp(22px,2.6vw,40px);line-height:1.25}.stat-desc,.hero-lede,.split-text,.about-copy,.contact-side,.page-hero-note{line-height:1.8;text-wrap:pretty;word-break:auto-phrase}@media(max-width:600px){.copy-title{font-size:min(8vw,36px)}}</style></head>
+</style><style>.copy-title{display:block;font-size:clamp(24px,5vw,68px);line-height:1.26;letter-spacing:0;white-space:nowrap}.h1-light .copy-title{font-size:clamp(24px,3.6vw,48px)}.stat .stat-num{display:block;font-size:clamp(22px,2.6vw,40px);line-height:1.25}.stat-desc,.hero-lede,.split-text,.about-copy,.contact-side,.page-hero-note{line-height:1.8;text-wrap:pretty;word-break:auto-phrase}@media(max-width:600px){.copy-title{font-size:min(8vw,36px)}}</style><style id="home-case-layout">
+#services .retail-preview{width:100%;grid-template-columns:minmax(0,1fr)}
+@media(min-width:901px){#services .case-photos,#services .partner-grid,#services .retail-preview{width:75%}}
+#services .home-case{width:100%;margin:0 auto;text-align:left;color:var(--ink)}
+#services .home-case+.home-case{margin-top:clamp(48px,6vw,84px)}
+#services .home-case h3{font-size:clamp(22px,2vw,26px);line-height:1.4;margin:0 0 12px;font-weight:400;letter-spacing:.02em}
+#services .home-case h3 span{font-size:15px;color:#7c242d}
+#services .home-case p,#services .home-case dl{max-width:none;line-height:1.8;margin:0;font-size:15px;text-wrap:pretty}
+#services .home-case dl{display:grid;grid-template-columns:5.8em 1fr;gap:6px 14px;font-size:13px;border-top:1px solid #d8d4ca;margin:14px 0 24px;padding-top:12px}
+#services .home-case dt{color:#7c242d}
+#services .home-case dd{margin:0}
+#services .case-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.3vw,12px)}
+#services .case-photos img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+#services .case-photos[href="service-events.html"]{grid-template-columns:15fr 8fr 8fr}
+#services .case-photos[href="service-events.html"] img:first-child{aspect-ratio:3/2;object-fit:contain}
+@media(max-width:700px){
+#services .case-photos[href="service-events.html"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+#services .case-photos[href="service-events.html"] img:first-child{grid-column:1/-1}
+}
+#services .case-photos[href="service-social.html"] img{object-position:center 27%}
+</style>
+<style id="channel-partners">
+#partners{scroll-margin-top:185px}
+.partner-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#dfdcd4;border-block:1px solid #dfdcd4}
+.partner-grid>div{background:#fffcf7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;min-height:clamp(146px,13vw,195px)}
+#main .partner-grid>div>img{display:block;width:min(var(--size),70%);height:68px;object-fit:contain;filter:grayscale(1) brightness(.68)}
+.partner-grid span{color:#524c47;font-size:13px;letter-spacing:.08em;line-height:1.6}
+.trade #partners{margin-block:56px 80px}
+.trade #partners h2{margin-bottom:24px}
+@media(max-width:720px){.partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#main .partner-grid>div>img{height:52px;width:min(calc(var(--size)*.74),80%)}.partner-grid>div{min-height:128px;gap:10px}.partner-grid span{font-size:12px}}
+</style><style>#services{scroll-margin-top:167px}@media(max-width:768px){#services{scroll-margin-top:110px}}</style></head>
 <body>
 <a class="skip" href="#main">跳到正文 / Skip to content</a>
 
@@ -412,8 +442,7 @@
     <nav class="nav">
       <a href="about.html"><span class="zh">关于</span><span class="en">About</span></a>
       <a href="#brands"><span class="zh">品牌</span><span class="en">Brands</span></a>
-      <a href="services.html"><span class="zh">服务</span><span class="en">Services</span></a>
-      <a href="showroom.html"><span class="zh">展厅</span><span class="en">Showroom</span></a>
+      <a href="#services"><span class="zh">服务</span><span class="en">Services</span></a>
       <a href="contact.html"><span class="zh">联系</span><span class="en">Contact</span></a>
     </nav>
     <div class="header-tools">
@@ -423,8 +452,7 @@
         <div class="mnav-panel">
         <a href="about.html"><span class="zh">关于</span><span class="en">About</span></a>
         <a href="#brands"><span class="zh">品牌</span><span class="en">Brands</span></a>
-        <a href="services.html"><span class="zh">服务</span><span class="en">Services</span></a>
-        <a href="showroom.html"><span class="zh">展厅</span><span class="en">Showroom</span></a>
+        <a href="#services"><span class="zh">服务</span><span class="en">Services</span></a>
         <a href="contact.html"><span class="zh">联系</span><span class="en">Contact</span></a>
         </div>
       </details>
@@ -492,11 +520,27 @@
 <section class="section section-alt" id="services">
   <div class="container">
     <h2 class="section-title">服务 / What we do</h2>
-    <div class="service-list"><a class="service-row" href="service-events.html"><span class="service-no">01</span><figure class="service-thumb"><img src="./img/services/events/sabre-steel-wide.jpg" alt="Sabre Paris 不锈钢展墙" loading="lazy"></figure><div class="service-copy"><h3>Events &amp; Exhibition</h3><p>展览与品牌活动</p></div></a>
-<a class="service-row" href="service-social.html"><span class="service-no">02</span><figure class="service-thumb"><img src="./img/services/social/social-hero-editorial.jpg" alt="Sabre Paris 社交媒体创意静物拼图" loading="lazy"></figure><div class="service-copy"><h3>Social Media</h3><p>社交媒体</p></div></a>
-<a class="service-row" href="service-b2b.html"><span class="service-no">03</span><figure class="service-thumb"><img src="./img/store/interior-room.jpg" alt="展厅长桌与餐具陈列" loading="lazy"></figure><div class="service-copy"><h3>B2B &amp; Wholesale</h3><p>渠道合作与批发</p></div></a>
-<a class="service-row" href="service-ecommerce.html"><span class="service-no">04</span><figure class="service-thumb"><img src="./img/services/events/sabre-06474.jpg" alt="Sabre Paris 彩柄餐具套装" loading="lazy"></figure><div class="service-copy"><h3>E-commerce &amp; Retail</h3><p>电商与零售</p></div></a>
-</div></div></section>
+    <article class="home-case">
+<h3><a href="service-events.html">展览活动 <span aria-hidden="true">↗</span></a></h3>
+<p>在上海展会上，我们把 Sabre&nbsp;Paris 小酒馆系列的刀、叉、匙按柄色并排陈列。站在展墙前，可以一眼看全系列配色，再细看每一套的搭配。</p>
+<dl><dt>参展记录</dt><dd>进博会（2022、2023）、法式生活艺术展（2025）</dd><dt>展出城市</dt><dd>上海、成都、广州</dd></dl>
+<a class="case-photos" href="service-events.html" aria-label="查看展览活动详情"><img loading="lazy" src="img/services/events/sabre-shanghai-blue.png" alt="Sabre Paris 上海展位全景，不锈钢展墙与蓝色展台"><img loading="lazy" src="img/services/events/sabre-06386.jpg" alt="不锈钢孔板上成组陈列的彩柄刀叉勺"><img loading="lazy" src="img/services/events/sabre-steel-wide.jpg" alt="Sabre Paris 小酒馆系列多色刀叉勺套装在不锈钢展墙上分排陈列"></a>
+</article>
+<article class="home-case">
+<h3><a href="service-social.html">社交媒体 <span aria-hidden="true">↗</span></a></h3>
+<p>黄油刀的圆头、珠光手柄的光泽、从侧面才能看清的拼色，是我们在小红书上介绍 Sabre&nbsp;Paris 餐具时，特意拍下的细节。</p>
+<dl><dt>品牌账号</dt><dd>小红书 · SABRE PARIS</dd><dt>笔记选题</dt><dd>黄油刀、珠光粉餐具、拼色餐具</dd></dl>
+<a class="case-photos" href="service-social.html" aria-label="查看社交媒体详情"><img loading="lazy" src="img/services/social/xhs-note-01.png" alt="红色背景上交替排列的黄油刀与樱桃"><img loading="lazy" src="img/services/social/xhs-pearl-pink-clean.png" alt="白色礼盒中的 Sabre Paris 珠光粉柄刀叉勺"><img loading="lazy" src="img/services/social/xhs-note-06.png" alt="浅色方格背景上排列的彩色拼柄餐具"></a>
+</article>
+<article class="home-case" id="partners">
+<h3><a href="service-b2b.html">渠道批发 <span aria-hidden="true">↗</span></a></h3>
+<p style="margin-bottom:24px">我们已与超过 100 家渠道客户合作，以下是其中的 6 家。</p><div class="partner-grid"><div><img src="img/partners/pdl.png" alt="胖东来" style="--size:72px"><span>胖东来</span></div><div><img src="img/partners/beast.png" alt="野兽派" style="--size:183px"><span>野兽派</span></div><div><img src="img/partners/hm.svg" alt="H&M" style="--size:78px"><span>H&M</span></div><div><img src="img/partners/rose.svg" alt="瑰丽酒店" style="--size:192px"><span>瑰丽酒店</span></div><div><img src="img/partners/atg.png" alt="郑中设计" style="--size:122px"><span>郑中设计</span></div><div><img src="img/partners/deji.png" alt="德基艺术博物馆" style="--size:198px"><span>德基艺术博物馆</span></div></div></article>
+<article class="home-case">
+<h3><a href="service-ecommerce.html">电商零售 <span aria-hidden="true">↗</span></a></h3>
+<p>我们运营 Sabre&nbsp;Paris 天猫旗舰店。冬季礼赠专题用雪景衬托小酒馆系列的彩色手柄，分别展示正餐刀叉和甜点餐具的搭配。</p>
+<dl><dt>线上店铺</dt><dd>Sabre Paris 天猫旗舰店</dd><dt>品牌选品</dt><dd>Studio M’ 杯碟、Opinel 刀具、FILT 1860 网袋</dd></dl>
+<a class="retail-preview" style="display:grid;gap:12px" href="service-ecommerce.html" aria-label="查看电商零售详情"><img loading="lazy" style="width:100%;height:auto;display:block" src="img/services/sabre-shop-top.png" alt="Sabre Paris 天猫旗舰店首页 · 冬季礼赠专题"><img loading="lazy" style="width:100%;height:auto;display:block" src="img/services/sabre-shop-six.jpg" alt="Sabre Paris 店铺六幅创意静物，展示彩柄刀叉、茶匙与餐桌搭配"></a>
+</article></div></section>
 
 <section class="stats-band">
   <div class="container">
@@ -595,7 +639,7 @@
           <ul class="fk-footer-nav-list">
             <li><a href="about.html">关于 About</a></li>
             <li><a href="#brands">品牌 Brands</a></li>
-            <li><a href="services.html">服务 Services</a></li>
+            <li><a href="#services">服务 Services</a></li>
             <li><a href="showroom.html">展厅 Showroom</a></li>
             <li><a href="contact.html">联系 Contact</a></li>
           </ul>

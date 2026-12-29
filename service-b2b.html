@@ -370,7 +370,7 @@
   .site-header .nav {
     margin-top: 14px !important;
     display: grid !important;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
     width: min(720px, 100%) !important;
     gap: 12px !important;
     justify-items: center !important;
@@ -422,7 +422,26 @@
 }
 </style>
 
-</head>
+<style id="channel-partners">
+#partners{scroll-margin-top:185px}
+.partner-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#dfdcd4;border-block:1px solid #dfdcd4}
+.partner-grid>div{background:#fffcf7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;min-height:clamp(146px,13vw,195px)}
+#main .partner-grid>div>img{display:block;width:min(var(--size),70%);height:68px;object-fit:contain;filter:grayscale(1) brightness(.68)}
+.partner-grid span{color:#524c47;font-size:13px;letter-spacing:.08em;line-height:1.6}
+.trade #partners{margin-block:56px 80px}
+.trade #partners h2{margin-bottom:24px}
+@media(max-width:720px){.partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#main .partner-grid>div>img{height:52px;width:min(calc(var(--size)*.74),80%)}.partner-grid>div{min-height:128px;gap:10px}.partner-grid span{font-size:12px}}
+</style><style>
+/* CLW channel partners */
+#main .partner-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+#main .partner-grid>div{min-width:0;min-height:clamp(112px,9vw,142px);gap:7px;padding:10px 4px;text-align:center;color:#302d29}
+#main .partner-grid>div>img{width:min(var(--size),78%);height:48px;object-fit:contain}
+#main .partner-grid>div>span{font-size:12px;letter-spacing:.04em}
+#main .partner-grid .partner-name{font:500 clamp(15px,1.28vw,22px)/1.3 Georgia,"Songti SC","SimSun",serif;letter-spacing:.035em;white-space:nowrap}
+#main .partner-grid .compact{font:600 clamp(13px,1vw,17px)/1.3 Arial,"Microsoft YaHei",sans-serif;letter-spacing:.035em}
+@media(max-width:1180px){#main .partner-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){#main .partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#main .partner-grid>div{min-height:104px}#main .partner-grid>div>img{height:40px}}
+</style></head>
 <body>
 <a class="skip" href="#main">跳到正文 / Skip to content</a>
 
@@ -432,8 +451,7 @@
     <nav class="nav">
       <a href="about.html"><span class="zh">关于</span><span class="en">About</span></a>
       <a href="index.html#brands"><span class="zh">品牌</span><span class="en">Brands</span></a>
-      <a href="services.html" class="is-active"><span class="zh">服务</span><span class="en">Services</span></a>
-      <a href="showroom.html"><span class="zh">展厅</span><span class="en">Showroom</span></a>
+      <a href="index.html#services" class="is-active"><span class="zh">服务</span><span class="en">Services</span></a>
       <a href="contact.html"><span class="zh">联系</span><span class="en">Contact</span></a>
     </nav>
     <div class="header-tools">
@@ -443,8 +461,7 @@
         <div class="mnav-panel">
         <a href="about.html"><span class="zh">关于</span><span class="en">About</span></a>
         <a href="index.html#brands"><span class="zh">品牌</span><span class="en">Brands</span></a>
-        <a href="services.html"><span class="zh">服务</span><span class="en">Services</span></a>
-        <a href="showroom.html"><span class="zh">展厅</span><span class="en">Showroom</span></a>
+        <a href="index.html#services"><span class="zh">服务</span><span class="en">Services</span></a>
         <a href="contact.html"><span class="zh">联系</span><span class="en">Contact</span></a>
         </div>
       </details>
@@ -460,16 +477,7 @@
 </div>
 <figure><img src="img/store/color-cups.jpg" alt="Sabre Paris 四套不同柄色的餐具样品并排展示" width="2000" height="1125" fetchpriority="high"><figcaption><span>Sabre Paris</span><span>Cutlery</span></figcaption></figure>
 </section>
-<div class="wrap buyers">
-<section><figure><img src="img/brands/studiom-3.jpg" alt="Studio M' 不同尺寸的陶碗与浅盘分层展示" loading="lazy"><figcaption><span>Studio M'</span><span>Tableware</span></figcaption></figure>
-<h2><small lang="en">Department Stores &amp; Boutiques</small>百货与买手店</h2>
-<p>选品时可按系列查看杯、盘、碗的款式，比较单件陈列与成套搭配。</p>
-<a href="brand-studiom.html">系列参考 &nbsp; Studio M' →</a></section>
-<section><figure><img src="img/brands/pillivuyt-4.jpg" alt="Pillivuyt 白瓷餐盘与西餐刀叉搭配示例" loading="lazy"><figcaption><span>Pillivuyt</span><span>Porcelain</span></figcaption></figure>
-<h2><small lang="en">Hotels &amp; Restaurants</small>酒店与餐饮</h2>
-<p>询价时请注明餐位数、盘碗尺寸及各款用量。如有指定系列，也请一并告知。</p>
-<a href="brand-pillivuyt.html">系列参考 &nbsp; Pillivuyt →</a></section>
-</div>
+<div class="wrap" id="partners"><h2>部分合作客户</h2><div class="partner-grid"><div><img src="img/partners/pdl.png" alt="胖东来" style="--size:72px"><span>胖东来</span></div><div><img src="img/partners/beast.png" alt="野兽派" style="--size:183px"><span>野兽派</span></div><div><img src="img/partners/hm.svg" alt="H&M" style="--size:78px"><span>H&M</span></div><div><img src="img/partners/rose.svg" alt="瑰丽酒店" style="--size:192px"><span>瑰丽酒店</span></div><div><img src="img/partners/atg.png" alt="郑中设计" style="--size:122px"><span>郑中设计</span></div><div><img src="img/partners/deji.png" alt="德基艺术博物馆" style="--size:198px"><span>德基艺术博物馆</span></div><div><strong class="partner-name">汉光百货</strong></div><div><strong class="partner-name">毛线大人</strong><span>艺术家居</span></div><div><strong class="partner-name compact">NOVA SELECT</strong><span>诺瓦选物</span></div><div><strong class="partner-name">禾苜家居</strong></div><div><strong class="partner-name">L'ONEONLY</strong><span>岚一家居</span></div><div><strong class="partner-name">秒咖</strong></div><div><strong class="partner-name">JD101</strong></div><div><strong class="partner-name">远邦美物</strong></div><div><strong class="partner-name compact">YUHE的全球优品集</strong></div><div><strong class="partner-name">同合家居</strong></div><div><strong class="partner-name">Alicia</strong></div><div><strong class="partner-name">上海朵繁</strong></div><div><strong class="partner-name">欧居德厨</strong><span>生活馆</span></div><div><strong class="partner-name">Trysweis</strong></div><div><strong class="partner-name compact">TODAY’S SHOP</strong><span>今日商铺家居</span></div><div><strong class="partner-name">之哆Dream</strong></div><div><strong class="partner-name">CanLight</strong><span>家居集合店</span></div><div><strong class="partner-name">Marche的店</strong></div><div><strong class="partner-name">壹方源</strong></div><div><strong class="partner-name">RGF</strong><span>进口家居</span></div><div><strong class="partner-name">HVAND</strong><span>日安集</span></div><div><strong class="partner-name">woodmood</strong></div><div><strong class="partner-name">西苏生活</strong></div><div><strong class="partner-name compact">Studio Noosh</strong></div></div></div>
 <section class="enquiry"><div class="wrap"><h2><small lang="en">Trade Enquiries</small>采购咨询</h2>
 <div><p>索取产品目录或咨询批发报价，请注明公司名称、采购品类、预计数量与期望交期。</p>
 <a href="contact.html">联系 CLW &nbsp; Contact →</a><a href="showroom.html">展厅看样 &nbsp; Showroom →</a></div></div></section>
@@ -506,7 +514,7 @@
           <ul class="fk-footer-nav-list">
             <li><a href="about.html">关于 About</a></li>
             <li><a href="index.html#brands">品牌 Brands</a></li>
-            <li><a href="services.html">服务 Services</a></li>
+            <li><a href="index.html#services">服务 Services</a></li>
             <li><a href="showroom.html">展厅 Showroom</a></li>
             <li><a href="contact.html">联系 Contact</a></li>
           </ul>
