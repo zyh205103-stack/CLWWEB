@@ -437,6 +437,17 @@
 <script defer src="clw-text.js"></script>
 <script defer src="clw-ui.js"></script>
 <style>#showroom .split-quote { text-wrap: balance; word-break: auto-phrase; }</style>
+<style>
+  #showroom { scroll-margin-top: 120px; }
+  @media (max-width: 768px) { #showroom { scroll-margin-top: 52px; } }
+  /* Match the two photographs' natural widths at a common height. */
+  #showroom .split-media { grid-template-columns: 1944fr 1079fr; }
+  #showroom .split-media figure { aspect-ratio: auto; min-width: 0; }
+  #showroom .split-media img { display: block; height: auto; }
+  @media (max-width: 680px) {
+    #showroom .split-media { grid-template-columns: 1fr; gap: 12px; }
+  }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文 / Skip to content</a>
@@ -578,8 +589,8 @@
 <section class="section" id="showroom">
   <div class="container">
     <div class="split-media">
-      <figure><img src="./img/store/storefront.jpg?v=202612071116" alt="CLW 展厅" loading="lazy" /></figure>
-      <figure><img src="./img/store/interior-room.jpg?v=202612071116" alt="CLW 展厅陈列" loading="lazy" /></figure>
+      <figure><img src="./img/store/showroom-warm-wide.png" width="1448" height="1086" alt="CLW 展厅" loading="lazy" /></figure>
+      <figure><img src="./img/store/showroom-warm-display.png" width="1079" height="1458" alt="CLW 展厅陈列" loading="lazy" /></figure>
     </div>
     <blockquote class="split-quote">线下品牌体验店｜沉浸式餐桌美学空间</blockquote>
     <div class="split-text">以真实餐桌场景为核心，打造线下品牌体验空间，集中呈现 SABRE&nbsp;PARIS、Cutipol、Costa&nbsp;Nova 等欧洲及海外品牌的餐具、陶瓷、玻璃器皿与餐厨好物。</div>
