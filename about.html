@@ -415,6 +415,17 @@
     document.addEventListener('fullscreenchange', updateAboutTitle);
   })();
 </script>
+<style>
+  #showroom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; scroll-margin-top: 190px; }
+  #showroom figure { margin: 0; min-width: 0; }
+  #showroom img { display: block; width: 100%; height: auto; }
+  @media (max-width: 768px) {
+    #showroom { scroll-margin-top: 94px; }
+  }
+  @media (max-width: 680px) {
+    #showroom { grid-template-columns: 1fr; gap: 12px; }
+  }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文 / Skip to content</a>
@@ -454,9 +465,9 @@
 
 <section class="section">
   <div class="container">
-    <div class="hero-pair">
-      <figure><img src="img/store/interior-room.jpg?v=202612071116" alt="CLW 展厅" loading="lazy" /></figure>
-      <figure><img src="img/brands/opinel.jpg?v=202612071116" alt="餐桌器物" loading="lazy" /></figure>
+    <div class="hero-pair" id="showroom">
+      <figure><img src="img/store/showroom-longtable-warm.png" width="1672" height="941" alt="CLW 展厅" loading="lazy" /></figure>
+      <figure><img src="img/store/showroom-flowers-warm.png" width="1672" height="941" alt="CLW 展厅陈列" loading="lazy" /></figure>
     </div>
   </div>
 </section>
