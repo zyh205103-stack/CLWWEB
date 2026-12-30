@@ -235,18 +235,6 @@ window.clwText = {
     "Menu",
     "Menu"
   ],
-  "从欧洲的餐桌": [
-    "From European tables",
-    "Des tables d’Europe"
-  ],
-  "到中国的日常": [
-    "to daily life in China",
-    "au quotidien en Chine"
-  ],
-  "常陆屋团队常驻成都。15 年来，我们专注于欧洲及其他海外餐具品牌在中国的经营，负责选品与进口、渠道批发和品牌旗舰店运营。": [
-    "Based in Chengdu, we’ve spent 15 years bringing tableware from Europe and beyond to China. We select and import collections, supply retailers and run online flagship stores.",
-    "Depuis 15 ans, notre équipe à Chengdu accompagne en Chine des maisons d’arts de la table européennes et d’autres horizons. Nous sélectionnons et importons leurs collections, approvisionnons les détaillants et gérons leurs boutiques officielles en ligne."
-  ],
   "品牌 / Our brands": [
     "Our brands",
     "Nos marques"
@@ -258,10 +246,6 @@ window.clwText = {
   "展览活动": [
     "Exhibitions & events",
     "Salons et rencontres"
-  ],
-  "在上海展会上，我们把 Sabre Paris 小酒馆系列的刀、叉、匙按柄色并排陈列。站在展墙前，可以一眼看全系列配色，再细看每一套的搭配。": [
-    "At our Shanghai stand, we arranged Sabre Paris Bistrot cutlery by handle colour. Visitors could see the whole palette at a glance, then look closely at each set.",
-    "Sur notre stand à Shanghai, les couverts Bistrot de Sabre Paris étaient rangés par couleur de manche. On pouvait découvrir toute la palette d’un regard, puis examiner chaque ensemble de près."
   ],
   "参展记录": [
     "Events",
@@ -283,10 +267,6 @@ window.clwText = {
     "Social media",
     "Réseaux sociaux"
   ],
-  "黄油刀的圆头、珠光手柄的光泽、从侧面才能看清的拼色，是我们在小红书上介绍 Sabre Paris 餐具时，特意拍下的细节。": [
-    "On REDnote, we show the details of Sabre Paris cutlery up close, from the rounded tip of a butter knife to the lustre of a pearly handle and the second colour revealed in profile.",
-    "Sur REDnote, nous montrons de près les détails des couverts Sabre Paris, du bout arrondi d’un couteau à beurre aux reflets nacrés d’un manche et à la seconde couleur qui se révèle de profil."
-  ],
   "品牌账号": [
     "Account",
     "Compte"
@@ -299,17 +279,9 @@ window.clwText = {
     "Topics",
     "Thèmes"
   ],
-  "黄油刀、珠光粉餐具、拼色餐具": [
-    "Butter knives, pearl pink and two-tone cutlery",
-    "Couteaux à beurre, couverts rose nacré et bicolores"
-  ],
   "渠道批发": [
     "Wholesale",
     "Vente en gros"
-  ],
-  "我们已与超过 100 家渠道客户合作，以下是其中的 6 家。": [
-    "We’ve worked with over 100 trade customers. Here are six of them.",
-    "Nous avons travaillé avec plus de 100 clients professionnels. En voici six."
   ],
   "胖东来": [
     "Pangdonglai",
@@ -335,10 +307,6 @@ window.clwText = {
     "Online retail",
     "Vente en ligne"
   ],
-  "2022 年 3 月，Sabre Paris 天猫旗舰店开业。在冬季礼赠专题里，我们用雪景衬出小酒馆系列的缤纷柄色，让顾客一眼就能比较正餐刀叉和甜点餐具的配色。": [
-    "The Sabre Paris flagship store opened on Tmall in March 2022. For our winter gift selection, we set colourful Bistrot handles against snow so shoppers could compare combinations for dinner and dessert.",
-    "La boutique officielle Sabre Paris a ouvert sur Tmall en mars 2022. Pour nos cadeaux d’hiver, un décor enneigé faisait ressortir les manches colorés de Bistrot et permettait de comparer les assortiments pour le repas et le dessert."
-  ],
   "线上店铺": [
     "Online store",
     "Boutique"
@@ -350,10 +318,6 @@ window.clwText = {
   "品牌选品": [
     "Selection",
     "Sélection"
-  ],
-  "Studio M’ 杯碟、Opinel 刀具、FILT 1860 网袋": [
-    "Studio M’ cups and saucers, Opinel knives and FILT 1860 net bags",
-    "Tasses et soucoupes Studio M’, couteaux Opinel et filets FILT 1860"
   ],
   "门店 Stores": [
     "Stores",
@@ -407,14 +371,6 @@ window.clwText = {
     "More about CLW →",
     "Découvrir CLW →"
   ],
-  "在成都展厅看搭配": [
-    "Table settings in Chengdu",
-    "À table dans notre showroom de Chengdu"
-  ],
-  "展柜里，刀叉按系列和颜色排开。移到长桌上，配上白瓷和桌布，就能看出同一款刀叉换了柄色，整张餐桌有什么不同。": [
-    "Our cabinets display cutlery by collection and colour. At the long table, pair it with white porcelain and linen to see how a change of handle colour transforms the whole setting.",
-    "Dans les vitrines, les couverts sont classés par collection et par couleur. Sur la grande table, entre porcelaine blanche et linge de table, un simple changement de manche donne un autre ton à l’ensemble."
-  ],
   "预约到访": [
     "Book a visit",
     "Prendre rendez-vous"
@@ -423,61 +379,25 @@ window.clwText = {
     "How we work",
     "Notre façon de travailler"
   ],
-  "以 Sabre Paris 的小酒馆系列为例。上海展会上，我们把不同柄色并排陈列。到了天猫旗舰店，节日专题里呈现的是成套刀叉和甜点餐具。": [
-    "Take Sabre Paris Bistrot. In Shanghai we displayed the handle colours side by side. For the holidays on Tmall, we showed how the pieces work together at dinner and dessert.",
-    "Prenons Bistrot de Sabre Paris. À Shanghai, nous avons présenté les manches côte à côte par couleur. Pour les fêtes sur Tmall, nous avons réuni les couverts par usage, du plat au dessert."
-  ],
   "选品与进口": [
     "Selection & imports",
     "Sélection et importation"
-  ],
-  "从法国的刀叉、白瓷到日本的陶器，按系列选品并安排进口。": [
-    "We select and import collections, from French cutlery and white porcelain to Japanese pottery.",
-    "Nous sélectionnons et importons des couverts et de la porcelaine blanche de France ainsi que de la céramique japonaise."
   ],
   "渠道与电商": [
     "Wholesale & retail",
     "Distribution et vente en ligne"
   ],
-  "接受门店批发询价，运营品牌天猫旗舰店。": [
-    "We handle wholesale enquiries from shops and run flagship stores on Tmall.",
-    "Nous répondons aux demandes de devis des détaillants et gérons les boutiques officielles sur Tmall."
-  ],
   "内容与影像": [
     "Photography & content",
     "Photos et contenus"
-  ],
-  "在小红书上，用近照呈现刀柄的珠光、拼色与铆钉细节。": [
-    "Our close-ups on REDnote capture pearly finishes, colour contrasts and the rivets on knife handles.",
-    "Sur REDnote, nos gros plans révèlent la nacre, les jeux de couleurs et les rivets des manches de couteaux."
   ],
   "展厅与到访": [
     "Showroom visits",
     "Visites du showroom"
   ],
-  "在成都预约看样，现场比较器型、尺寸和配色。": [
-    "Book a visit in Chengdu to compare shapes, sizes and colours in person.",
-    "Sur rendez-vous à Chengdu, comparez les formes, les dimensions et les couleurs sur place."
-  ],
-  "聊聊门店选品": [
-    "Choosing for your shop?",
-    "Pour votre boutique"
-  ],
-  "约个时间看样": [
-    "Come see the samples",
-    "Découvrez nos collections"
-  ],
-  "索取产品目录，请注明品牌或系列。预约展厅，请留下方便到访的日期。": [
-    "For a catalogue, tell us which brand or collection interests you. To visit the showroom, suggest a date.",
-    "Pour recevoir un catalogue, précisez la marque ou la collection souhaitée. Pour une visite, indiquez la date qui vous convient."
-  ],
   "填写询价表": [
     "Request a quote",
     "Demander un devis"
-  ],
-  "如需报价，请附上数量和期望到货时间。": [
-    "Please include quantities and your preferred delivery date.",
-    "Précisez les quantités et la date de livraison souhaitée."
   ],
   "成都常陆屋商贸有限公司 · CLW · 世界餐桌与生活艺术": [
     "Chengdu Changluwu Trading Co., Ltd. · CLW · Tableware and the art of living",
@@ -591,29 +511,9 @@ window.clwText = {
     "At home in Chengdu",
     "À Chengdu"
   ],
-  "心系三餐": [
-    "Around the table",
-    "Autour de la table"
-  ],
-  "四川 · 成都": [
-    "Chengdu · Sichuan",
-    "Chengdu · Sichuan"
-  ],
   "我们是谁 / Who we are": [
     "Who we are",
     "Qui sommes-nous ?"
-  ],
-  "我们是成都常陆屋商贸有限公司。我们希望把欧洲的餐桌艺术，认真带给中国客户。": [
-    "At Chengdu Changluwu Trading Co., Ltd., we bring the European art of setting the table to customers in China, taking care with every detail.",
-    "Chez Chengdu Changluwu Trading Co., Ltd., nous avons à cœur de faire découvrir les arts de la table européens à nos clients en Chine."
-  ],
-  "在上海的进博会和成都的法式生活艺术展上，我们把餐具带到现场。回到成都展厅，同一系列的杯盘与刀叉可以放在一起，慢慢比较。": [
-    "We exhibit at the China International Import Expo in Shanghai and Art de Vivre à la française in Chengdu. Back in our Chengdu showroom, visitors can take their time comparing cups, plates and cutlery from the same collection.",
-    "Nous présentons nos collections à l’Exposition internationale des importations de Chine à Shanghai et à Art de Vivre à la française à Chengdu. Dans notre showroom à Chengdu, chacun peut prendre le temps de comparer tasses, assiettes et couverts d’une même collection."
-  ],
-  "我们在意的，还有展览结束以后的日子。一只盘子，平日里盛一份家常菜，周末用来分一块蛋糕。能这样常常用、用得久，就是我们挑选器物的心愿。": [
-    "What matters to us is what happens after the show. A plate holds a home-cooked dish during the week and a slice of cake at the weekend. We choose pieces people will reach for again and again.",
-    "Ce qui nous tient à cœur, c’est la vie de ces objets après le salon. Une assiette accueille un plat maison en semaine, une part de gâteau le week-end. Nous aimons ces pièces que l’on utilise longtemps, jour après jour."
   ],
   "成都": [
     "Chengdu",
@@ -662,10 +562,6 @@ window.clwText = {
   "团队 / Our team": [
     "Our team",
     "Notre équipe"
-  ],
-  "我们在成都一起工作，负责品牌选品、渠道合作、线上零售和展厅接待。": [
-    "Our Chengdu team selects collections, works with retail partners, runs online stores and welcomes visitors to the showroom.",
-    "À Chengdu, notre équipe choisit les collections, accompagne les revendeurs, gère les boutiques en ligne et accueille les visiteurs au showroom."
   ],
   "- 创始人": [
     "– Founder",
@@ -750,14 +646,6 @@ window.clwText = {
   "负责协助运营处理店铺日常运营工作，学习运营知识，注重细节与效率，目标是成为一名独当一面的优秀运营。": [
     "I help with the day-to-day running of the store. I’m learning to work efficiently while paying close attention to detail, with the aim of managing operations independently.",
     "J’aide l’équipe à gérer la boutique au quotidien. J’apprends à travailler efficacement tout en restant attentif aux détails, pour pouvoir un jour gérer les opérations en autonomie."
-  ],
-  "想看看样品": [
-    "Want to see the pieces?",
-    "Envie de voir les pièces ?"
-  ],
-  "来成都坐坐": [
-    "Visit us in Chengdu",
-    "Venez à Chengdu"
   ],
   "有想了解的品牌，或想来成都看看实物，都可以给我们留言。": [
     "Write to us about a brand or arrange a visit to see the collection in Chengdu.",
@@ -1738,5 +1626,121 @@ window.clwText = {
   "感谢你抽时间写信给我们。": [
     "Thank you for taking the time to write to us.",
     "Merci d’avoir pris le temps de nous écrire."
+  ],
+  "从欧洲餐桌": [
+    "From European tables",
+    "Des tables d’Europe"
+  ],
+  "入中国日常": [
+    "to daily life in China",
+    "au quotidien en Chine"
+  ],
+  "SABRE PARIS": [
+    "SABRE PARIS",
+    "SABRE PARIS"
+  ],
+  "#法式生活 #家居美学 #ins风餐具": [
+    "#FrenchLiving　#HomeDecor　#InstaTableware",
+    "#ArtDeVivreÀLaFrançaise　#Décoration　#ArtsDeLaTable"
+  ],
+  "线下品牌体验店｜沉浸式餐桌美学空间": [
+    "Experience the art of the table in our store",
+    "L’art de la table à découvrir en boutique"
+  ],
+  "从选品到合作": [
+    "From selection to partnership",
+    "Du choix des collections"
+  ],
+  "开启一次深入沟通": [
+    "Let’s talk in detail",
+    "à notre collaboration"
+  ],
+  "立足成都，": [
+    "Based in Chengdu",
+    "À Chengdu,"
+  ],
+  "甄选世界美器": [
+    "Selecting tableware from around the world",
+    "les arts de la table du monde"
+  ],
+  "常陆屋CLW团队常驻成都，深耕15年。专注欧洲及海外餐具品牌在中国的落地运营，负责选品引进、进口、渠道分销与品牌线上旗舰店运营，把欧洲餐桌美学融入国人日常。": [
+    "Based in Chengdu for 15 years, the CLW team helps tableware brands from Europe and beyond establish themselves in China. We select and import products, manage distribution and run online flagship stores, bringing European table settings into everyday life in China.",
+    "Depuis 15 ans, l’équipe de CLW, basée à Chengdu, accompagne des marques d’arts de la table d’Europe et d’ailleurs sur le marché chinois. De la sélection et de l’importation à la distribution et à la gestion des boutiques officielles en ligne, nous faisons entrer les arts de la table européens dans le quotidien des foyers chinois."
+  ],
+  "以 SABRE PARIS 的法式色彩美学为核心，打造沉浸式线下品牌展陈。通过餐具矩阵、色彩分区与餐桌场景，呈现品牌的设计语言、工艺质感和日常美学，让品牌从商品展示走向可体验、可感知的餐桌生活。": [
+    "Our exhibition displays bring the French palette of SABRE PARIS to life. Rows of cutlery, displays arranged by colour and fully laid tables invite visitors to explore the brand’s design and craftsmanship and discover how the pieces feel in everyday use.",
+    "Nos expositions plongent les visiteurs dans l’univers coloré de SABRE PARIS. Alignements de couverts, espaces organisés par couleur et tables dressées permettent de découvrir le dessin des pièces, d’en apprécier les finitions et de les imaginer au quotidien."
+  ],
+  "围绕 SABRE PARIS 的法式色彩美学与餐桌生活场景，持续输出品牌故事、产品细节、搭配灵感和真实使用内容。通过小红书等平台建立品牌认知，联动达人共创与优质 UGC，将餐具从单品展示延伸为具有情绪价值的生活方式表达，提升品牌声量与购买转化。": [
+    "Inspired by the colours of SABRE PARIS and everyday meals, we share the brand’s stories, product details, styling ideas and photographs of pieces in use. On Xiaohongshu and other platforms, we work with creators and share customers’ own table settings to build awareness, convey the pleasure of a shared meal and encourage purchases.",
+    "Les couleurs de SABRE PARIS et les repas du quotidien inspirent nos récits, nos gros plans sur les pièces et nos idées de tables. Sur Xiaohongshu et d’autres plateformes, nous collaborons avec des créateurs et relayons les mises en scène de nos clients pour faire connaître la maison, partager le plaisir de recevoir et donner envie de s’équiper."
+  ],
+  "服务高端百货、买手店、酒店、艺术空间及生活方式品牌，合作覆盖胖东来、BEAST 野兽派、H&M、ROSEWOOD 瑰丽酒店、郑中设计、德基艺术博物馆等场景，提供选品供应、陈列策划、价格管理及售后支持。": [
+    "We work with premium department stores, independent boutiques, hotels, art venues and lifestyle brands. Our partners include Pangdonglai, BEAST, H&M, Rosewood Hotels, Cheng Chung Design and Deji Art Museum. We provide product selection and supply, display planning, pricing management and after-sales support.",
+    "Nous accompagnons des grands magasins haut de gamme, des boutiques multimarques, des hôtels, des lieux d’art et des marques d’art de vivre. Parmi nos partenaires figurent Pangdonglai, BEAST, H&M, Rosewood Hotels, Cheng Chung Design et le musée d’art Deji. Nous assurons la sélection et la fourniture des produits, la conception des présentations, la gestion des prix et le service après-vente."
+  ],
+  "深耕天猫、小红书等平台，打造 SABRE PARIS 官方旗舰店，以法式餐桌美学为核心，通过场景陈列、内容种草、节日礼赠及会员运营，呈现品牌色彩与产品质感，持续提升线上转化与品牌认知。": [
+    "We run the official SABRE PARIS flagship store and develop the brand’s presence on Tmall and Xiaohongshu. French table settings, product features, seasonal gift ideas and member programmes showcase the colours and finishes of the collection, helping shoppers discover the brand and choose what to buy.",
+    "Nous animons la boutique officielle de SABRE PARIS et développons sa présence sur Tmall et Xiaohongshu. Des tables dressées à la française, des conseils, des idées cadeaux pour les fêtes et des offres réservées aux membres révèlent les couleurs et les finitions des pièces, font connaître la maison et facilitent l’achat."
+  ],
+  "天猫：SABREPARISS旗舰店": [
+    "Tmall · SABREPARISS flagship store",
+    "Tmall · Boutique officielle SABREPARISS"
+  ],
+  "小红书：Sabre Paris": [
+    "Xiaohongshu · Sabre Paris",
+    "Xiaohongshu · Sabre Paris"
+  ],
+  "以真实餐桌场景为核心，打造线下品牌体验空间，集中呈现 SABRE PARIS、Cutipol、Costa Nova 等欧洲及海外品牌的餐具、陶瓷、玻璃器皿与餐厨好物。": [
+    "In our showroom, tables set for everyday meals bring together cutlery, ceramics, glassware and kitchenware from SABRE PARIS, Cutipol, Costa Nova and other brands from Europe and beyond.",
+    "Dans notre showroom, des tables dressées pour les repas du quotidien réunissent couverts, céramiques, verrerie et ustensiles de cuisine de SABRE PARIS, Cutipol, Costa Nova et d’autres maisons d’Europe et d’ailleurs."
+  ],
+  "以 SABRE PARIS 小酒馆系列为例：展会现场以多色柄身集中陈列，突出品牌色彩美学；天猫旗舰店则通过节日礼赠与餐桌场景，呈现成套刀叉和甜点餐具。": [
+    "At exhibitions, we display the Bistrot collection’s handles side by side to showcase the SABRE PARIS palette. In the Tmall flagship store, festive gifts and table settings feature matching sets of dinner knives, forks and dessert cutlery.",
+    "Sur les salons, nous réunissons les manches multicolores de la collection Bistrot pour présenter la palette de SABRE PARIS. Sur Tmall, la boutique officielle met en scène les ensembles de couteaux et de fourchettes et les couverts à dessert sur des tables dressées et dans des coffrets de fêtes."
+  ],
+  "我们以品牌调性和中国市场需求为核心，提供从选品进口、渠道电商到内容影像的一体化运营服务。": [
+    "We tailor our work to each brand’s identity and the needs of the Chinese market, from product selection and imports to distribution, online retail, editorial content and photography.",
+    "L’identité de chaque maison et les besoins du marché chinois guident notre travail, de la sélection et de l’importation à la distribution, à la vente en ligne et à la création de contenus et d’images."
+  ],
+  "甄选欧洲及海外优质餐具品牌，完成产品筛选、进口报关、中文标签、合规审核与供应链管理。": [
+    "We select tableware brands from Europe and beyond, curate their ranges and manage customs clearance, Chinese labelling, compliance checks and the supply chain.",
+    "Nous sélectionnons des maisons d’arts de la table d’Europe et d’ailleurs et composons leur offre. Nous assurons le dédouanement, l’étiquetage en chinois, les contrôles de conformité et la gestion des approvisionnements."
+  ],
+  "拓展高端百货、买手店、酒店、餐饮及艺术空间等渠道，运营天猫、小红书等官方店铺，提供陈列、定价、礼赠及客户维护服务。": [
+    "We build partnerships with premium department stores, boutiques, hotels, restaurants and art venues. We run official stores on Tmall and Xiaohongshu and handle displays, pricing, gift selections and customer relations.",
+    "Nous développons des partenariats avec des grands magasins haut de gamme, des boutiques, des hôtels, des restaurants et des lieux d’art. Nous gérons les boutiques officielles sur Tmall et Xiaohongshu, la présentation des produits, les prix, les offres cadeaux et la relation client."
+  ],
+  "以品牌故事、餐桌美学、材质工艺和使用场景为核心，完成商业摄影、视觉策划、社媒内容、达人共创及线下活动传播，持续建立品牌认知与消费者情感连接。": [
+    "We explore each brand’s history, table settings, materials and craftsmanship through commercial photography, art direction and social media. Collaborations with creators and coverage of in-person events help people discover the brand and connect with its pieces.",
+    "Nous racontons l’histoire des maisons, les arts de la table, les matières et les savoir-faire à travers la photographie commerciale, la direction artistique et les réseaux sociaux. Les collaborations avec des créateurs et les reportages sur nos événements font connaître les marques et tissent des liens avec leur public."
+  ],
+  "以真实餐桌场景为载体，集中呈现欧洲及海外餐具品牌的材质、色彩与工艺。欢迎品牌方、渠道客户及合作伙伴预约到访，交流选品、渠道合作与空间陈列。": [
+    "Tables set for everyday meals showcase the materials, colours and craftsmanship of tableware brands from Europe and beyond. Brands, buyers and partners are welcome to book a visit to discuss product selection, distribution and displays.",
+    "Nos tables dressées révèlent les matières, les couleurs et les savoir-faire de maisons d’Europe et d’ailleurs. Marques, acheteurs et partenaires peuvent prendre rendez-vous pour échanger sur la sélection des produits, la distribution et l’aménagement des espaces."
+  ],
+  "我们为渠道客户提供产品目录、样品体验、报价方案及展厅预约服务。请注明感兴趣的品牌或系列，并留下采购数量、渠道类型、期望到货时间及到访日期，便于我们精准对接。": [
+    "We offer trade customers catalogues, sample viewings, quotes and showroom appointments. Please tell us which brands or collections interest you, your order quantity, sales channel, preferred delivery date and when you would like to visit.",
+    "Nous proposons aux professionnels des catalogues, des présentations d’échantillons, des devis et des visites du showroom sur rendez-vous. Précisez les marques ou collections qui vous intéressent, les quantités, votre circuit de distribution et les dates de livraison et de visite souhaitées."
+  ],
+  "常陆屋 CLW 扎根成都，专注欧洲及海外餐具品牌在中国市场的选品引进、渠道拓展与品牌运营。以餐桌美学为纽带，连接世界匠心与中国家庭日常。": [
+    "Based in Chengdu, CLW selects and imports tableware from Europe and beyond, develops distribution networks and manages brands in China. Through the art of setting the table, we bring craftsmanship from around the world into everyday life in Chinese homes.",
+    "Installée à Chengdu, CLW sélectionne et importe les collections de maisons d’arts de la table d’Europe et d’ailleurs, développe leur distribution et les accompagne en Chine. Les arts de la table font ainsi entrer des savoir-faire du monde entier dans le quotidien des familles chinoises."
+  ],
+  "我们更关注器物进入日常后的长久陪伴。一只盘子，既能盛放家常一餐，也能分享周末甜品；经得起反复使用、长久珍惜，就是我们的选品标准。": [
+    "We look for pieces that will be part of everyday life for years. The same plate can hold a family meal or a dessert shared at the weekend. We choose pieces that stand up to regular use and that people will treasure for a long time.",
+    "Nous privilégions les objets qui accompagnent longtemps le quotidien. Une même assiette peut accueillir un plat familial ou un dessert à partager le week-end. Nous choisissons des pièces qui résistent à un usage répété et auxquelles on reste attaché."
+  ],
+  "我们扎根成都，由选品、渠道、电商、内容与视觉等专业成员共同组成，专注欧洲及海外餐具品牌在中国市场的长期运营。从品牌引进、渠道拓展到展厅体验和线上零售，我们以专业、细致的协作，让每一个品牌被正确理解，让每一件器物走进真实餐桌。": [
+    "Based in Chengdu, our team brings together specialists in buying, distribution, e-commerce, editorial content and visual design. We work with tableware brands from Europe and beyond over the long term in China. From introducing a brand and building its distribution network to welcoming showroom visitors and running online stores, we work together to convey each brand’s character and bring its pieces to everyday tables.",
+    "À Chengdu, notre équipe réunit des spécialistes des achats, de la distribution, du commerce en ligne, des contenus et de la création visuelle. Nous accompagnons dans la durée des maisons d’arts de la table d’Europe et d’ailleurs en Chine. Du lancement des marques au développement de leur distribution, du showroom à la vente en ligne, nous travaillons ensemble pour faire connaître chaque maison et donner à ses pièces une place à table."
+  ],
+  "Studio M’ 杯碟、Opinel 刀具、FILT 1860 网袋": [
+    "Studio M’ cups and saucers, Opinel knives and FILT 1860 net bags",
+    "Tasses et soucoupes Studio M’, couteaux Opinel et filets à provisions FILT 1860"
+  ],
+  "成都常陆屋商贸有限公司专注将欧洲及海外高品质餐桌器物引入中国。我们通过展会、成都展厅和线上渠道，让品牌工艺与真实餐桌场景被看见、体验和选择。": [
+    "Chengdu CLW Trading Co., Ltd. specialises in bringing fine tableware from Europe and beyond to China. At exhibitions, in our Chengdu showroom and online, we present each brand’s craftsmanship in real table settings so customers can explore the pieces and make their choices.",
+    "Chengdu CLW Trading Co., Ltd. est spécialisée dans l’importation en Chine d’articles de qualité pour la table, venus d’Europe et d’ailleurs. Sur les salons, dans notre showroom de Chengdu et en ligne, nous présentons le savoir-faire de chaque maison sur des tables dressées pour permettre à chacun de découvrir les pièces et de faire son choix."
   ]
 }
