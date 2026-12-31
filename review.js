@@ -43,16 +43,16 @@ if(page.startsWith('service-')&&page!=='service-events'){
 }
 if(page==='service-events')mark(one('.events-list'),'展会记录')
 marks.sort((a,b)=>a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1)
+if (!marks.length) return
 const nav=document.createElement('aside')
 nav.id='copy-review'
-nav.innerHTML='<div id="legend" hidden><b>已确认文案</b><p>红圈标出已确认保留的文案。</p><a href="index.html?review=1&lang=zh">首页</a>　<a href="about.html?review=1&lang=zh">关于我们</a>　<a href="contact.html?review=1&lang=zh">联系</a>　<a href="showroom.html?review=1&lang=zh">展厅</a></div><div class="controls"><button id="info">标注说明</button><button id="toggle">隐藏红圈</button><button id="next">下一处 · '+marks.length+'</button></div>'
+nav.innerHTML='<div id="legend" hidden><b>已确认文案</b><p>红框标出已确认保留的文案。</p><a href="index.html?review=1&lang=zh">首页</a>　<a href="about.html?review=1&lang=zh">关于我们</a>　<a href="contact.html?review=1&lang=zh">联系</a>　<a href="showroom.html?review=1&lang=zh">展厅</a></div><div class="controls"><button id="info">标注说明</button><button id="toggle">隐藏红框</button><button id="next">查看红框 · '+marks.length+'</button></div>'
 document.body.append(nav)
 const info=nav.querySelector('#legend'),next=nav.querySelector('#next')
 nav.querySelector('#info').onclick=()=>info.hidden=!info.hidden
 let i=-1
-function show(on){document.body.classList.toggle('hide-marks',!on);nav.querySelector('#toggle').textContent=on?'隐藏红圈':'显示红圈'}
+function show(on){document.body.classList.toggle('hide-marks',!on);nav.querySelector('#toggle').textContent=on?'隐藏红框':'显示红框'}
 nav.querySelector('#toggle').onclick=()=>show(document.body.classList.contains('hide-marks'))
-if(!marks.length){next.textContent='本页无标注';next.disabled=true}
 next.onclick=()=>{info.hidden=true;show(true);i=(i+1)%marks.length;marks.forEach(e=>e.classList.remove('reading'));marks[i].classList.add('reading');marks[i].scrollIntoView({block:'center',behavior:'instant'});next.textContent='下一处 · '+(i+1)+'/'+marks.length}
 
 nav.querySelector('.controls').insertAdjacentHTML('afterbegin','<a href="review-all.html" style="align-self:center;padding:4px">汇总</a>')
