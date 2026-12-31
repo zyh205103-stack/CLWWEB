@@ -148,8 +148,8 @@ window.clwText = {
     "Alice Li"
   ],
   "陆世琴": [
-    "Lulu Lu",
-    "Lulu Lu"
+    "Lulu",
+    "Lulu"
   ],
   "王洋": [
     "Yang Wang",
