@@ -1607,7 +1607,7 @@ window.clwText = {
     "#FrenchLiving　#HomeDecor　#InstaTableware",
     "#ArtDeVivreÀLaFrançaise　#Décoration　#ArtsDeLaTable"
   ],
-  "线下品牌体验店": ["Our brand showroom", "Notre espace de découverte"],
+  "品牌展示中心": ["Brand Showroom", "Espace de présentation des marques"],
   "沉浸式餐桌美学空间": ["An immersive experience of the art of the table", "Une immersion dans les arts de la table"],
   "线下品牌体验店｜沉浸式餐桌美学空间": [
     "Experience the art of the table in our store",

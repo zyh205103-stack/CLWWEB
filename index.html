@@ -407,7 +407,7 @@
 @media(min-width:901px){#services .case-photos,#services .partner-grid,#services .retail-preview{width:75%}}
 #services .home-case{width:100%;margin:0 auto;text-align:left;color:var(--ink)}
 #services .home-case+.home-case{margin-top:clamp(48px,6vw,84px)}
-#services .home-case h3{font-size:clamp(22px,2vw,26px);line-height:1.4;margin:0 0 12px;font-weight:400;letter-spacing:.02em}
+#services .home-case h3,#showroom .split-quote{font-family:var(--sans);word-spacing:normal;font-size:clamp(22px,2vw,26px);line-height:1.4;margin:0 0 12px;font-weight:400;letter-spacing:.02em}
 #services .home-case h3 span{font-size:15px;color:#7c242d}
 #services .home-case p,#services .home-case dl{max-width:none;line-height:1.8;margin:0;font-size:15px;text-wrap:pretty}
 #services .home-case dl{display:grid;grid-template-columns:5.8em 1fr;gap:6px 14px;font-size:13px;border-top:1px solid #d8d4ca;margin:14px 0 24px;padding-top:12px}
@@ -434,17 +434,18 @@
 @media(max-width:720px){.partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#main .partner-grid>div>img{height:52px;width:min(calc(var(--size)*.74),80%)}.partner-grid>div{min-height:128px;gap:10px}.partner-grid span{font-size:12px}}
 </style><style>#services{scroll-margin-top:167px}@media(max-width:768px){#services{scroll-margin-top:110px}}</style><style>.stats-grid.home-stats{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1050px){.stats-grid.home-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
 <link rel="stylesheet" href="clw-mobile.css">
-<script defer src="clw-text.js?v=showroom28"></script>
+<script defer src="clw-text.js?v=brandshowroom"></script>
 <script defer src="clw-ui.js?v=3"></script>
 <style>#showroom .split-quote { text-wrap: balance; word-break: auto-phrase; }</style>
 <style>
   #showroom { scroll-margin-top: 120px; }
   @media (max-width: 768px) { #showroom { scroll-margin-top: 52px; } }
   /* Match the two photographs' natural widths at a common height. */
-  #showroom .split-quote { font-weight:400; }
+
   #showroom .split-text { max-width: 54rem; margin-bottom:32px; }
-  #showroom .split-text h3 { margin:0 0 6px; color:var(--ink); font:500 clamp(18px,1.6vw,22px)/1.5 var(--serif); }
-  #showroom .split-text p { margin:0; }
+  #showroom .split-text h3 { margin:0 0 6px; color:var(--ink); font:500 18px/1.5 var(--sans); letter-spacing:normal; }
+  #showroom .split-text p { margin:0; font:400 15px/1.8 var(--sans); }
+  @media(max-width:680px){ #showroom .split-text p { font-size:16px; line-height:1.75; } }
   #showroom .split-media { grid-template-columns: 4fr 3fr; margin-bottom:24px; }
   #showroom .split-media figure { aspect-ratio: auto; min-width: 0; }
   #showroom .split-media img { display: block; height: auto; }
@@ -592,7 +593,7 @@
 
 <section class="section" id="showroom">
   <div class="container">
-    <h2 class="split-quote">线下品牌体验店</h2>
+    <h2 class="split-quote">品牌展示中心</h2>
     <div class="split-text">
       <h3>沉浸式餐桌美学空间</h3>
       <p>以真实餐桌场景为核心，打造线下品牌体验空间，集中呈现 SABRE&nbsp;PARIS、Cutipol、Costa&nbsp;Nova 等欧洲及海外品牌的餐具、陶瓷、玻璃器皿与餐厨好物。</p>
