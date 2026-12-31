@@ -426,6 +426,19 @@
     #showroom { grid-template-columns: 1fr; gap: 12px; }
   }
 </style>
+<style>
+/* Match the adjacent studio backdrops while keeping the white shirt clear. */
+.team-photo--jiajia { isolation:isolate }
+.team-photo--jiajia::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:#f6f3ed;
+  mix-blend-mode:darken;
+  clip-path:polygon(0 0,100% 0,100% 81%,83% 76%,70% 68%,70% 25%,30% 25%,30% 71%,0 82%);
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文 / Skip to content</a>
@@ -564,7 +577,7 @@
           <div class="team-photo"><img class="staff-new" src="img/team/liang-long.webp" style="--size:115%;--offset:4%" alt="龙亮" loading="lazy" /></div>
           <figcaption>Liang Long <span class="staff-role">- 旗舰店店长</span><span class="staff-bio">深耕电商十一年，熟悉部门各环节与平台玩法。喜欢研究新规则、新工具，也愿意把经验拆开和团队分享。不同类目有不同节奏，保持好奇，才能一直跟得上。</span></figcaption>
         </figure>
-        <figure class="team-card"><div class="team-photo"><img class="staff-new" style="inset:0;width:100%;height:100%;transform:none;object-fit:cover;object-position:center top" src="img/team/jiajia-portrait.jpg" alt="佳佳" loading="lazy" /></div><figcaption>Jiajia <span class="staff-role">- 品牌主播</span><span class="staff-bio">我负责 Sabre Paris 的小红书直播。在直播间，我会拿起刀叉，讲讲品牌故事和每款餐具的特点，演示不同的餐桌搭配，也回答大家关于选购的问题，帮助顾客挑到合适的餐具并下单。</span></figcaption></figure>
+        <figure class="team-card"><div class="team-photo team-photo--jiajia"><img class="staff-new" style="inset:0;width:100%;height:100%;transform:none;object-fit:cover;object-position:center top" src="img/team/jiajia-portrait.jpg" alt="佳佳" loading="lazy" /></div><figcaption>Jiajia <span class="staff-role">- 品牌主播</span><span class="staff-bio">我负责 Sabre Paris 的小红书直播。在直播间，我会拿起刀叉，讲讲品牌故事和每款餐具的特点，演示不同的餐桌搭配，也回答大家关于选购的问题，帮助顾客挑到合适的餐具并下单。</span></figcaption></figure>
         <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:121%;--offset:-1%" src="img/team/tang-dingxiang.png" alt="唐鼎翔" loading="lazy" /></div><figcaption>Dingxiang Tang <span class="staff-role">- 运营助理</span><span class="staff-bio">负责协助运营处理店铺日常运营工作，学习运营知识，注重细节与效率，目标是成为一名独当一面的优秀运营。</span></figcaption></figure>
         <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:111%;--offset:-1%" src="img/team/yang-jiao.png" alt="杨娇" loading="lazy" /></div><figcaption>Jiao Yang</figcaption></figure>
         <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:96%;--offset:5%" src="img/team/xiaoyuan.png" alt="小原" loading="lazy" /></div><figcaption>Xiaoyuan</figcaption></figure>
