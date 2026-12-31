@@ -571,17 +571,9 @@ window.clwText = {
     "– IT sales",
     "– Vente de matériel informatique"
   ],
-  "2021年加入，负责国内销售，深耕网络设备领域。熟悉市场拓展、客户运营与订单转化，也统筹仓储、库存和进出口协助，习惯把每一段流程跟到底，让合作更扎实。": [
-    "I joined in 2021 to handle domestic sales of networking equipment. I develop accounts and follow orders through to delivery, coordinating warehousing, inventory and import and export support along the way.",
-    "Depuis 2021, je m’occupe des ventes de matériel réseau en Chine. Je développe la clientèle, suis les commandes et coordonne le stockage, les stocks et les formalités d’import-export."
-  ],
   "- 电商设计": [
     "– E-commerce designer",
     "– Graphiste e-commerce"
-  ],
-  "从事视觉设计多年，关注餐桌美学与家居质感。习惯从材质和使用场景出发组织画面，排版干净、色彩克制，让器物本身成为主角，也让画面更耐看。": [
-    "I’ve spent years designing images for the home and table. I start with the material and how the piece is used. Simple layouts and a restrained palette give each object room to speak.",
-    "Depuis plusieurs années, je crée des visuels pour la maison et la table. Je pars des matières et des gestes du quotidien. Une mise en page sobre et des couleurs discrètes laissent toute sa place à l’objet."
   ],
   "- IT 技术": [
     "– IT specialist",
@@ -595,49 +587,21 @@ window.clwText = {
     "– Wholesale sales",
     "– Vente aux professionnels"
   ],
-  "负责渠道销售，从拓新、意向转化到报价、履约与售后，习惯把一次合作跟到落地。也参与展会、团购代发和海外品牌选品、订货、清关，让每一次交付都更稳、更长久。": [
-    "I work with retail partners from the first conversation through quotes, delivery and after-sales care. I also help with exhibitions, group purchases, direct shipping, overseas sourcing, orders and customs clearance.",
-    "J’accompagne les revendeurs du premier contact au service après-vente, en passant par le devis et la livraison. Je participe aussi aux salons, aux achats groupés, aux expéditions directes, à la sélection de marques étrangères, aux commandes et au dédouanement."
-  ],
   "- 电商客服": [
     "– Customer care",
     "– Service client en ligne"
-  ],
-  "在电商行业十余年，做过售前咨询、履约跟进与售后处理。习惯先听见对方的着急，再解决问题，也希望通过一次次沟通，让顾客感受到被理解、被认真对待。": [
-    "In over ten years of online retail, I’ve advised shoppers, tracked orders and handled after-sales enquiries. I listen first to understand what’s worrying someone, then find a solution. I want every customer to feel heard.",
-    "Depuis plus de dix ans dans la vente en ligne, je conseille les clients, suis leurs commandes et assure le service après-vente. Avant de proposer une solution, je prends le temps de comprendre ce qui les préoccupe."
-  ],
-  "负责代理品牌渠道运营与客户关系，熟悉客户开发、对账结算、售后支持，也统筹团购、代发、展会和订货、定价、到岸核算。习惯用数据把事情说清楚，让供应与体验都更稳定。": [
-    "I manage our relationships with retail partners, from opening accounts and reconciling payments to after-sales care. I also coordinate group purchases, direct shipping, exhibitions, orders and pricing. I use landed costs and sales data to plan supply.",
-    "Je gère les relations avec nos revendeurs, de la prospection au suivi des règlements et au service après-vente. Je coordonne aussi les achats groupés, les expéditions directes, les salons, les commandes, les tarifs et le calcul des coûts à l’arrivée."
-  ],
-  "2021年加入团队，负责IT销售。喜欢和海外客户沟通，也享受开拓新市场的过程。始终相信热爱不是口号，而是愿意多问一句、多走一步，把事情做得更远。": [
-    "I joined the IT sales team in 2021. I enjoy talking to customers abroad and exploring new markets. For me, enthusiasm shows in asking one more question and following up on the answer.",
-    "J’ai rejoint l’équipe commerciale informatique en 2021. J’aime échanger avec les clients à l’étranger et découvrir de nouveaux marchés. Mon enthousiasme se traduit souvent par une question de plus et le temps pris pour en suivre la réponse."
   ],
   "- 流媒体运营": [
     "– Streaming & content",
     "– Contenus et diffusion en direct"
   ],
-  "负责进口品牌的流媒体运营，熟悉内容种草、店铺管理及达人和自播渠道。相信好内容不是硬推，而是让人先产生兴趣，再用内容、服务和体验，把品牌慢慢做起来。": [
-    "I manage content and live shopping for imported brands, working with creators and our own presenters. I want people to discover something they like, then have a good experience in the shop and with our team.",
-    "Je gère les contenus et les ventes en direct de marques importées, avec des créateurs et nos équipes. J’aime éveiller la curiosité puis prolonger cette découverte par un accueil attentif en boutique et un suivi soigné."
-  ],
   "- 电商运营": [
     "– E-commerce operations",
     "– Gestion e-commerce"
   ],
-  "有十三年电商平台运营经验，熟悉从 0 到 1 起店和老店盘活。擅长付费投放与店铺增长，也更在意一家店能不能持续增长，把每一步做扎实，让增长可以重复。": [
-    "Over 13 years in e-commerce, I’ve opened new stores and helped established ones regain momentum. I manage paid campaigns and look for ways to sustain growth over time.",
-    "En treize ans de commerce en ligne, j’ai lancé de nouvelles boutiques et relancé des enseignes existantes. Je pilote les campagnes payantes et cherche ce qui permet à une boutique de progresser durablement."
-  ],
   "- 旗舰店店长": [
     "– Flagship store manager",
     "– Responsable de la boutique officielle"
-  ],
-  "深耕电商十一年，熟悉部门各环节与平台玩法。喜欢研究新规则、新工具，也愿意把经验拆开和团队分享。不同类目有不同节奏，保持好奇，才能一直跟得上。": [
-    "I’ve worked in e-commerce for eleven years. I enjoy exploring new tools and platform rules and sharing what I learn with the team. Each category has its own rhythm, which keeps me curious.",
-    "Je travaille dans le commerce en ligne depuis onze ans. J’aime explorer les nouveaux outils, suivre les règles des plateformes et partager mes découvertes avec l’équipe. Chaque catégorie a son rythme et nourrit ma curiosité."
   ],
   "- 运营助理": [
     "– Operations assistant",
@@ -1742,5 +1706,53 @@ window.clwText = {
   "成都常陆屋商贸有限公司专注将欧洲及海外高品质餐桌器物引入中国。我们通过展会、成都展厅和线上渠道，让品牌工艺与真实餐桌场景被看见、体验和选择。": [
     "Chengdu CLW Trading Co., Ltd. specialises in bringing fine tableware from Europe and beyond to China. At exhibitions, in our Chengdu showroom and online, we present each brand’s craftsmanship in real table settings so customers can explore the pieces and make their choices.",
     "Chengdu CLW Trading Co., Ltd. est spécialisée dans l’importation en Chine d’articles de qualité pour la table, venus d’Europe et d’ailleurs. Sur les salons, dans notre showroom de Chengdu et en ligne, nous présentons le savoir-faire de chaque maison sur des tables dressées pour permettre à chacun de découvrir les pièces et de faire son choix."
+  ],
+  "资深视觉设计从业者，关注餐桌美学与家居质感，习惯从产品材质与使用场景出发组织画面；排版干净、色彩克制，让餐具与器物本身成为画面焦点。": [
+    "As an experienced visual designer, I focus on table settings and the textures that give a home its character. I start with each product’s materials and how it is used. Clean layouts and a restrained palette keep the pieces themselves in focus.",
+    "Mon travail de conception visuelle s’inspire des arts de la table et des matières qui donnent du caractère à un intérieur. Je compose chaque image à partir des matériaux et des usages de l’objet. Une mise en page épurée et une palette sobre laissent toute leur place aux pièces présentées."
+  ],
+  "21年入职 passion (热爱，热情） 我始终将「以热爱驱动前行」作为自己的工作信条。市场的变革和开拓，让我对接的海外客户保持着良好的沟通，开拓全球市场的热忱也在每一场国际商务对接中愈发炽热。我始终相信，对事业的热爱是最持久的动力，未来我也将带着这份热忱持续探索新的业务边界，在不断突破中实现个人与团队的共同成长。": [
+    "I joined CLW in 2021. Passion has guided my work ever since. As markets evolve and we reach new ones, I stay in close contact with our overseas clients. Each conversation with an international partner deepens my enthusiasm for developing our business worldwide. I believe that loving what you do is the most lasting source of motivation. I want to keep exploring new opportunities and grow alongside my team.",
+    "J’ai rejoint CLW en 2021. La passion guide mon travail depuis mes débuts. À mesure que les marchés évoluent et que nous en explorons de nouveaux, je reste en contact étroit avec nos clients à l’étranger. Chaque échange avec un partenaire international renforce mon envie de développer notre activité dans le monde. Pour moi, aimer son métier reste la motivation la plus durable. Je souhaite continuer à explorer de nouvelles pistes et à progresser avec mon équipe."
+  ],
+  "2021年加入团队，国内销售，深耕网络设备领域，拥有扎实的市场拓展与客户运营能力；订单转化表现优异，收获众多客户认可；统筹仓储收发存、库存管理及进出口协助，实现销售业务高效闭环。": [
+    "I joined the team in 2021 and work in domestic sales, specialising in networking equipment. I develop new markets, manage client relationships and turn enquiries into orders, earning the trust of many clients. I also coordinate warehouse receipts, storage, dispatch and inventory, and assist with imports and exports to keep orders moving smoothly.",
+    "J’ai rejoint l’équipe en 2021 pour développer les ventes de matériel réseau en Chine. Je prospecte de nouveaux marchés, entretiens les relations clients et transforme les demandes en commandes, ce qui m’a valu la confiance de nombreux clients. Je coordonne aussi les réceptions, le stockage, les expéditions et les inventaires, et j’apporte mon appui aux opérations d’import-export."
+  ],
+  "扎根电商领域十余年，职能覆盖售前咨询、履约跟进、售后风险闭环全链路。始终将「以共情化解矛盾，以温度承接信任」作为自己的工作信条，在解决问题的同时为顾客带去情绪价值，在一次次沟通里打磨服务能力，与团队并肩守住服务口碑，持续探索服务新的可能性。": [
+    "I have worked in e-commerce for over a decade, from answering pre-sale enquiries and tracking orders to resolving after-sales issues. My guiding principle is to ease tensions through empathy and earn trust through warmth. I want customers to feel heard as we solve their problems. Every conversation helps me improve, and I work with the team to maintain our reputation and find new ways to serve customers.",
+    "Depuis plus de dix ans dans le commerce en ligne, je conseille les clients avant l’achat, suis leurs commandes et veille à la résolution des problèmes après la vente. Mon principe est de désamorcer les tensions par l’empathie et de cultiver la confiance par un accueil chaleureux. Je tiens à ce que chacun se sente écouté. Chaque échange m’aide à progresser et à imaginer avec l’équipe de nouvelles façons de préserver la qualité de notre service."
+  ],
+  "负责代理品牌渠道运营与客户关系管理，统筹客户开发维系、需求对接、对账结算与售后支持；协同团购、代发、展会及外部合作资源；负责多品牌订货计划、定价测算、到岸核算与建档入库，输出销售及库存数据报告，并支持店铺与仓库日常运营。以细致的数据管理、跨渠道协调与客户服务能力，助力品牌供应稳定、客户体验提升与业务转化。": [
+    "I manage distribution channels and client relationships for the brands we represent, from prospecting and understanding client needs to reconciling accounts, settling payments and providing after-sales support. I coordinate group orders, drop shipping, trade shows and external partnerships. I also plan orders across brands, calculate prices and landed costs, register incoming stock, report on sales and inventory, and support our stores and warehouse. Careful coordination helps keep products available and turn enquiries into orders.",
+    "Je gère les circuits de distribution et les relations clients des marques que nous représentons, de la prospection au suivi des besoins, des comptes, des règlements et du service après-vente. Je coordonne les achats groupés, les expéditions directes, les salons et les partenariats. Je planifie les commandes de plusieurs marques, calcule les prix et les coûts rendus, enregistre les entrées en stock et prépare les rapports de ventes et de stocks. J’accompagne les boutiques et l’entrepôt pour assurer la disponibilité des produits et faciliter les achats."
+  ],
+  "负责小红书账号与店铺整体运营工作，重点开展达人商务对接合作，统筹品牌线上推广布局。同步管理多个海外品牌订货规划、成本核算、清关入库等全链路供应链工作，并在展会中承担现场支援与执行保障。具备内容运营与供应链管理的复合经验，善于多任务并行，多维度助力品牌发展。": [
+    "I manage our Xiaohongshu account and store, with a focus on creator partnerships and online brand promotion. I also coordinate purchasing for several international brands, from planning orders and calculating costs to customs clearance and warehouse intake. At trade shows, I help run operations on site. My experience in both content and supply chain management helps me coordinate these activities as our brands grow.",
+    "Je gère notre compte et notre boutique sur Xiaohongshu, en particulier les partenariats avec les créateurs de contenu et la promotion des marques en ligne. Pour plusieurs marques étrangères, je planifie les commandes, calcule les coûts et suis le dédouanement et la réception en entrepôt. Je participe aussi à l’organisation des salons sur place. Ma double expérience en gestion de contenu et en logistique me permet de coordonner ces activités au service des marques."
+  ],
+  "渠道拓新与客户全周期运营，推进意向客户转化，统筹渠道、团购代发业务的报价、履约、结算及售后；参与展会营销与现场意向客户促成长线合作；兼顾多个海外品牌的调研选品、订货规划、成本核算、清关入库、产品推广与数据复盘，定制业务对接。": [
+    "I develop new distribution channels and guide prospective clients from their first enquiry to a lasting partnership. I coordinate quotes, fulfilment, settlement and after-sales service for distribution, group orders and drop shipping. I also follow up with prospects at trade shows. For several international brands, I research and select products, plan orders, calculate costs, oversee customs clearance and stock intake, promote products, review results and handle custom requests.",
+    "Je développe de nouveaux circuits de distribution et accompagne les prospects du premier contact à une collaboration durable, notamment lors des salons. Je coordonne les devis, les livraisons, les règlements et le service après-vente pour les distributeurs, les achats groupés et les expéditions directes. Pour plusieurs marques étrangères, je sélectionne les produits, planifie les commandes et suis les coûts, le dédouanement et les entrées en stock. Je m’occupe aussi de la promotion, de l’analyse des résultats et des demandes sur mesure."
+  ],
+  "负责进口品牌的小红书全域运营，涵盖内容种草、店铺运营管理及达人/自播渠道拓展，以优质内容与服务体验推动品牌声量与销量双增。": [
+    "I manage the Xiaohongshu presence of our imported brands, from creating content that helps customers discover products to running stores, building creator partnerships and developing our own livestreams. I aim to grow both brand awareness and sales through thoughtful content and attentive service.",
+    "Je gère la présence de nos marques importées sur Xiaohongshu. Je crée des contenus pour faire découvrir les produits, pilote les boutiques et développe les partenariats avec les créateurs ainsi que nos propres ventes en direct. Je mise sur la qualité des contenus et du service pour accroître la notoriété des marques et leurs ventes."
+  ],
+  "深耕电商11年，熟悉电商部门的各个环节的流程思路，擅长跟进电商玩法，操作与时俱进。对各类目的玩法有自己独到见解。": [
+    "In eleven years in e-commerce, I have worked across the different stages of online retail. I follow changes in how platforms work and adapt our day-to-day practices accordingly. Each product category calls for its own approach, and I have developed a distinct perspective on what works for each one.",
+    "En onze ans dans le commerce en ligne, j’ai acquis une connaissance approfondie des méthodes de travail de chaque équipe. Je suis les évolutions des plateformes et j’adapte nos pratiques en conséquence. Au fil des années, j’ai développé une approche propre à chaque catégorie de produits."
+  ],
+  "电商运营，13年电商平台操盘经验，擅长结合平台最新玩法提高店铺GMV，熟悉从 0-1 起店及老店盘活，擅长付费投放与店铺GMV增长。": [
+    "I have thirteen years of experience managing e-commerce stores. I use new platform features to grow the value of sales, launch stores from scratch and revitalise established ones. I specialise in paid advertising and growing gross merchandise value (GMV).",
+    "Depuis treize ans, je pilote des boutiques en ligne. Je m’appuie sur les nouvelles fonctionnalités des plateformes pour développer les ventes, lancer des boutiques de zéro et relancer des enseignes existantes. Mes spécialités sont les campagnes publicitaires payantes et la croissance du volume brut des ventes (GMV)."
+  ],
+  "- 电商仓储": [
+    "- E-commerce Fulfilment",
+    "- Logistique e-commerce"
+  ],
+  "负责电商订单的拣货、复核与打包发货。出库前，逐件核对餐具的款式、颜色和数量，尤其留意同系列中容易混淆的规格。根据器物的材质和形状，分别做好防刮、缓冲和固定，让每一件餐具都能完好地送到顾客手中。": [
+    "I pick, check, pack and dispatch online orders. Before shipping, I verify the design, colour and quantity of each piece, paying particular attention to similar items in the same collection. I choose protective wrapping, cushioning and supports to suit each piece’s material and shape so it reaches the customer in perfect condition.",
+    "Je prépare, contrôle et expédie les commandes en ligne. Avant chaque envoi, je vérifie le modèle, la couleur et la quantité des articles, en prêtant une attention particulière aux pièces qui se ressemblent au sein d’une même collection. J’adapte les protections, le rembourrage et le calage à la matière et à la forme de chaque objet pour qu’il arrive en parfait état."
   ]
 }
