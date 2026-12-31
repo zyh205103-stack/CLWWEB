@@ -1754,5 +1754,13 @@ window.clwText = {
   "负责电商订单的拣货、复核与打包发货。出库前，逐件核对餐具的款式、颜色和数量，尤其留意同系列中容易混淆的规格。根据器物的材质和形状，分别做好防刮、缓冲和固定，让每一件餐具都能完好地送到顾客手中。": [
     "I pick, check, pack and dispatch online orders. Before shipping, I verify the design, colour and quantity of each piece, paying particular attention to similar items in the same collection. I choose protective wrapping, cushioning and supports to suit each piece’s material and shape so it reaches the customer in perfect condition.",
     "Je prépare, contrôle et expédie les commandes en ligne. Avant chaque envoi, je vérifie le modèle, la couleur et la quantité des articles, en prêtant une attention particulière aux pièces qui se ressemblent au sein d’une même collection. J’adapte les protections, le rembourrage et le calage à la matière et à la forme de chaque objet pour qu’il arrive en parfait état."
+  ],
+  "小袁": [
+    "Xiaoyuan",
+    "Xiaoyuan"
+  ],
+  "负责品牌小红书账号的日常运营，围绕餐桌美学与生活方式，开展内容策划、笔记创作及用户互动。善于从日常生活中捕捉搭配灵感，结合用户反馈与数据分析，持续优化内容方向，让更多人发现餐具背后的设计巧思与生活之美。": [
+    "I manage the brand’s Xiaohongshu account, planning and writing posts about table settings and everyday living and engaging with our readers. I draw styling ideas from daily life and use audience feedback and performance data to refine our content. My aim is to help more people discover the thoughtful design behind each piece of tableware and the beauty it brings to everyday life.",
+    "Je gère au quotidien le compte Xiaohongshu de la marque. Je prépare et rédige des publications sur les arts de la table et l’art de vivre, et j’échange avec notre communauté. Le quotidien m’inspire des idées d’associations, et les retours des lecteurs comme les données d’audience m’aident à affiner la ligne éditoriale. J’aime faire découvrir l’ingéniosité de chaque pièce et la beauté qu’elle apporte aux repas de tous les jours."
   ]
 }
