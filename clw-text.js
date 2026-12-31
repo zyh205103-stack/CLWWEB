@@ -124,8 +124,8 @@ window.clwText = {
     "Bingbing Luo"
   ],
   "代雅兵": [
-    "Yabing Dai",
-    "Yabing Dai"
+    "David Dai",
+    "David Dai"
   ],
   "钟婷": [
     "Tina Zhong",
