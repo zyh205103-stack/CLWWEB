@@ -434,14 +434,18 @@
 @media(max-width:720px){.partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#main .partner-grid>div>img{height:52px;width:min(calc(var(--size)*.74),80%)}.partner-grid>div{min-height:128px;gap:10px}.partner-grid span{font-size:12px}}
 </style><style>#services{scroll-margin-top:167px}@media(max-width:768px){#services{scroll-margin-top:110px}}</style><style>.stats-grid.home-stats{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1050px){.stats-grid.home-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
 <link rel="stylesheet" href="clw-mobile.css">
-<script defer src="clw-text.js"></script>
+<script defer src="clw-text.js?v=showroom28"></script>
 <script defer src="clw-ui.js?v=3"></script>
 <style>#showroom .split-quote { text-wrap: balance; word-break: auto-phrase; }</style>
 <style>
   #showroom { scroll-margin-top: 120px; }
   @media (max-width: 768px) { #showroom { scroll-margin-top: 52px; } }
   /* Match the two photographs' natural widths at a common height. */
-  #showroom .split-media { grid-template-columns: 4fr 3fr; }
+  #showroom .split-quote { font-weight:400; }
+  #showroom .split-text { max-width: 54rem; margin-bottom:32px; }
+  #showroom .split-text h3 { margin:0 0 6px; color:var(--ink); font:500 clamp(18px,1.6vw,22px)/1.5 var(--serif); }
+  #showroom .split-text p { margin:0; }
+  #showroom .split-media { grid-template-columns: 4fr 3fr; margin-bottom:24px; }
   #showroom .split-media figure { aspect-ratio: auto; min-width: 0; }
   #showroom .split-media img { display: block; height: auto; }
   @media (max-width: 680px) {
@@ -588,12 +592,15 @@
 
 <section class="section" id="showroom">
   <div class="container">
+    <h2 class="split-quote">线下品牌体验店</h2>
+    <div class="split-text">
+      <h3>沉浸式餐桌美学空间</h3>
+      <p>以真实餐桌场景为核心，打造线下品牌体验空间，集中呈现 SABRE&nbsp;PARIS、Cutipol、Costa&nbsp;Nova 等欧洲及海外品牌的餐具、陶瓷、玻璃器皿与餐厨好物。</p>
+    </div>
     <div class="split-media">
-      <figure><img src="img/store/storefront-warm.png" width="1672" height="941" alt="CLW 成都展厅" loading="lazy" /></figure>
+      <figure><img src="img/store/storefront-sabre.png" width="1672" height="941" alt="CLW 成都展厅" loading="lazy" /></figure>
       <figure><img src="./img/store/showroom-warm-wide.png" width="1448" height="1086" alt="CLW 展厅" loading="lazy" /></figure>
     </div>
-    <blockquote class="split-quote">线下品牌体验店｜沉浸式餐桌美学空间</blockquote>
-    <div class="split-text">以真实餐桌场景为核心，打造线下品牌体验空间，集中呈现 SABRE&nbsp;PARIS、Cutipol、Costa&nbsp;Nova 等欧洲及海外品牌的餐具、陶瓷、玻璃器皿与餐厨好物。</div>
     <p><a class="btn" href="contact.html">预约到访</a></p>
   </div>
 </section>
