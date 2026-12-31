@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>关于 CLW — CLW</title>
-<meta name="description" content="CLW 是一家位于成都的餐桌与生活方式品牌代理公司。" />
+<meta name="description" content="常陆屋 CLW 在中国成都与法国兰斯两地工作，专注餐具采购与品牌推广。" />
 <meta property="og:title" content="关于 CLW — CLW" />
-<meta property="og:description" content="CLW 是一家位于成都的餐桌与生活方式品牌代理公司。" />
+<meta property="og:description" content="常陆屋 CLW 在中国成都与法国兰斯两地工作，专注餐具采购与品牌推广。" />
 <meta property="og:image" content="./img/hero.jpg" />
 <link rel="stylesheet" href="style.css" />
 <link rel="stylesheet" href="type-tight.css" />
@@ -394,27 +394,14 @@
 #main .team-card figcaption{display:block;flex:1;margin:0;background:#f1e4d6;color:#722732;text-align:center;padding:16px clamp(12px,1.2vw,22px) 20px;font:600 17px/1.5 Arial,sans-serif}
 #main .team-card figcaption .staff-role{display:inline-block;margin:0;color:inherit;font:400 14px/1.6 sans-serif}
 #main .staff-bio{display:block;margin-top:9px;color:#483a34;font:400 14px/1.8 sans-serif;text-wrap:pretty}
-@media(max-width:680px){#main .team-card figcaption{font-size:15px;padding:11px 9px 14px}#main .staff-role,#main .staff-bio{font-size:13px}#main .staff-bio{line-height:1.65}}@media(max-width:680px){#main .team-grid--page{column-gap:12px}}</style><style>.copy-title{display:block;font-size:clamp(24px,5vw,68px);line-height:1.26;letter-spacing:0;white-space:nowrap}.h1-light .copy-title{font-size:clamp(24px,3.6vw,48px)}.stat .stat-num{display:block;font-size:clamp(22px,2.6vw,40px);line-height:1.25}.stat-desc,.hero-lede,.split-text,.about-copy,.contact-side,.page-hero-note{line-height:1.8;text-wrap:pretty;word-break:auto-phrase}@media(max-width:600px){.copy-title{font-size:min(8vw,36px)}}</style><style>.team-grid .team-photo img.staff-new{width:var(--size);left:50%;transform:translateX(-50%);top:var(--offset);height:auto}</style><style>@media(min-width:1024px){#main .team-grid--page{grid-template-columns:repeat(4,minmax(0,1fr))}}</style><link rel="stylesheet" href="clw-mobile.css">
-<script defer src="clw-text.js?v=xiaoyuan"></script>
-<script defer src="clw-ui.js?v=3"></script>
+@media(max-width:680px){#main .team-card figcaption{font-size:15px;padding:11px 9px 14px}#main .staff-role,#main .staff-bio{font-size:13px}#main .staff-bio{line-height:1.65}}@media(max-width:680px){#main .team-grid--page{column-gap:12px}}</style><style>.copy-title{display:block;font-size:clamp(24px,5vw,68px);line-height:1.26;letter-spacing:0;white-space:nowrap}.h1-light .copy-title{font-size:clamp(24px,3.6vw,48px)}.stat .stat-num{display:block;font-size:clamp(22px,2.6vw,40px);line-height:1.25}.stat-desc,.hero-lede,.split-text,.about-copy,.contact-side,.page-hero-note{line-height:1.8;text-wrap:pretty;word-break:auto-phrase}@media(max-width:600px){.copy-title{font-size:min(8vw,36px)}}</style><style>.team-grid .team-photo img.staff-new{width:var(--size);left:50%;transform:translateX(-50%);top:var(--offset);height:auto}</style><style>@media(min-width:1024px){#main .team-grid--page{grid-template-columns:repeat(4,minmax(0,1fr))}}</style><link rel="stylesheet" href="clw-mobile.css?v=meeting1">
+<script defer src="clw-text.js?v=meeting1"></script>
+<script defer src="clw-ui.js?v=meeting1"></script>
 <style>.page-hero-note,.section-note { text-wrap: balance; } .section-note { max-width: 54rem; margin-inline: auto; line-height: 1.8; }</style>
 <style>
   html:lang(zh).about-full-width .page-hero h1 .copy-title br { display: none; }
 </style>
-<script>
-  (() => {
-    const fullscreen = window.matchMedia('(display-mode: fullscreen)');
-    function updateAboutTitle() {
-      // Allow for the browser frame when the desktop window is maximized.
-      const maximized = screen.availWidth > 0 && window.innerWidth >= screen.availWidth - 16;
-      document.documentElement.classList.toggle('about-full-width',
-        window.innerWidth >= 1024 && (maximized || fullscreen.matches || !!document.fullscreenElement));
-    }
-    updateAboutTitle();
-    window.addEventListener('resize', updateAboutTitle);
-    document.addEventListener('fullscreenchange', updateAboutTitle);
-  })();
-</script>
+
 <style>
   #showroom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; scroll-margin-top: 190px; }
   #showroom figure { margin: 0; min-width: 0; }
@@ -434,20 +421,20 @@
   <div class="container header-in">
     <a class="logo" href="index.html" aria-label="CLW — Arts de la Table Depuis 2015"><img class="clw-badge-img" src="img/logos/clw-badge-header.svg?v=red1224" alt="CLW Arts de la Table Depuis 2015" /></a>
     <nav class="nav">
-      <a href="about.html" class="is-active"><span class="zh">关于</span><span class="en">About</span></a>
-      <a href="index.html#brands"><span class="zh">品牌</span><span class="en">Brands</span></a>
-      <a href="index.html#services"><span class="zh">服务</span><span class="en">Services</span></a>
-      <a href="contact.html"><span class="zh">联系</span><span class="en">Contact</span></a>
+      <a href="about.html" class="is-active"><span class="zh">关于我们</span><span class="en">About</span></a>
+      <a href="index.html#brands"><span class="zh">品牌精选</span><span class="en">Brands</span></a>
+      <a href="index.html#services"><span class="zh">专业服务</span><span class="en">Services</span></a>
+      <a href="contact.html"><span class="zh">合作联系</span><span class="en">Contact</span></a>
     </nav>
     <div class="header-tools">
       <span class="lang">中 / EN</span>
       <details class="mnav">
         <summary aria-label="菜单">菜单</summary>
         <div class="mnav-panel">
-        <a href="about.html"><span class="zh">关于</span><span class="en">About</span></a>
-        <a href="index.html#brands"><span class="zh">品牌</span><span class="en">Brands</span></a>
-        <a href="index.html#services"><span class="zh">服务</span><span class="en">Services</span></a>
-        <a href="contact.html"><span class="zh">联系</span><span class="en">Contact</span></a>
+        <a href="about.html"><span class="zh">关于我们</span><span class="en">About</span></a>
+        <a href="index.html#brands"><span class="zh">品牌精选</span><span class="en">Brands</span></a>
+        <a href="index.html#services"><span class="zh">专业服务</span><span class="en">Services</span></a>
+        <a href="contact.html"><span class="zh">合作联系</span><span class="en">Contact</span></a>
         </div>
       </details>
     </div>
@@ -458,26 +445,19 @@
 <section class="page-hero">
   <div class="container">
     <p class="crumb">首页 / 关于</p>
-    <h1><span class="copy-title">立足成都，<br>甄选世界美器</span></h1>
-    <div class="page-hero-note">常陆屋 CLW 扎根成都，专注欧洲及海外餐具品牌在中国市场的选品引进、渠道拓展与品牌运营。以餐桌美学为纽带，连接世界匠心与中国家庭日常。</div>
+    <h1><span class="copy-title">专注餐桌器物<br>珍惜一日三餐</span></h1>
+    <div class="page-hero-note">常陆屋的同事在中国成都和法国兰斯两地工作。一边走访工坊，一边听取国内店主和使用者的意见，一起挑选适合日常用的餐具。</div>
   </div>
 </section>
 
-<section class="section">
-  <div class="container">
-    <div class="hero-pair" id="showroom">
-      <figure><img src="img/store/showroom-longtable-warm.png" width="1672" height="941" alt="CLW 展厅" loading="lazy" /></figure>
-      <figure><img src="img/store/showroom-flowers-warm.png" width="1672" height="941" alt="CLW 展厅陈列" loading="lazy" /></figure>
-    </div>
-  </div>
-</section>
+
 
 <section class="section section-alt">
   <div class="container about-block">
     <h2 class="section-title">我们是谁 / Who we are</h2>
     <div class="about-copy">
-      <div class="body-lg">成都常陆屋商贸有限公司专注将欧洲及海外高品质餐桌器物引入中国。我们通过展会、成都展厅和线上渠道，让品牌工艺与真实餐桌场景被看见、体验和选择。</div>
-      <div class="body">我们更关注器物进入日常后的长久陪伴。一只盘子，既能盛放家常一餐，也能分享周末甜品；经得起反复使用、长久珍惜，就是我们的选品标准。</div>
+      <div class="body-lg">自 2015 年起，常陆屋就与欧洲餐具品牌往来。看样时，我们常常会问，瓷盘的花纹是怎样印上去的，织一条茶巾又要经过几道工序？</div>
+      <div class="body">回到餐桌上，我们也在意盘子好不好端，几只叠起来是否好收。能盛家常饭，也能装周末烤的小点心，日子久了还愿意常用，这样的器物值得留下。</div>
     </div>
   </div>
 </section>
@@ -485,34 +465,18 @@
 <section class="stats-band">
   <div class="container">
     <div class="stats-grid">
-        <div class="stat">
-          <p class="stat-label">展厅 Showroom</p>
-          <span class="stat-num">成都</span>
-          <div class="stat-desc">可预约看样</div>
-        </div>
-        <div class="stat">
-          <p class="stat-label">品牌来源 Origins</p>
-          <span class="stat-num">法国与日本</span>
-          <div class="stat-desc">餐具、厨具与织物</div>
-        </div>
-        <div class="stat">
-          <p class="stat-label">工作 Work</p>
-          <span class="stat-num">选品与零售</span>
-          <div class="stat-desc">从样品到店铺</div>
-        </div>
-        <div class="stat">
-          <p class="stat-label">渠道 Channels</p>
-          <span class="stat-num">门店与餐厅</span>
-          <div class="stat-desc">选品与订货咨询</div>
-        </div>
+        <div class="stat"><p class="stat-label">中法两地</p><span class="stat-num">成都与兰斯</span><div class="stat-desc">在法国看样，在中国听取客户意见</div></div>
+        <div class="stat"><p class="stat-label">采购地区</p><span class="stat-num">以欧洲为主</span><div class="stat-desc">也选日本餐瓷</div></div>
+        <div class="stat"><p class="stat-label">日常工作</p><span class="stat-num">选品与推广</span><div class="stat-desc">从工坊看样到展厅陈列</div></div>
+        <div class="stat"><p class="stat-label">合作伙伴</p><span class="stat-num">门店与餐厅</span><div class="stat-desc">选品、订货与补货</div></div>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <h2 class="section-title">团队 / Our team</h2>
-    <div class="section-note">我们扎根成都，由选品、渠道、电商、内容与视觉等专业成员共同组成，专注欧洲及海外餐具品牌在中国市场的长期运营。从品牌引进、渠道拓展到展厅体验和线上零售，我们以专业、细致的协作，让每一个品牌被正确理解，让每一件器物走进真实餐桌。</div>
+    <h2 class="section-title">团队成员 / Our team</h2>
+    <div class="section-note">做海外采购的同事带回样品，做陈列和摄影的同事摆好一桌，负责推广和客户服务的同事再把大家的使用感受带回来。一只碗盛上热汤后端起来是否顺手，也是下次看样时值得留心的事。</div>
     <div class="team-grid team-grid--page">
         <figure class="team-card">
           <div class="team-photo"><img class="max-portrait" src="img/team/max-portrait.png" alt="Max" loading="lazy" /></div>
@@ -520,7 +484,7 @@
         </figure>
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/isabel-zou.webp" style="--size:120%;--offset:-1%" alt="邹艳容" loading="lazy" /></div>
-          <figcaption>Isabel Zou <span class="staff-role">- IT 销售</span><span class="staff-bio">2021年加入团队，国内销售，深耕网络设备领域，拥有扎实的市场拓展与客户运营能力；订单转化表现优异，收获众多客户认可；统筹仓储收发存、库存管理及进出口协助，实现销售业务高效闭环。</span></figcaption>
+          <figcaption>Isabel Zou <span class="staff-role">- IT 销售</span><span class="staff-bio">2021 年加入团队，负责国内网络设备销售。我跟进客户需求和订单，也协调仓库收发货、库存盘点和进出口事宜。客户问起一批货的去向时，我希望能把每个环节都说清楚。</span></figcaption>
         </figure>
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/bingbing-luo.webp" style="--size:99%;--offset:2%" alt="罗冰冰" loading="lazy" /></div>
@@ -528,55 +492,55 @@
         </figure>
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/yabing-dai.webp" style="--size:98%;--offset:3%" alt="代雅兵" loading="lazy" /></div>
-          <figcaption>David Dai <span class="staff-role">- IT 技术</span><span class="staff-bio">在IT技术保障与技术攻关中，可靠与担当至关重要。无论是推动关键技术落地，还是主导核心技术环节的突破，我都坚持以“责任与担当”作为工作准则。面对复杂技术问题与业务挑战，回归技术本质，以严谨的执行与主动的响应，确保技术工作的高质量交付，持续提升整体技术效能。</span></figcaption>
+          <figcaption>David Dai <span class="staff-role">- IT 技术</span><span class="staff-bio">我负责 IT 技术支持和技术难题的处理。遇到故障，先弄清哪些同事的工作受到了影响，尽快恢复使用，再查明原因。对我来说，把问题跟到底，就是对同事和客户负责。</span></figcaption>
         </figure>
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/tina-zhong.webp" style="--size:116%;--offset:3%" alt="钟婷" loading="lazy" /></div>
-          <figcaption>Tina Zhong <span class="staff-role">- 渠道销售</span><span class="staff-bio">渠道拓新与客户全周期运营，推进意向客户转化，统筹渠道、团购代发业务的报价、履约、结算及售后；参与展会营销与现场意向客户促成长线合作；兼顾多个海外品牌的调研选品、订货规划、成本核算、清关入库、产品推广与数据复盘，定制业务对接。</span></figcaption>
+          <figcaption>Tina Zhong <span class="staff-role">- 渠道销售</span><span class="staff-bio">我从展会上认识新客户，也陪老客户看样、选品。平时负责渠道订货、团购和代发，跟进报价、交期、结算与售后，也参与海外采购、成本核算和清关入库。</span></figcaption>
         </figure>
 
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/nini-wu.webp" style="--size:109%;--offset:3%" alt="吴娅妮" loading="lazy" /></div>
-          <figcaption>Nini Wu <span class="staff-role">- 电商客服</span><span class="staff-bio">扎根电商领域十余年，职能覆盖售前咨询、履约跟进、售后风险闭环全链路。始终将「以共情化解矛盾，以温度承接信任」作为自己的工作信条，在解决问题的同时为顾客带去情绪价值，在一次次沟通里打磨服务能力，与团队并肩守住服务口碑，持续探索服务新的可能性。</span></figcaption>
+          <figcaption>Nini Wu <span class="staff-role">- 电商客服</span><span class="staff-bio">做电商客服十多年，从售前咨询到发货、退换货，我常常陪着顾客走完一笔订单。遇到问题，先听清楚顾客在意什么，再把能做的事和需要的时间说清楚。</span></figcaption>
         </figure>
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/daisy-dai.webp" style="--size:110%;--offset:3%" alt="代征兰" loading="lazy" /></div>
-          <figcaption>Daisy Dai <span class="staff-role">- 渠道销售</span><span class="staff-bio">负责代理品牌渠道运营与客户关系管理，统筹客户开发维系、需求对接、对账结算与售后支持；协同团购、代发、展会及外部合作资源；负责多品牌订货计划、定价测算、到岸核算与建档入库，输出销售及库存数据报告，并支持店铺与仓库日常运营。以细致的数据管理、跨渠道协调与客户服务能力，助力品牌供应稳定、客户体验提升与业务转化。</span></figcaption>
+          <figcaption>Daisy Dai <span class="staff-role">- 渠道销售</span><span class="staff-bio">我负责渠道客户的日常联系，跟进团购、代发、对账和售后。每次向海外品牌订货前，我都会对照销售记录和库存，再核算到岸成本，和门店、仓库一起安排补货。</span></figcaption>
         </figure>
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/ting-liu.webp" style="--size:110%;--offset:3%" alt="刘婷" loading="lazy" /></div>
-          <figcaption>Ting Liu <span class="staff-role">- 流媒体运营</span><span class="staff-bio">负责小红书账号与店铺整体运营工作，重点开展达人商务对接合作，统筹品牌线上推广布局。同步管理多个海外品牌订货规划、成本核算、清关入库等全链路供应链工作，并在展会中承担现场支援与执行保障。具备内容运营与供应链管理的复合经验，善于多任务并行，多维度助力品牌发展。</span></figcaption>
+          <figcaption>Meo <span class="staff-role">- 流媒体运营</span><span class="staff-bio">我负责品牌账号和店铺的日常运营，也和内容创作者一起策划推广。另一部分工作是跟进海外订货，核算成本，协调清关和入库。展会期间，我也到现场帮忙。</span></figcaption>
         </figure>
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/alice-li.webp" style="--size:105%;--offset:3%" alt="李亚莉" loading="lazy" /></div>
-          <figcaption>Alice Li <span class="staff-role">- IT 销售</span><span class="staff-bio">21年入职 passion (热爱，热情） 我始终将「以热爱驱动前行」作为自己的工作信条。市场的变革和开拓，让我对接的海外客户保持着良好的沟通，开拓全球市场的热忱也在每一场国际商务对接中愈发炽热。我始终相信，对事业的热爱是最持久的动力，未来我也将带着这份热忱持续探索新的业务边界，在不断突破中实现个人与团队的共同成长。</span></figcaption>
+          <figcaption>Alice Li <span class="staff-role">- IT 销售</span><span class="staff-bio">2021 年加入团队，负责海外客户的 IT 销售。开拓新市场时，我喜欢先听客户说说当地的需求。每一次往来，都让我对不同地区的生意多一分了解，也让我一直喜欢这份工作。</span></figcaption>
         </figure>
         
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/lulu-lu.webp" style="--size:125%;--offset:0%" alt="陆世琴" loading="lazy" /></div>
-          <figcaption>Lulu <span class="staff-role">- 流媒体运营</span><span class="staff-bio">负责进口品牌的小红书全域运营，涵盖内容种草、店铺运营管理及达人/自播渠道拓展，以优质内容与服务体验推动品牌声量与销量双增。</span></figcaption>
+          <figcaption>Lulu <span class="staff-role">- 流媒体运营</span><span class="staff-bio">我负责进口品牌的内容和店铺运营，也与创作者和直播同事一起准备选题。顾客看过一篇介绍后还想问什么，常常提醒我，下一次要把哪些细节拍得更清楚。</span></figcaption>
         </figure>
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/yang-wang.webp" style="--size:100%;--offset:1%" alt="王洋" loading="lazy" /></div>
-          <figcaption>Yang Wang <span class="staff-role">- 电商运营</span><span class="staff-bio">电商运营，13年电商平台操盘经验，擅长结合平台最新玩法提高店铺GMV，熟悉从 0-1 起店及老店盘活，擅长付费投放与店铺GMV增长。</span></figcaption>
+          <figcaption>Yang Wang <span class="staff-role">- 电商运营</span><span class="staff-bio">我做电商运营已有 13 年，参与过新店筹备，也接手过经营多年的店铺。我会对照广告投放和成交记录，看看顾客是怎样找到商品的，再调整店铺的推广安排。</span></figcaption>
         </figure>
         <figure class="team-card">
           <div class="team-photo"><img class="staff-new" src="img/team/liang-long.webp" style="--size:115%;--offset:4%" alt="龙亮" loading="lazy" /></div>
-          <figcaption>Liang Long <span class="staff-role">- 旗舰店店长</span><span class="staff-bio">深耕电商11年，熟悉电商部门的各个环节的流程思路，擅长跟进电商玩法，操作与时俱进。对各类目的玩法有自己独到见解。</span></figcaption>
+          <figcaption>Liang Long <span class="staff-role">- 旗舰店店长</span><span class="staff-bio">我做电商已有 11 年，熟悉店铺各岗位的日常工作。不同品类的顾客关心的事各不相同。我会留意平台规则的变化，和同事一起调整商品介绍与店铺活动。</span></figcaption>
         </figure>
-        <figure class="team-card"><div class="team-photo team-photo--jiajia"><img class="staff-new" style="--size:117%;--offset:-1.5%" src="img/team/jiajia-team.png" alt="佳佳" loading="lazy" /></div><figcaption>Jiajia <span class="staff-role">- 品牌主播</span><span class="staff-bio">我负责 Sabre Paris 的小红书直播。在直播间，我会拿起刀叉，讲讲品牌故事和每款餐具的特点，演示不同的餐桌搭配，也回答大家关于选购的问题，帮助顾客挑到合适的餐具并下单。</span></figcaption></figure>
+        <figure class="team-card"><div class="team-photo team-photo--jiajia"><img class="staff-new" style="--size:117%;--offset:-1.5%" src="img/team/jiajia-team.png" alt="佳佳" loading="lazy" /></div><figcaption>Jiajia <span class="staff-role">- 品牌主播</span><span class="staff-bio">我负责品牌直播。镜头前，我会把刀叉拿在手里，介绍材质和用法，再配上不同颜色的餐盘。大家对尺寸、手感和搭配有什么疑问，我会在直播间里一一演示。</span></figcaption></figure>
         <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:121%;--offset:-1%" src="img/team/tang-dingxiang.png" alt="唐鼎翔" loading="lazy" /></div><figcaption>Dingxiang Tang <span class="staff-role">- 运营助理</span><span class="staff-bio">负责协助运营处理店铺日常运营工作，学习运营知识，注重细节与效率，目标是成为一名独当一面的优秀运营。</span></figcaption></figure>
         <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:111%;--offset:-1%" src="img/team/yang-jiao.png" alt="杨娇" loading="lazy" /></div><figcaption>Jiao Yang <span class="staff-role">- 电商仓储</span><span class="staff-bio">负责电商订单的拣货、复核与打包发货。出库前，逐件核对餐具的款式、颜色和数量，尤其留意同系列中容易混淆的规格。根据器物的材质和形状，分别做好防刮、缓冲和固定，让每一件餐具都能完好地送到顾客手中。</span></figcaption></figure>
-        <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:96%;--offset:5%" src="img/team/xiaoyuan.png" alt="小袁" loading="lazy" /></div><figcaption>Xiaoyuan <span class="staff-role">- 流媒体运营</span><span class="staff-bio">负责品牌小红书账号的日常运营，围绕餐桌美学与生活方式，开展内容策划、笔记创作及用户互动。善于从日常生活中捕捉搭配灵感，结合用户反馈与数据分析，持续优化内容方向，让更多人发现餐具背后的设计巧思与生活之美。</span></figcaption></figure>
+        <figure class="team-card"><div class="team-photo"><img class="staff-new" style="--size:96%;--offset:5%" src="img/team/xiaoyuan.png" alt="小袁" loading="lazy" /></div><figcaption>Xiaoyuan <span class="staff-role">- 流媒体运营</span><span class="staff-bio">我负责品牌账号的日常运营，策划选题、撰写笔记，也回复读者的留言。我从一日三餐里寻找搭配灵感，再结合大家的反馈和阅读数据，决定下一篇要介绍的餐具和用法。</span></figcaption></figure>
     </div>
   </div>
 </section>
 
 <section class="contact">
   <div class="container contact-grid">
-    <div><h2 class="h1-light"><span class="copy-title">从选品到合作<br>开启一次深入沟通</span></h2></div>
+    <div><h2 class="h1-light"><span class="copy-title">从选品到合作<br>与您携手同行</span></h2></div>
     <div class="contact-side">
-      <div class="body">有想了解的品牌，或想来成都看看实物，都可以给我们留言。</div>
+      <div class="body">如您希望洽谈品牌合作、为门店或酒店餐厅选品，或有媒体采访、同行交流的安排，欢迎与我们联系。</div>
       <a class="btn" href="contact.html">联系我们</a>
     </div>
   </div>
@@ -601,27 +565,27 @@
           <li><a href="brand-cuivre.html">Cuivres de France</a></li>
         </ul>
       </div>
-      <p class="fk-footer-company">成都常陆屋商贸有限公司 · CLW · 世界餐桌与生活艺术</p>
+      <p class="fk-footer-company">常陆屋商贸有限公司 · CLW · 餐桌与生活艺术</p>
     </div>
 
     <div class="fk-footer-light">
       <div class="fk-footer-light-stack">
         <div>
-          <p class="fk-footer-meta-label">浏览 Explore</p>
+          <p class="fk-footer-meta-label">网站导航 Explore</p>
           <ul class="fk-footer-nav-list">
-            <li><a href="about.html">关于 About</a></li>
-            <li><a href="index.html#brands">品牌 Brands</a></li>
-            <li><a href="index.html#services">服务 Services</a></li>
-            <li><a href="showroom.html">展厅 Showroom</a></li>
-            <li><a href="contact.html">联系 Contact</a></li>
+            <li><a href="about.html">关于我们 About</a></li>
+            <li><a href="index.html#brands">品牌精选 Brands</a></li>
+            <li><a href="index.html#services">专业服务 Services</a></li>
+            <li><a href="showroom.html">展厅预约 Showroom</a></li>
+            <li><a href="contact.html">合作联系 Contact</a></li>
           </ul>
         </div>
         <div>
-          <p class="fk-footer-meta-label">联系 Contact</p>
+          <p class="fk-footer-meta-label">合作联系 Contact</p>
           <ul class="fk-footer-nav-list">
-            <li><a href="contact.html">留言 Enquiry</a></li>
+            <li><a href="contact.html">在线留言 Enquiry</a></li>
             <li><a href="showroom.html">预约到访</a></li>
-            <li><span>成都 Chengdu · 中文 / English / Français</span></li>
+            <li><span>中国成都 · 法国兰斯</span></li>
           </ul>
         </div>
       </div>

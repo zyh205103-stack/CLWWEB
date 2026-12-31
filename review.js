@@ -3,7 +3,7 @@ const page=location.pathname.split('/').pop().replace('.html','') || 'index'
 const marks=[]
 function mark(e,t){
  if(!e||e.hasAttribute('data-review'))return
- e.setAttribute('data-review','已确认 · '+t);e.classList.add('copy-box');marks.push(e)
+ e.setAttribute('data-review','复核 · '+t);e.classList.add('copy-box');marks.push(e)
 }
 const all=s=>Array.from(document.querySelectorAll(s)), one=s=>document.querySelector(s)
 function yellow(e,id){
@@ -16,11 +16,9 @@ if(page==='index'){
  yellow(one('h1 .copy-title'),'index-1 / 2')
  yellow(one('.hero-lede'),'index-3')
  all('#services .home-case > p').forEach((e,i)=>yellow(e,'index-'+[4,7,10,13][i]))
- all('#services .home-case dd').forEach((e,i)=>yellow(e,'index-'+[5,6,8,9,14,15][i]))
+ all('#services .home-case dd').forEach((e,i)=>yellow(e,'index-'+[5,6,8,9,14][i]))
  yellow(one('.split-quote'),'index-28')
  yellow(one('.split-text'),'index-29')
- yellow(one('#about .about-copy'),'index-30')
- all('.commit-list li > div').forEach((e,i)=>yellow(e,'index-'+(31+i)))
  yellow(one('.h1-light .copy-title'),'index-35 / 36')
  yellow(one('.contact-side .body'),'index-37')
 }
@@ -66,7 +64,7 @@ marks.sort((a,b)=>a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING 
 if (!marks.length) return
 const nav=document.createElement('aside')
 nav.id='copy-review'
-nav.innerHTML='<div id="legend" hidden><b>文案标注</b><p>黄框为本次列出的文案，红框为此前确认的其他文案。</p><a href="index.html?review=1&lang=zh">首页</a>　<a href="about.html?review=1&lang=zh">关于我们</a>　<a href="contact.html?review=1&lang=zh">联系</a>　<a href="showroom.html?review=1&lang=zh">展厅</a></div><div class="controls"><button id="info">标注说明</button><button id="toggle">隐藏标注</button><button id="next">查看标注 · '+marks.length+'</button></div>'
+nav.innerHTML='<div id="legend" hidden><b>文案标注</b><p>黄框为本次列出的文案，红框为其他复核内容。</p><a href="index.html?review=1&lang=zh">首页</a>　<a href="about.html?review=1&lang=zh">关于我们</a>　<a href="contact.html?review=1&lang=zh">联系</a>　<a href="showroom.html?review=1&lang=zh">展厅</a></div><div class="controls"><button id="info">标注说明</button><button id="toggle">隐藏标注</button><button id="next">查看标注 · '+marks.length+'</button></div>'
 document.body.append(nav)
 const info=nav.querySelector('#legend'),next=nav.querySelector('#next')
 nav.querySelector('#info').onclick=()=>info.hidden=!info.hidden

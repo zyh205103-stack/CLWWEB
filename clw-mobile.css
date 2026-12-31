@@ -8,16 +8,9 @@ html:not(:lang(zh)) h1 > :is([lang=en],.en),
 html:not(:lang(zh)) :is(.events-list article p, .social-edit figcaption, .social-edit h2) small { display:none!important; }
 html:not(:lang(zh)) .site-header :is(.nav,.mnav-panel) .zh { display:inline!important; }
 html:not(:lang(zh)) :is(.copy-title,.stat-num,.brand-nav-item,.text-link,.staff-role) { white-space:normal!important; letter-spacing:normal!important; }
-html:not(:lang(zh)) :is(main,footer) { overflow-wrap:anywhere; }
+html:not(:lang(zh)) :is(main,footer) { overflow-wrap:normal; }
 html:not(:lang(zh)) #services .home-case dl { grid-template-columns:minmax(100px,10em) minmax(0,1fr); }
 html:not(:lang(zh)) .stat .stat-num { font-size:clamp(23px,2.1vw,36px); }
-.open-profile { display:none; }
-.profile-sheet { width:min(100%,520px); max-width:100%; max-height:80dvh; margin:auto auto 0; padding:28px 24px calc(32px + env(safe-area-inset-bottom)); background:#fffaf3; color:#382e2a; border:0; border-radius:18px 18px 0 0; }
-.profile-sheet::backdrop { background:#20171166; }
-.profile-sheet h2 { font:600 18px/1.5 system-ui; color:#79232e; padding-right:40px; }
-.profile-sheet p { margin-top:16px; font:16px/1.8 system-ui; }
-.profile-sheet button { position:absolute; right:12px; top:14px; width:44px; height:44px; background:none; border:0; font-size:26px; }
-body:has(.profile-sheet[open]) { overflow:hidden; }
 @media(max-width:820px) {
   .site-header .header-in { height:70px; width:100%; padding:0!important; display:flex; justify-content:center; align-items:center; position:relative; }
   .site-header .clw-badge-img { width:52px; height:52px; }
@@ -44,11 +37,7 @@ body:has(.profile-sheet[open]) { overflow:hidden; }
   .brand-top-in .brand-plate { width:100%; min-height:0; padding:24px 12px; }
   #main .team-grid--page,.stats-band .stats-grid { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:20px 12px; }
   #main .team-card { position:relative; min-width:0; }
-  #main .team-card .staff-bio { display:none; }
   #main .team-card figcaption { padding:12px 6px 14px; font-size:15px; }
-  #main .team-card figcaption .staff-role { display:block; margin-top:3px; font-size:13px; }
-  .open-profile { display:flex; align-items:flex-end; justify-content:center; position:absolute; inset:0; width:100%; height:100%; border:0; background:none; color:#79232e; font:20px/28px Arial; padding:0; }
-  #main .team-card:has(.open-profile) figcaption { padding-bottom:30px; }
   .stats-grid .stat-num { white-space:normal; font-size:clamp(23px,6vw,32px); }
   #main .contact-form { grid-template-columns:1fr; }
   .contact-form :is(input,select,textarea,button) { width:100%; min-width:0; min-height:46px; font-size:16px; }
@@ -75,3 +64,32 @@ html:not(:lang(zh)) main h2 small:only-child { display:none!important; }
 @media(max-width:360px) {
   .languages button { min-width:34px; }
 }
+main .stats-band {background:#efe3d5}
+main .b-lagaline .brand-tile-media img, main .boxed-set img, main figure img.galine-scene {
+  object-fit:contain!important; padding:5%; box-sizing:border-box; background:#faf7f0;
+}
+html:lang(zh) main :is(p,dd,.staff-bio){word-break:auto-phrase;line-break:strict;text-wrap:pretty}
+html main :is(h1,h2,h3){text-wrap:balance}
+#main .team-card figcaption {white-space:nowrap;padding-inline:8px}
+#main .team-card figcaption .staff-role {display:inline;white-space:nowrap!important}
+#main .team-card figcaption .staff-bio {display:block;white-space:normal;overflow:visible;line-height:1.75}
+.section-back {position:fixed;bottom:20px;left:16px;z-index:1001;background:#79232e;color:white;border:0;border-radius:5px;padding:12px 16px;cursor:pointer;font:14px/1.4 system-ui}
+@media(max-width:1150px) {
+ #main .team-grid--page{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:620px) {
+ #main .team-grid--page{grid-template-columns:minmax(0,1fr)!important}
+ .section-back{bottom:calc(85px + env(safe-area-inset-bottom))}
+}
+
+html:not(:lang(zh)) #main .team-card {container-type:inline-size}
+html:not(:lang(zh)) #main .team-card figcaption {font-size:clamp(13px,5cqi,17px)}
+html:not(:lang(zh)) #main .team-card figcaption .staff-role {font-size:clamp(12px,4.5cqi,14px)}
+html:not(:lang(zh)) .staff-bio {hyphens:auto}
+@media(min-width:621px) and (max-width:1350px){
+ html:not(:lang(zh)) #main .team-grid--page{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+
+/* Meeting typography */
+html:lang(zh) #showroom .split-text p,html:lang(zh) .stats-band .stat-desc {text-wrap:balance}
+html:not(:lang(zh)) #copy-review {display:none}

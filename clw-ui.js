@@ -8,11 +8,12 @@
   else document.querySelector('header').append(switcher)
 
   const changes = []
+  const together = text => text.replace(/6\s座城市|Sabre Paris|La Galine|Roger Orfèvre|Cuivres de France|Tissage Moutet|FILT 1860|LE PARFAIT|Studio M\b/gi, name => name.replace(/ /g,'\u00a0'))
   function register(original, set) {
     const key = original.trim().replace(/\s+/g, ' ')
-    if (!Object.hasOwn(dictionary, key)) return
+    if (!Object.hasOwn(dictionary, key)) return set(together(original))
     const values = [original, ...dictionary[key].map(value => original.replace(original.trim(), value))]
-    changes.push(index => set(values[index]))
+    changes.push(index => set(together(values[index])))
   }
   const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT)
   while (walker.nextNode()) {
@@ -34,28 +35,26 @@
       menu.querySelector('summary').focus()
     }
   })
-  const sheet = document.createElement('dialog')
-  sheet.className = 'profile-sheet'
-  sheet.innerHTML = '<button type="button">×</button><h2 id="profile-title"></h2><p></p>'
-  sheet.setAttribute('aria-labelledby','profile-title')
-  document.body.append(sheet)
-  sheet.onclick = e => {
-    if (e.target === sheet || e.target.closest('button')) sheet.close()
-  }
-  document.querySelectorAll('.staff-bio').forEach(bio => {
-    const card = bio.closest('figure')
-    const button = document.createElement('button')
-    button.className = 'open-profile'
-    button.textContent = '+'
-    button.setAttribute('aria-haspopup','dialog')
-    button.setAttribute('aria-label',bio.parentElement.firstChild.textContent.trim())
-    button.onclick = () => {
-      sheet.querySelector('h2').textContent = button.getAttribute('aria-label') + ' ' + card.querySelector('.staff-role').textContent
-      sheet.querySelector('p').textContent = bio.textContent
-      sheet.showModal()
-    }
-    card.append(button)
+  const back = document.createElement('button')
+  back.className = 'section-back'
+  back.hidden = true
+  document.body.append(back)
+  let origin
+  document.addEventListener('click', event => {
+    const link = event.target.closest('header a[href="#brands"],header a[href="#services"]')
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.defaultPrevented) return
+    origin = { y: scrollY, hash: location.hash, target: link.hash, link }
+    back.hidden = false
   })
+  back.onclick = () => {
+    back.hidden = true
+    const url = new URL(location.href)
+    url.hash = origin.hash
+    history.replaceState(history.state, '', url)
+    origin.link.focus({preventScroll:true})
+    window.scrollTo({top:origin.y,behavior:'instant'})
+  }
+  window.addEventListener('popstate', () => { if (location.hash !== origin?.target) back.hidden = true })
   const strip = document.querySelector('.retail-preview img:last-child')
   if (strip) {
     const rail = document.createElement('span')
@@ -69,7 +68,7 @@
     const index = languages.indexOf(lang)
     document.documentElement.lang = index ? lang : 'zh-CN'
     changes.forEach(change => change(index))
-    sheet.querySelector('button').setAttribute('aria-label',['关闭','Close','Fermer'][index])
+    back.textContent = '↩ ' + ['返回原处','Go back','Retour'][index]
     for (const button of switcher.children) button.setAttribute('aria-pressed',button.lang === lang)
     for (const link of links) {
       const url = new URL(link.href)
@@ -97,7 +96,7 @@
     style.href = 'review.css?v=3'
     document.head.append(style)
     const script = document.createElement('script')
-    script.src = 'review.js?v=3'
+    script.src = 'review.js?v=4'
     document.head.append(script)
   }
   let preferred = new URLSearchParams(location.search).get('lang')
