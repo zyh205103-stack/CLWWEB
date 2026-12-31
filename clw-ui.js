@@ -94,10 +94,10 @@
   if (!location.pathname.endsWith('/404.html')) {
     const style = document.createElement('link')
     style.rel = 'stylesheet'
-    style.href = 'review.css'
+    style.href = 'review.css?v=3'
     document.head.append(style)
     const script = document.createElement('script')
-    script.src = 'review.js?v=2'
+    script.src = 'review.js?v=3'
     document.head.append(script)
   }
   let preferred = new URLSearchParams(location.search).get('lang')

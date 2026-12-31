@@ -6,11 +6,31 @@ function mark(e,t){
  e.setAttribute('data-review','已确认 · '+t);e.classList.add('copy-box');marks.push(e)
 }
 const all=s=>Array.from(document.querySelectorAll(s)), one=s=>document.querySelector(s)
+function yellow(e,id){
+ if (!e) return
+ mark(e,id)
+ e.classList.add('copy-yellow')
+ e.dataset.review='本次标注 · '+id
+}
 if(page==='index'){
- const fields=all('#services .home-case dd')
- mark(fields[0],'index-5')
- mark(fields[1],'index-6')
- mark(fields[5],'index-15')
+ yellow(one('h1 .copy-title'),'index-1 / 2')
+ yellow(one('.hero-lede'),'index-3')
+ all('#services .home-case > p').forEach((e,i)=>yellow(e,'index-'+[4,7,10,13][i]))
+ all('#services .home-case dd').forEach((e,i)=>yellow(e,'index-'+[5,6,8,9,14,15][i]))
+ yellow(one('.split-quote'),'index-28')
+ yellow(one('.split-text'),'index-29')
+ yellow(one('#about .about-copy'),'index-30')
+ all('.commit-list li > div').forEach((e,i)=>yellow(e,'index-'+(31+i)))
+ yellow(one('.h1-light .copy-title'),'index-35 / 36')
+ yellow(one('.contact-side .body'),'index-37')
+}
+if(page==='about'){
+ yellow(one('h1 .copy-title'),'about-1')
+ yellow(one('.page-hero-note'),'about-3')
+ yellow(one('.about-copy .body-lg'),'about-4')
+ yellow(one('.about-copy .body'),'about-5')
+ yellow(one('.section-note'),'about-19')
+ yellow(one('.h1-light .copy-title'),'about-20')
 }
 if(page==='about'||page==='index'){
  const home=page==='index'
@@ -46,12 +66,12 @@ marks.sort((a,b)=>a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING 
 if (!marks.length) return
 const nav=document.createElement('aside')
 nav.id='copy-review'
-nav.innerHTML='<div id="legend" hidden><b>已确认文案</b><p>红框标出已确认保留的文案。</p><a href="index.html?review=1&lang=zh">首页</a>　<a href="about.html?review=1&lang=zh">关于我们</a>　<a href="contact.html?review=1&lang=zh">联系</a>　<a href="showroom.html?review=1&lang=zh">展厅</a></div><div class="controls"><button id="info">标注说明</button><button id="toggle">隐藏红框</button><button id="next">查看红框 · '+marks.length+'</button></div>'
+nav.innerHTML='<div id="legend" hidden><b>文案标注</b><p>黄框为本次列出的文案，红框为此前确认的其他文案。</p><a href="index.html?review=1&lang=zh">首页</a>　<a href="about.html?review=1&lang=zh">关于我们</a>　<a href="contact.html?review=1&lang=zh">联系</a>　<a href="showroom.html?review=1&lang=zh">展厅</a></div><div class="controls"><button id="info">标注说明</button><button id="toggle">隐藏标注</button><button id="next">查看标注 · '+marks.length+'</button></div>'
 document.body.append(nav)
 const info=nav.querySelector('#legend'),next=nav.querySelector('#next')
 nav.querySelector('#info').onclick=()=>info.hidden=!info.hidden
 let i=-1
-function show(on){document.body.classList.toggle('hide-marks',!on);nav.querySelector('#toggle').textContent=on?'隐藏红框':'显示红框'}
+function show(on){document.body.classList.toggle('hide-marks',!on);nav.querySelector('#toggle').textContent=on?'隐藏标注':'显示标注'}
 nav.querySelector('#toggle').onclick=()=>show(document.body.classList.contains('hide-marks'))
 next.onclick=()=>{info.hidden=true;show(true);i=(i+1)%marks.length;marks.forEach(e=>e.classList.remove('reading'));marks[i].classList.add('reading');marks[i].scrollIntoView({block:'center',behavior:'instant'});next.textContent='下一处 · '+(i+1)+'/'+marks.length}
 

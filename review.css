@@ -18,3 +18,10 @@ body:not(.hide-marks) .copy-box{border-radius:14px!important;outline:3px solid #
 #copy-review .controls{flex-wrap:wrap;align-items:center}
 #copy-review button{min-height:40px}
 @media(max-width:480px){#copy-review button{padding:5px}#copy-review{bottom:calc(8px + env(safe-area-inset-bottom))}}
+
+body:not(.hide-marks) .copy-box.copy-yellow{outline-color:#f5c400!important}
+body:not(.hide-marks) .copy-yellow::before{background:#ffda36!important;color:#382900!important;white-space:normal}
+body:not(.hide-marks) .copy-yellow.reading{background:#fff7cd!important;color:#382900!important}
+body:not(.hide-marks) .copy-yellow.copy-title{width:fit-content;max-width:100%}
+body:not(.hide-marks) .page-hero .copy-yellow.copy-title{margin-inline:auto}
+body:not(.hide-marks) .copy-yellow + .copy-yellow{margin-top:24px}
