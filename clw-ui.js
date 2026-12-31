@@ -91,6 +91,20 @@
     }
     switcher.append(button)
   })
+  if (new URLSearchParams(location.search).get('review') === '1') {
+    for (const link of links) {
+      const url = new URL(link.href)
+      url.searchParams.set('review','1')
+      link.href = url.href
+    }
+    const style = document.createElement('link')
+    style.rel = 'stylesheet'
+    style.href = 'review.css'
+    document.head.append(style)
+    const script = document.createElement('script')
+    script.src = 'review.js'
+    document.head.append(script)
+  }
   let preferred = new URLSearchParams(location.search).get('lang')
   try { preferred ||= localStorage.getItem('clw-language') } catch {}
   apply(languages.includes(preferred) ? preferred : 'zh')
